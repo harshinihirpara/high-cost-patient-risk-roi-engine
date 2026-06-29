@@ -1,0 +1,88 @@
+dataset,column,issue_type,severity,metric,value,recommendation
+allergies,STOP,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+allergies,STOP,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+allergies,REACTION1,High column missingness,High,missing_rate,0.572463768115942,Review source capture or exclude/impute carefully.
+allergies,DESCRIPTION1,High column missingness,High,missing_rate,0.572463768115942,Review source capture or exclude/impute carefully.
+allergies,SEVERITY1,High column missingness,High,missing_rate,0.572463768115942,Review source capture or exclude/impute carefully.
+allergies,REACTION2,High column missingness,High,missing_rate,0.7401656314699793,Review source capture or exclude/impute carefully.
+allergies,DESCRIPTION2,High column missingness,High,missing_rate,0.7401656314699793,Review source capture or exclude/impute carefully.
+allergies,SEVERITY2,High column missingness,High,missing_rate,0.7401656314699793,Review source capture or exclude/impute carefully.
+careplans,STOP,High column missingness,High,missing_rate,0.47638847638847637,Review source capture or exclude/impute carefully.
+careplans,REASONCODE,High column missingness,High,missing_rate,0.49985149985149985,Review source capture or exclude/impute carefully.
+careplans,REASONDESCRIPTION,High column missingness,High,missing_rate,0.49985149985149985,Review source capture or exclude/impute carefully.
+claims,SECONDARYPATIENTINSURANCEID,High column missingness,High,missing_rate,0.7231127923743891,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS2,High column missingness,High,missing_rate,0.7071480739339688,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS3,High column missingness,High,missing_rate,0.8973014475926515,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS4,High column missingness,High,missing_rate,0.9673963931908838,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS5,High column missingness,High,missing_rate,0.9866945073877788,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS6,High column missingness,High,missing_rate,0.9957302571209199,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS7,High column missingness,High,missing_rate,0.9976591321934868,Review source capture or exclude/impute carefully.
+claims,DIAGNOSIS8,High column missingness,High,missing_rate,0.9997659132193487,Review source capture or exclude/impute carefully.
+claims,REFERRINGPROVIDERID,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+claims,REFERRINGPROVIDERID,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+claims,STATUS2,Moderate column missingness,Medium,missing_rate,0.276887207625611,Consider imputation or a missingness indicator.
+claims,OUTSTANDING2,Moderate column missingness,Medium,missing_rate,0.276887207625611,Consider imputation or a missingness indicator.
+claims,LASTBILLEDDATE2,Moderate column missingness,Medium,missing_rate,0.276887207625611,Consider imputation or a missingness indicator.
+claims_transactions,AMOUNT,High column missingness,High,missing_rate,0.540117495138617,Review source capture or exclude/impute carefully.
+claims_transactions,METHOD,High column missingness,High,missing_rate,0.610165752070549,Review source capture or exclude/impute carefully.
+claims_transactions,MODIFIER1,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+claims_transactions,MODIFIER1,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,MODIFIER2,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+claims_transactions,MODIFIER2,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,DIAGNOSISREF1,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,DIAGNOSISREF2,High column missingness,High,missing_rate,0.6632624368128363,Review source capture or exclude/impute carefully.
+claims_transactions,DIAGNOSISREF2,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,DIAGNOSISREF3,High column missingness,High,missing_rate,0.8919442720038415,Review source capture or exclude/impute carefully.
+claims_transactions,DIAGNOSISREF3,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,DIAGNOSISREF4,High column missingness,High,missing_rate,0.9693792354596521,Review source capture or exclude/impute carefully.
+claims_transactions,DIAGNOSISREF4,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,UNITS,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,TRANSFEROUTID,High column missingness,High,missing_rate,0.849716752790834,Review source capture or exclude/impute carefully.
+claims_transactions,TRANSFERTYPE,High column missingness,High,missing_rate,0.540117495138617,Review source capture or exclude/impute carefully.
+claims_transactions,ADJUSTMENTS,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,TRANSFERS,High column missingness,High,missing_rate,0.699433505581668,Review source capture or exclude/impute carefully.
+claims_transactions,LINENOTE,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+claims_transactions,LINENOTE,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+claims_transactions,FEESCHEDULEID,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+conditions,STOP,Moderate column missingness,Medium,missing_rate,0.2561442881383765,Consider imputation or a missingness indicator.
+conditions,SYSTEM,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+devices,STOP,Moderate column missingness,Medium,missing_rate,0.3449449125081011,Consider imputation or a missingness indicator.
+encounters,REASONCODE,Moderate column missingness,Medium,missing_rate,0.3595912106965423,Consider imputation or a missingness indicator.
+encounters,REASONDESCRIPTION,Moderate column missingness,Medium,missing_rate,0.3595912106965423,Consider imputation or a missingness indicator.
+immunizations,BASE_COST,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+medications,REASONCODE,Moderate column missingness,Medium,missing_rate,0.2020463089542037,Consider imputation or a missingness indicator.
+medications,REASONDESCRIPTION,Moderate column missingness,Medium,missing_rate,0.2020463089542037,Consider imputation or a missingness indicator.
+observations,UNITS,Moderate column missingness,Medium,missing_rate,0.2695591157322919,Consider imputation or a missingness indicator.
+organizations,STATE,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+organizations,REVENUE,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+patients,DEATHDATE,High column missingness,High,missing_rate,0.9090909090909091,Review source capture or exclude/impute carefully.
+patients,DRIVERS,Moderate column missingness,Medium,missing_rate,0.20545454545454545,Consider imputation or a missingness indicator.
+patients,PASSPORT,Moderate column missingness,Medium,missing_rate,0.25636363636363635,Consider imputation or a missingness indicator.
+patients,PREFIX,Moderate column missingness,Medium,missing_rate,0.23272727272727273,Consider imputation or a missingness indicator.
+patients,MIDDLE,Moderate column missingness,Medium,missing_rate,0.22090909090909092,Consider imputation or a missingness indicator.
+patients,SUFFIX,High column missingness,High,missing_rate,0.9845454545454545,Review source capture or exclude/impute carefully.
+patients,MAIDEN,High column missingness,High,missing_rate,0.7581818181818182,Review source capture or exclude/impute carefully.
+patients,MARITAL,Moderate column missingness,Medium,missing_rate,0.36454545454545456,Consider imputation or a missingness indicator.
+patients,STATE,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+payers,ADDRESS,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+payers,ADDRESS,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+payers,CITY,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+payers,CITY,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+payers,STATE_HEADQUARTERED,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+payers,STATE_HEADQUARTERED,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+payers,ZIP,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+payers,ZIP,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+payers,PHONE,Empty column,High,missing_rate,1.0,Drop this field before modeling.
+payers,PHONE,Constant or single-value column,Low,unique_values,0.0,Drop this field because it likely adds no predictive signal.
+payer_transitions,MEMBERID,Moderate column missingness,Medium,missing_rate,0.22776771824232997,Consider imputation or a missingness indicator.
+payer_transitions,SECONDARY_PAYER,High column missingness,High,missing_rate,0.9239244089668716,Review source capture or exclude/impute carefully.
+payer_transitions,SECONDARY_PAYER,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+payer_transitions,PLAN_OWNERSHIP,Moderate column missingness,Medium,missing_rate,0.22776771824232997,Consider imputation or a missingness indicator.
+payer_transitions,OWNER_NAME,Moderate column missingness,Medium,missing_rate,0.22776771824232997,Consider imputation or a missingness indicator.
+procedures,SYSTEM,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+procedures,REASONCODE,High column missingness,High,missing_rate,0.5150048165123542,Review source capture or exclude/impute carefully.
+procedures,REASONDESCRIPTION,High column missingness,High,missing_rate,0.5150048165123542,Review source capture or exclude/impute carefully.
+providers,SPECIALITY,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+providers,STATE,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+providers,PROCEDURES,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.
+patient_model_table,prior_virtual_encounters,Constant or single-value column,Low,unique_values,1.0,Drop this field because it likely adds no predictive signal.

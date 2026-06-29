@@ -1,0 +1,9 @@
+dataset,issue_type,severity,metric,value,recommendation
+allergies,Moderate overall missingness,Medium,overall_missing_rate,0.32919254658385094,"Consider imputation, missingness indicators, or field exclusion."
+careplans,Moderate overall missingness,Medium,overall_missing_rate,0.16401016401016402,"Consider imputation, missingness indicators, or field exclusion."
+claims,Moderate overall missingness,Medium,overall_missing_rate,0.2961859259174239,"Consider imputation, missingness indicators, or field exclusion."
+claims_transactions,Moderate overall missingness,Medium,overall_missing_rate,0.2669006265607732,"Consider imputation, missingness indicators, or field exclusion."
+patients,Moderate overall missingness,Medium,overall_missing_rate,0.142012987012987,"Consider imputation, missingness indicators, or field exclusion."
+payers,Moderate overall missingness,Medium,overall_missing_rate,0.22727272727272727,"Consider imputation, missingness indicators, or field exclusion."
+payer_transitions,Moderate overall missingness,Medium,overall_missing_rate,0.20090344546173267,"Consider imputation, missingness indicators, or field exclusion."
+procedures,Moderate overall missingness,Medium,overall_missing_rate,0.10300096330247084,"Consider imputation, missingness indicators, or field exclusion."

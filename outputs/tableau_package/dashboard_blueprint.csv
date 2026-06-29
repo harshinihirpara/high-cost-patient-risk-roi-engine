@@ -1,0 +1,6 @@
+dashboard,recommended_data_source,main_visuals,business_question
+Executive Overview,"executive_kpi_summary.csv, tableau_model_performance_summary.csv, tableau_business_value_by_threshold.csv","KPI cards, threshold strategy chart, top-decile lift card",How strong is the model and what value does it create?
+Model Performance,"tableau_model_performance_summary.csv, tableau_calibration_by_decile.csv","ROC AUC card, PR AUC card, calibration by decile, lift by decile",Does the model successfully rank high-cost patients?
+Care Management Strategy,"tableau_business_value_by_threshold.csv, 02_roi_sensitivity_grid.csv","Patients selected by threshold, recall by threshold, net savings, ROI sensitivity heatmap",How many patients should the care-management team select?
+Fairness and Governance,"tableau_fairness_governance_summary.csv, tableau_governance_disparity_checks.csv","Selection-rate comparison, false-negative-rate comparison, 80-percent-rule flags",Is the model operating consistently across demographic groups?
+Patient-Level Drilldown,tableau_patient_level_equity.csv,"Patient risk table, filters by risk decile and demographic group, predicted risk distribution",Which patients are highest priority for intervention?

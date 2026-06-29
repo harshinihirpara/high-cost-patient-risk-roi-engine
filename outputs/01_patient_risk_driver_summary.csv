@@ -1,0 +1,870 @@
+PATIENT,predicted_high_cost_risk,risk_decile,high_cost_next_12mo,risk_driver_summary,age,GENDER,RACE,ETHNICITY,prior_total_cost,prior_procedure_cost,chronic_condition_burden,condition_count,medication_count,procedure_count
+3c4b499b-090b-c6fa-28d7-b56c6056d0a2,0.1752600421604047,5,0,High prior inpatient encounters; High prior outpatient encounters,18,F,white,hispanic,27031.32,24057.73,0.0,8.0,6.0,42.0
+5c9f20d5-8361-b331-9267-5303ca5b136a,0.0735651025114507,4,0,High prior inpatient encounters,20,M,white,hispanic,25064.51,16636.51,0.0,10.0,1.0,30.0
+a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1,0.0513573425434226,3,0,High prior inpatient encounters,24,M,white,nonhispanic,8302.17,7506.25,0.0,4.0,0.0,13.0
+c4d5d909-433c-fccf-5984-4213b88417cb,0.0387893769996555,2,0,High prior emergency encounters; High prior inpatient encounters,41,M,asian,nonhispanic,10799.16,8707.25,1.0,9.0,2.0,15.0
+d545798e-09a4-ef89-abc5-9f62dc5a5095,0.74507962966824,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,22,F,white,nonhispanic,494123.99,495153.83,0.0,11.0,3.0,143.0
+f1f05592-2511-92df-6f3e-c64ac3152b26,0.4472821010836592,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,36,F,white,nonhispanic,18036.94,12310.25,1.0,13.0,7.0,21.0
+5393ea7f-1fea-4064-9df4-460a2f662d07,0.1760928322433698,5,0,High chronic condition burden; High condition count; High prior inpatient encounters,45,M,white,hispanic,28108.550000000003,33664.03,4.0,22.0,8.0,57.0
+10ca2e4f-9402-1da8-54f1-059e62503949,0.3204737005478917,7,0,High procedure count; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,15,F,white,nonhispanic,26857.890000000003,34649.46,0.0,13.0,5.0,61.0
+552461fe-485c-659e-a02a-3f43b6f4d209,0.0273375951446373,1,0,High prior inpatient encounters,3,M,white,hispanic,8236.73,2802.4,0.0,6.0,1.0,5.0
+cf6b5139-56ec-28fb-d921-32ce06ac3ab4,0.0175026133711409,1,0,High prior inpatient encounters,6,F,white,nonhispanic,5080.02,2020.15,0.0,5.0,1.0,5.0
+8e2eb664-7294-85d9-8234-0b687f788d50,0.0863643893062468,4,0,High prior emergency encounters; High prior inpatient encounters,18,M,white,nonhispanic,25731.32,25905.57,0.0,15.0,2.0,44.0
+eed8a921-eac8-0778-4113-255f4e35506a,0.3283675522477509,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior inpatient encounters,57,F,white,nonhispanic,36524.03,34373.39,4.0,20.0,7.0,34.0
+59d21b6d-ef06-1497-4b9c-19918733d3f6,0.5903192927129377,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,50,F,asian,hispanic,174129.84,101125.72,2.0,14.0,9.0,55.0
+1a4f7487-d2e6-408c-44a8-ca456c6e38bb,0.0316139758774995,1,0,High prior inpatient encounters,30,M,white,nonhispanic,9470.95,2702.25,1.0,12.0,1.0,5.0
+171a2edf-e42a-364e-6b06-0c17b5af82b5,0.1122228306837944,4,0,High chronic condition burden; High medication count; High prior inpatient encounters,53,M,black,hispanic,32337.51,17646.22,4.0,16.0,14.0,19.0
+f1c177e7-2945-c20d-0d7f-673ce7ef53d0,0.6125368326473596,9,1,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES,50,F,white,nonhispanic,119242.51,40997.56,1.0,20.0,3.0,17.0
+ea8df98b-6ed8-2f53-9f6a-80af4fa3bd0f,0.3226114198880863,7,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,63,F,white,nonhispanic,99696.83,95938.55,1.0,20.0,13.0,77.0
+7a58a941-bd27-086e-d622-38e5917d0df5,0.0962209595594758,4,0,High chronic condition burden; High prior inpatient encounters,58,M,white,hispanic,35521.99,37695.18,3.0,17.0,7.0,52.0
+b149bbe2-a604-d60b-ae87-22c88fe33bf6,0.3649782717467786,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE EXPENSES; High chronic condition burden,53,F,white,nonhispanic,114073.81,33824.43,3.0,25.0,17.0,18.0
+33627b4d-7b0d-6388-a832-f5fa07a9e8ef,0.0404665048006192,2,0,High prior inpatient encounters,34,M,asian,nonhispanic,13632.86,11761.41,0.0,12.0,2.0,20.0
+196ad932-3bb0-4a3c-df3b-5b362f312659,0.3016355446032384,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,57,F,asian,hispanic,56625.98,44206.88,2.0,18.0,2.0,48.0
+31b5fe0c-a493-9438-7ac6-b3c7cdd723c4,0.377328563867694,8,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,44,F,white,hispanic,27501.44,18364.4,3.0,20.0,13.0,30.0
+d9a32918-63e8-dc8f-12e6-dd54169a78f9,0.0935455081684355,4,0,High prior emergency encounters; High prior inpatient encounters,13,F,white,nonhispanic,30246.640000000003,31636.38,0.0,8.0,3.0,55.0
+1a4972ee-0166-fe57-b29d-5c39026f83b0,0.0737619338570278,4,0,High prior inpatient encounters,16,M,hawaiian,nonhispanic,22747.57,30094.77,0.0,11.0,2.0,51.0
+65e491ad-3985-e16e-73c6-65651b7f5b57,0.4894568091941986,9,0,High HEALTHCARE COVERAGE; High medication count; High prior inpatient encounters; High prior outpatient encounters,22,F,white,nonhispanic,32208.14,29107.98,1.0,18.0,24.0,24.0
+0c1e1add-0fb2-9ad8-d9fb-22dd45ab41e3,0.3008622092721428,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High medication count,65,F,black,nonhispanic,54493.42,46830.57,3.0,18.0,17.0,42.0
+98cf5a0c-d567-51a1-9cb5-a91e6d011996,0.049361997694763,3,0,High prior inpatient encounters,22,M,white,hispanic,7245.0,12610.5,0.0,9.0,1.0,21.0
+3b4e9ad4-294c-76c2-e468-e3f09c9c5374,0.5403378202449872,9,1,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,12,F,white,nonhispanic,30675.1,28719.38,0.0,12.0,3.0,50.0
+7ee37e08-323a-9da3-54a6-f9f98f704897,0.13165836517482,5,0,High prior inpatient encounters,18,M,white,nonhispanic,25882.42,29916.07,0.0,12.0,5.0,51.0
+40e66c47-f6e8-c2e7-6be6-dbc4b4fabe8d,0.2962424278483148,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High prior emergency encounters,73,F,asian,hispanic,43806.01,34872.21,3.0,23.0,8.0,41.0
+27f086db-83a1-15ce-2b44-0c6c29dbaf6a,0.0722444232864868,4,0,High condition count; High prior inpatient encounters; High prior outpatient encounters,35,M,white,nonhispanic,43888.1,44450.44,1.0,20.0,8.0,44.0
+110f43f1-8470-082d-3cb0-0951f5a68180,0.2611178268220545,6,0,High chronic condition burden; High condition count; High prior encounters; High prior emergency encounters,48,M,white,nonhispanic,32426.69,13211.0,2.0,22.0,1.0,22.0
+b23188ac-9529-2450-e0b7-58adb2b38de6,0.4074740263762269,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES,70,F,white,hispanic,109989.19,22819.0,3.0,24.0,17.0,38.0
+307ab11f-ff8e-63d6-fb00-b97e91b2234e,0.0488104291015729,2,0,High prior inpatient encounters,7,F,white,nonhispanic,15891.73,13850.7,0.0,6.0,4.0,22.0
+7bbaa47e-d029-bf4f-3237-ddd955c0a584,0.0581797313896499,3,0,High prior inpatient encounters,0,F,asian,hispanic,4140.47,1801.5,0.0,3.0,0.0,3.0
+288427c5-ee03-f47e-6872-def5772f427c,0.8298806740668719,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,58,M,white,hispanic,334565.18,335096.27,4.0,54.0,59.0,235.0
+60b5cfed-26c3-727e-abc4-5becb36e3f75,0.7936204320262856,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,49,F,asian,hispanic,350562.92,170416.99,2.0,20.0,20.0,68.0
+e95ac678-666f-e6f5-eb76-c0273233acb1,0.3174418376168403,7,1,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,64,M,black,nonhispanic,71285.08,36331.17,2.0,16.0,6.0,42.0
+7ad43115-b04e-9960-e5b4-0b82031b610f,0.0361011807011981,2,0,High prior emergency encounters; High prior inpatient encounters,3,F,white,nonhispanic,12507.05,6905.75,0.0,8.0,3.0,12.0
+976e3f24-1d50-efda-229a-1e6d1714f0cd,0.2768914868433849,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,55,M,white,nonhispanic,39386.35,42441.16,3.0,22.0,13.0,59.0
+ce07a24b-e938-5968-9ecb-78eb1783f5e7,0.1265455652966899,5,0,High prior inpatient encounters,13,M,white,nonhispanic,11184.03,13977.09,0.0,7.0,0.0,26.0
+9bfb2b4d-b277-041a-3c86-5c6471128dc1,0.062199263006606,3,0,High medication count; High prior emergency encounters; High prior inpatient encounters,5,M,white,hispanic,10394.06,6926.98,1.0,11.0,12.0,12.0
+1f982352-c094-278a-8196-e80b2dd76f13,0.0547604492316699,3,0,High prior emergency encounters; High prior inpatient encounters,25,M,white,nonhispanic,14241.68,15535.22,0.0,19.0,3.0,23.0
+95b90826-c423-8044-d172-514a67037f8e,0.8063269225001687,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,15,M,white,nonhispanic,517584.0,519312.52,0.0,9.0,4.0,94.0
+83bcce12-2bef-ed2e-08b3-d6d2696d0746,0.8109185203434561,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,17,F,white,nonhispanic,580716.71,580780.09,0.0,8.0,4.0,89.0
+a40b625c-13de-fca0-2ff5-b5a6d1773b18,0.0471523903627099,2,0,High prior inpatient encounters,23,M,white,hispanic,19813.65,23485.52,0.0,18.0,4.0,39.0
+08e7b250-dc1d-5342-b5ee-241c8d9f67a4,0.6083078468567876,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High prior inpatient encounters,19,F,white,nonhispanic,118075.76,119445.32,0.0,9.0,5.0,21.0
+16f43f22-570b-ef70-780e-c78c22a0fcdb,0.3285072010951169,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,70,F,white,hispanic,47794.43,50875.9,4.0,32.0,31.0,84.0
+d324a3d4-c44c-28ba-33d4-77d91fe891c1,0.2701244750797636,6,0,High prior emergency encounters; High prior inpatient encounters,8,M,white,nonhispanic,28719.120000000003,24282.34,0.0,16.0,9.0,37.0
+2e940339-2c59-1773-de06-4367b981212e,0.0454187158593149,2,0,High prior inpatient encounters,7,M,asian,nonhispanic,10984.0,9307.75,0.0,5.0,1.0,15.0
+4baf953f-897a-3bf2-4bfd-1cb98984249c,0.0176436475336642,1,0,High prior inpatient encounters,2,M,white,nonhispanic,9686.44,4735.61,0.0,9.0,2.0,9.0
+ab594927-9196-714f-cf03-17fa538cda95,0.0820000628118164,4,0,High prior inpatient encounters,27,M,white,hispanic,4701.32,1801.5,0.0,5.0,0.0,3.0
+ad253694-9d2a-beee-ddfa-516a3f42af6c,0.0586480183718178,3,0,High prior inpatient encounters,30,M,asian,nonhispanic,20228.27,21017.5,1.0,17.0,5.0,35.0
+957c697d-551f-c277-6a63-83494d857671,0.2576592410863075,6,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,23,F,asian,nonhispanic,49455.61,38360.43,0.0,13.0,4.0,26.0
+62ee5c8b-42c2-1d08-47a0-9a92ead2b13a,0.0698342391021946,3,0,High prior emergency encounters; High prior inpatient encounters,13,M,white,nonhispanic,36320.93,38324.17,0.0,11.0,4.0,42.0
+bf09e2ee-5e0f-adea-b23c-46dbbc1df049,0.4790456546020183,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,58,M,white,hispanic,167918.94,83563.96,3.0,29.0,18.0,60.0
+4a95bdc7-c1f1-8a09-509a-cf6bef54fc75,0.0352558477859466,2,0,High chronic condition burden; High prior inpatient encounters,49,M,asian,nonhispanic,15855.36,12010.0,2.0,11.0,1.0,19.0
+9589dfd6-09ea-113d-ca42-4f09df70f4a9,0.0685249518020241,3,0,High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,45,M,white,nonhispanic,37673.66,33624.44,2.0,16.0,3.0,45.0
+a428e85d-adbb-b923-cf59-56bb34f2841b,0.8165618504218319,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,27,F,white,nonhispanic,205020.84,202778.74,0.0,15.0,11.0,74.0
+dcd47c66-d85f-1fa6-9997-b8cef9ed19b2,0.4421569525765683,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior encounters; High prior inpatient encounters,44,F,white,hispanic,52357.21,48142.33,0.0,9.0,3.0,33.0
+006232dd-9560-5c9a-1430-c5ceaacb45c3,0.0194944397163418,1,0,High prior inpatient encounters,47,M,hawaiian,nonhispanic,14778.65,12498.4,1.0,14.0,2.0,22.0
+56019a9d-3319-c714-e1c4-6d30911a0b78,0.3112488200494187,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,48,F,white,hispanic,32199.84,22574.35,2.0,10.0,2.0,12.0
+cf2beebb-f66f-7684-6099-312cbb96dbc6,0.0223973590956424,1,0,High prior inpatient encounters,43,M,white,nonhispanic,17297.77,16433.18,0.0,10.0,2.0,26.0
+86919c2e-6fcc-4756-2a76-c0e31e732109,0.3013223587699515,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High medication count; High prior inpatient encounters,61,M,white,hispanic,27193.58,27385.67,4.0,18.0,14.0,26.0
+ded16dae-9c87-49c1-ca28-6431e75accdb,0.5284450391114783,9,0,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,25,F,white,hispanic,22720.5,26256.39,0.0,12.0,5.0,26.0
+91592d7b-43f9-b288-0255-e44789759a0a,0.7961705952650104,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,16,F,white,nonhispanic,757329.19,753285.09,0.0,13.0,8.0,106.0
+aee8bc70-2c23-21ed-0d03-cc3c5fc379bf,0.3910456301719842,8,1,High chronic condition burden; High prior inpatient encounters,53,M,asian,hispanic,32945.770000000004,24927.14,2.0,15.0,7.0,36.0
+ef06da40-feb8-0eb8-1232-89501a9d3de8,0.1030355272339072,4,0,High chronic condition burden; High condition count; High procedure count; High prior inpatient encounters,41,M,black,nonhispanic,45441.8,51931.5,3.0,23.0,11.0,69.0
+5ba162c9-a551-28e7-d26e-71e5cf48cf37,0.0648717196163413,3,0,High chronic condition burden; High prior inpatient encounters,58,M,white,hispanic,28753.84,30056.03,2.0,16.0,1.0,51.0
+98963f73-8377-42bb-0328-9eed0508c96b,0.2030354099270647,5,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,62,M,white,nonhispanic,113367.38,95193.52,3.0,22.0,14.0,75.0
+6478228d-1f08-7648-ed95-baea6b99fbd8,0.3196359356731768,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High prior encounters,54,F,white,nonhispanic,74739.24,51196.96,2.0,23.0,7.0,49.0
+7a2f6ce5-e72d-0d14-7588-2c6d375221cb,0.6969182066100866,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,74,F,white,nonhispanic,141331.45,117568.62,2.0,17.0,18.0,47.0
+7d263602-8092-d0dc-3a46-995f0d6ddb33,0.0268858212797827,1,0,High prior emergency encounters; High prior inpatient encounters,4,M,black,nonhispanic,4005.29,2195.74,0.0,5.0,0.0,3.0
+647d9aab-c629-7f22-8d09-1ce8ac29a58d,0.3856631732170942,8,0,High HEALTHCARE EXPENSES; High prior inpatient encounters; High prior outpatient encounters,44,F,hawaiian,nonhispanic,37500.31,30895.6,1.0,12.0,3.0,11.0
+dae29fb9-a071-4047-f64c-e1fe19316641,0.0576974735275428,3,0,High prior inpatient encounters,14,F,white,hispanic,13000.39,15110.93,0.0,4.0,2.0,21.0
+923f2a03-caa3-801e-a763-24344955817a,0.0293621640630238,1,0,High prior inpatient encounters,41,M,black,nonhispanic,13897.48,9007.5,1.0,8.0,2.0,15.0
+0203716a-a8e7-1be0-aff5-855fd4112f08,0.0505989563784485,3,0,High prior inpatient encounters,1,M,white,hispanic,4682.68,543.43,0.0,2.0,0.0,1.0
+8cb3b0ae-e4dc-5813-e102-37058bfa838d,0.072056091726677,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,67,M,native,nonhispanic,34932.340000000004,30560.24,2.0,14.0,4.0,33.0
+97ae5dbb-a296-7c39-5b48-7563d72d1d1e,0.0794945227395853,4,0,High chronic condition burden; High condition count; High medication count; High prior emergency encounters,57,M,native,hispanic,44138.47,38595.81,2.0,22.0,13.0,55.0
+37c4b8d4-e6af-ab4d-9924-9ff159a9dc6e,0.7997450432359463,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,17,F,white,hispanic,730343.5,699271.61,0.0,8.0,8.0,94.0
+b2f88ecf-0353-0ddb-37da-4ac9e4434af2,0.3010131690226705,7,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,16,F,white,nonhispanic,22401.82,23924.25,0.0,8.0,5.0,31.0
+a7961095-2107-2800-8993-a93dd0a91d95,0.0449501182472792,2,0,High prior inpatient encounters,41,M,white,nonhispanic,10392.46,3002.5,1.0,10.0,0.0,5.0
+f4f38a40-2d53-8273-6460-927d424b296d,0.0287618439448335,1,0,High prior emergency encounters; High prior inpatient encounters,2,F,white,hispanic,6166.639999999999,1212.88,0.0,7.0,3.0,3.0
+0d23f26d-34ff-f49a-53c8-907986ea04fa,0.2349242515778419,6,0,High medication count; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,31,F,black,nonhispanic,44200.4,41374.34,1.0,16.0,23.0,52.0
+8b39d546-3e1e-ef33-faa9-061dd7d8dc62,0.7489699648587345,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,37,F,asian,nonhispanic,247703.74,212717.9,0.0,17.0,10.0,82.0
+7f116ec2-58eb-a0d4-2682-7a0738b20b35,0.8028390830018516,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,35,F,asian,hispanic,370948.51,363561.24,0.0,11.0,4.0,105.0
+5640de8f-defe-9172-1a18-7a7d394564fc,0.1298480086532306,5,0,High medication count; High prior emergency encounters; High prior inpatient encounters,50,M,white,nonhispanic,24838.63,27150.28,1.0,16.0,13.0,35.0
+078df27f-f693-a4cf-9f23-872b9e3ab3d2,0.6186056416833994,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,78,M,white,hispanic,180847.91,89630.91,3.0,45.0,21.0,145.0
+61adca65-7bfe-93d6-9149-068a3e2ccafb,0.0908422700843497,4,0,High prior inpatient encounters; High prior outpatient encounters,36,M,asian,hispanic,31140.13,30383.51,0.0,17.0,9.0,46.0
+05c574c7-e9ae-6210-c713-65578f967c9b,0.0379083858489796,2,0,High prior inpatient encounters,5,F,white,nonhispanic,12573.51,10222.89,0.0,3.0,0.0,17.0
+0afc0e1f-71ef-2925-5991-9746ac2b39c7,0.0669045167856261,3,0,High prior emergency encounters; High prior inpatient encounters,42,M,white,nonhispanic,21710.06,24920.75,1.0,17.0,11.0,43.0
+1c52f358-e04b-774f-ff7a-fb454bafdd51,0.3459925186470893,7,0,High HEALTHCARE EXPENSES; High prior encounters; High prior inpatient encounters,56,F,hawaiian,nonhispanic,75309.3,57172.23,0.0,17.0,2.0,52.0
+a95e4b47-e6b0-2cab-c958-78e5919763b6,0.0659643567444775,3,0,High prior inpatient encounters,30,M,white,hispanic,12633.68,9007.5,0.0,9.0,0.0,15.0
+5465468a-cf0a-4006-3691-1525cfcd2da7,0.457238971113619,8,1,High prior emergency encounters; High prior inpatient encounters,17,F,asian,nonhispanic,34141.020000000004,39448.4,0.0,9.0,4.0,57.0
+cae6a21d-c915-c087-2f45-5cf4be824361,0.0700674881718431,3,0,High prior inpatient encounters,11,F,asian,hispanic,15666.78,11852.71,0.0,7.0,3.0,19.0
+48bfd83a-abf6-216b-8c93-a3151f278f07,0.1141464226875827,4,0,High prior emergency encounters; High prior inpatient encounters,12,F,other,hispanic,23542.7,20602.05,0.0,8.0,4.0,36.0
+74b884c6-cf44-89f7-c0fa-e4e07d98df7d,0.081431907276432,4,0,High prior inpatient encounters,13,F,white,nonhispanic,35686.91,36467.39,0.0,8.0,2.0,28.0
+dcfbedee-46c2-9331-c379-6943be733642,0.2465949828833615,6,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior inpatient encounters,41,M,asian,hispanic,18520.44,1841.34,2.0,14.0,2.0,3.0
+9b8aa92d-b861-91bb-6565-486a566f2324,0.2310515042094879,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,57,F,white,nonhispanic,51832.48,38384.29,2.0,21.0,14.0,53.0
+e9de4431-5532-6bbd-73fe-c50596f7a834,0.2941650868086388,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,59,F,white,nonhispanic,53221.98,30054.87,2.0,22.0,18.0,53.0
+af208568-907e-6bda-325c-01bda825af1c,0.245026203011196,6,0,High HEALTHCARE EXPENSES; High prior inpatient encounters,62,F,other,nonhispanic,40377.6,36086.71,1.0,15.0,2.0,32.0
+b165e716-3b46-4742-fe88-120b9a72acc9,0.6318487491737932,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,26,F,white,nonhispanic,108010.86,106195.95,0.0,14.0,5.0,44.0
+3380c328-ab9a-4be9-ef72-326d684e4775,0.3488818583004434,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,21,M,white,nonhispanic,20348.04,20645.1,0.0,9.0,3.0,30.0
+e8205174-a463-74a9-03ba-ab016a0fa17d,0.0288186566206319,1,0,High prior inpatient encounters,6,M,black,nonhispanic,12220.09,9067.02,0.0,5.0,3.0,15.0
+11aa0e00-b2ef-9fda-91c0-bec55982b179,0.1073737554233214,4,0,High prior emergency encounters; High prior inpatient encounters,14,M,asian,nonhispanic,27925.9,30870.56,0.0,10.0,4.0,48.0
+e5b562a5-0aab-dd45-a23a-c5195af7bc55,0.1582051075796403,5,0,High chronic condition burden; High condition count; High prior inpatient encounters,78,M,white,hispanic,32234.18,25048.46,2.0,20.0,1.0,42.0
+20c1564a-8ca1-7c60-c404-6233ec75e2bf,0.0295746716153919,1,0,High prior emergency encounters; High prior inpatient encounters,11,M,white,hispanic,3045.32,1501.25,0.0,6.0,2.0,3.0
+1dbb340b-5ed7-d4cb-54d8-2315a6f592ae,0.0132923505135649,1,0,High prior inpatient encounters,15,M,white,nonhispanic,10962.78,13943.52,0.0,5.0,2.0,25.0
+e726fa26-0af8-1b20-5ad1-c62aade8708d,0.3492820638704492,7,0,High prior total cost; High prior payer coverage; High chronic condition burden; High condition count,65,M,white,nonhispanic,151815.93,38491.91,2.0,28.0,18.0,65.0
+cd1bbcb1-45f9-b47c-0f77-e3b6f35c375d,0.1563257837724715,5,0,High condition count; High medication count; High procedure count; High prior emergency encounters,26,F,white,nonhispanic,43696.16,44795.36,1.0,20.0,15.0,69.0
+91021a1c-d2cc-0636-eb4b-67caa02e8e5f,0.564169405137954,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,59,M,hawaiian,nonhispanic,164959.57,91412.43,5.0,27.0,54.0,152.0
+29207612-5227-95c3-cdcd-d7085b8e28e1,0.5506597424925991,9,1,High prior inpatient encounters; High prior outpatient encounters,27,F,white,hispanic,23889.88,21969.04,0.0,16.0,9.0,30.0
+0630bed8-c3bd-b0ea-6777-3be822f0b24a,0.4211788505815276,8,0,High HEALTHCARE COVERAGE; High condition count; High medication count; High prior encounters,35,F,white,hispanic,28489.31,28887.27,0.0,20.0,12.0,40.0
+d5d3a243-3598-7eaf-7d76-ca3e8ed531c1,0.2742869735796166,6,0,High prior procedure cost; High prior payer coverage; High medication count; High procedure count,15,M,white,hispanic,67827.87000000001,72775.7,1.0,10.0,18.0,122.0
+e4cb0e77-78b4-eb53-8b2f-60fb85d9610f,0.25530802879149,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,35,M,black,nonhispanic,24894.96,24694.9,1.0,19.0,7.0,42.0
+5cd3af8d-6c5b-a875-3b26-7b749efd03ac,0.857873812170638,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,65,M,white,hispanic,668164.02,622374.18,4.0,56.0,44.0,792.0
+9050e158-3a76-5ff9-e008-1639a626faa8,0.3929597426493587,8,0,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,49,F,white,nonhispanic,32914.99,29044.95,1.0,14.0,3.0,13.0
+093ab550-8078-7919-4415-36fd9913a743,0.041036149735333,2,0,High prior inpatient encounters,10,F,white,nonhispanic,8184.220000000001,6807.12,0.0,4.0,3.0,11.0
+d8975e42-d438-5521-8223-22de2d4546e6,0.0270727018673591,1,0,High prior emergency encounters; High prior inpatient encounters,7,F,asian,nonhispanic,8174.22,5884.2,0.0,7.0,2.0,10.0
+8279178d-e14b-b9ba-4bd6-0f2cf933b5d2,0.8439877725051452,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,84,F,other,hispanic,234494.8,166590.03,4.0,46.0,81.0,147.0
+06d260f1-4512-cfea-57da-9e7c585284ce,0.0477054860680661,2,0,High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,32,M,white,nonhispanic,18060.03,15378.25,2.0,15.0,5.0,27.0
+1f9bb4e6-b7cc-80d9-c2a8-c98378fed3e8,0.0799572074714419,4,0,High prior inpatient encounters,3,F,white,nonhispanic,22529.46,17387.76,0.0,7.0,4.0,28.0
+feeae14a-d243-b319-e011-7ea0b6fb7e40,0.7934528735389315,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,48,F,black,hispanic,217060.91,183708.84,3.0,39.0,60.0,135.0
+b642dfbb-3505-98b4-f431-7c8cf417a01c,0.0429106678610787,2,0,High prior inpatient encounters,14,M,white,nonhispanic,12085.11,13292.41,0.0,4.0,0.0,24.0
+49da4a61-a2fa-2125-1619-9a644f5123e9,0.0913828600005093,4,0,High prior emergency encounters; High prior inpatient encounters,22,M,white,nonhispanic,25149.35,26955.28,0.0,11.0,3.0,22.0
+1d349a07-8618-0e25-09c6-75aad3cc1d3d,0.0480538367866027,2,0,High chronic condition burden; High prior inpatient encounters,46,M,white,hispanic,12155.44,12726.15,2.0,19.0,10.0,24.0
+84167da1-5b13-2d3d-9205-3b9f875afe89,0.801562114960094,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,74,M,asian,hispanic,141284.33000000002,109290.33,5.0,51.0,153.0,185.0
+8164f2d2-8948-3413-91ea-2609141ed705,0.7349988805327753,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High prior emergency encounters,25,F,white,hispanic,213528.24,210417.6,0.0,12.0,1.0,51.0
+1cc8e042-a25f-97ee-5f7b-917a56b9b11d,0.0713894660870688,4,0,High prior inpatient encounters,65,M,white,hispanic,27768.11,29549.69,1.0,15.0,1.0,31.0
+712ba2d9-0a09-c072-f18a-dfcb62699780,0.4212545192971301,8,0,High prior total cost; High prior payer coverage; High condition count; High procedure count,56,M,white,nonhispanic,90249.7,55950.02,1.0,29.0,11.0,75.0
+95e7138b-357f-ad10-7621-c614a87a29c1,0.7759612901292148,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,30,F,white,hispanic,420200.38,414201.17,1.0,19.0,3.0,138.0
+4a963989-0d8e-f954-2480-88a3908b0581,0.0277547527910125,1,0,High prior inpatient encounters,10,M,hawaiian,hispanic,12886.11,11709.75,0.0,6.0,2.0,19.0
+c1c0d5df-46e9-45d8-918c-68874b829f92,0.2625755096314695,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior inpatient encounters,61,F,white,hispanic,38491.5,28951.78,1.0,19.0,2.0,38.0
+7fa8dd0f-c60d-54f4-bd06-d4fbeea237aa,0.337397003082014,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High procedure count; High prior encounters,48,F,black,hispanic,61428.59,41251.76,2.0,18.0,2.0,59.0
+a93d56b5-5413-5dbd-96d9-349df95082ee,0.8032484433382995,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,62,M,white,nonhispanic,192741.66,141834.41,4.0,41.0,66.0,132.0
+23b2748f-f947-ab16-a59c-ec27c3dc2b88,0.2002920702716883,5,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,56,M,white,nonhispanic,52876.71,51946.2,2.0,18.0,5.0,45.0
+ee54e0ec-7e6f-7941-e6f4-c961e65ea608,0.0686398548453728,3,0,High prior inpatient encounters,3,F,white,nonhispanic,15589.82,10165.36,0.0,8.0,3.0,8.0
+4e2356e0-9b05-c644-ee94-36b0a383569b,0.4894314104557943,9,0,High prior total cost; High prior payer coverage; High chronic condition burden; High condition count,50,M,black,hispanic,119743.94,35338.11,2.0,26.0,7.0,49.0
+62feb046-b758-cbc9-24f4-d2f1b4ef0654,0.056706656420071,3,0,High prior inpatient encounters,14,F,white,nonhispanic,14718.930000000002,17875.88,0.0,8.0,0.0,32.0
+ae772ea8-dec6-5f68-b398-2cd2f1ecd97c,0.3286758083050523,7,0,High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,43,F,white,nonhispanic,27039.99,17761.3,1.0,16.0,3.0,32.0
+3c613937-edfc-a9ee-5587-82038cb29d44,0.0252528275347866,1,0,High prior inpatient encounters,10,M,white,nonhispanic,17836.660000000003,16213.5,0.0,7.0,4.0,27.0
+f8910f64-68e6-1b6b-6e8d-cc9a29d4f8e2,0.03105818640548,1,0,High prior inpatient encounters,4,F,white,nonhispanic,22663.32,19883.18,0.0,5.0,1.0,11.0
+f03f6894-54d8-6ab4-1022-284bd87ff7da,0.3447662631153524,7,0,High prior inpatient encounters; High prior outpatient encounters,26,F,asian,nonhispanic,35746.9,35597.07,0.0,12.0,4.0,28.0
+a91dacf0-75bd-e129-4d7f-b757cfc7a12c,0.7970251369157129,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,41,F,white,nonhispanic,224213.22,217323.25,0.0,11.0,5.0,67.0
+132c9d5f-b75d-6374-6883-32cbe92c9679,0.0770359199340004,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High procedure count; High prior inpatient encounters,41,M,white,nonhispanic,34742.23,35210.91,2.0,19.0,10.0,59.0
+c78e98b7-dabe-8c7a-74ff-c3e490a590e3,0.6421663691249809,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,84,F,other,hispanic,135484.42,137122.32,2.0,29.0,19.0,89.0
+0c315089-c68e-98c7-df00-4bccbe4920d7,0.7758663730758792,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,34,F,asian,hispanic,426374.08,418139.39,0.0,12.0,2.0,122.0
+ca94212e-8af1-d587-8ed0-8efaa8c8e8d7,0.8149600591516586,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,14,F,white,nonhispanic,368262.45,368449.02,0.0,6.0,5.0,58.0
+fc6b4fb7-0463-dd60-f0e6-1a83cccb821f,0.359401175599853,8,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,39,F,white,hispanic,33979.02,24952.51,0.0,11.0,0.0,8.0
+0e4a39dc-3819-8d0c-bc32-ca331074db53,0.1109266779857524,4,0,High chronic condition burden; High condition count; High medication count; High procedure count,42,M,white,nonhispanic,55046.32,49360.89,3.0,26.0,24.0,83.0
+2187c09d-f090-564d-8638-eb913d0345da,0.8035532907370958,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,23,M,white,hispanic,697803.14,689790.57,0.0,10.0,3.0,58.0
+253f603b-b2e7-5730-14ba-e5da5392dc93,0.3646853142396545,8,1,High chronic condition burden; High condition count; High prior encounters; High prior emergency encounters,68,M,white,nonhispanic,53124.86,21017.5,2.0,21.0,5.0,34.0
+65ec9832-a5d0-bc0b-2d49-313740b14032,0.0496429562103238,3,0,High prior inpatient encounters,6,M,white,hispanic,7527.76,5704.75,0.0,3.0,1.0,9.0
+a016668e-e249-6bd2-f7fd-fdd419597286,0.7738219325284214,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,45,F,white,hispanic,238247.81,164593.52,0.0,39.0,20.0,123.0
+cd1fa1ca-5f89-59d0-5a9d-98df4309437e,0.1667044056933506,5,0,High procedure count; High prior emergency encounters; High prior inpatient encounters,23,M,native,nonhispanic,46876.84,46289.87,0.0,7.0,1.0,77.0
+6dd65dfb-896e-eda7-8d46-f76df9b6b78b,0.0906067995462594,4,0,High medication count; High prior inpatient encounters; High prior outpatient encounters,27,M,asian,hispanic,28028.17,20895.39,0.0,18.0,14.0,30.0
+b0f6d7e6-8c25-2a8d-699d-8767d40c29f9,0.0778170714359658,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,52,M,white,nonhispanic,53819.68,48635.16,3.0,22.0,16.0,70.0
+330afbc9-5d0a-99e5-8f3d-08dd7751b65f,0.3610180343821989,8,0,High chronic condition burden; High condition count; High prior encounters; High prior emergency encounters,45,F,white,hispanic,53447.41,15913.25,2.0,25.0,3.0,27.0
+88a6e1de-49e8-0df0-fad8-8ba77fd5539b,0.487365240572824,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,30,F,white,hispanic,115152.41,94782.9,1.0,19.0,22.0,77.0
+d2b3863d-803c-c037-b60c-d467c166e293,0.2351263459696647,6,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,70,M,white,nonhispanic,99971.7,91406.65,3.0,22.0,17.0,48.0
+67db9750-4459-720e-cde2-60290167ccdc,0.4653800943676624,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,99,F,white,nonhispanic,146089.9,35202.56,3.0,30.0,17.0,59.0
+de942031-9014-7a6b-0005-a479d128178d,0.3543770836069855,7,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,78,F,white,nonhispanic,97853.24,65009.28,3.0,23.0,32.0,99.0
+fb245ec8-5eeb-5909-a3a7-e16c0aab14bf,0.4489106020960329,8,1,High HEALTHCARE COVERAGE; High prior emergency encounters; High prior inpatient encounters,75,F,white,hispanic,38920.39,15913.25,0.0,18.0,1.0,25.0
+4e25f22f-799d-57ab-51e6-8d8101702a66,0.0395168293749471,2,0,High prior emergency encounters; High prior inpatient encounters,27,M,asian,nonhispanic,16794.63,15414.75,1.0,15.0,1.0,25.0
+f17b5c3b-d83c-6fe2-4996-0a5bc811a6d9,0.0312627346707534,1,0,High prior inpatient encounters,21,M,white,nonhispanic,9256.88,11674.84,0.0,14.0,1.0,19.0
+d6510b31-8cc1-1f0e-3668-01402888d4f7,0.0964830290786023,4,0,High prior inpatient encounters; High prior outpatient encounters,4,M,white,hispanic,11832.19,8641.95,0.0,11.0,5.0,14.0
+37fcf709-06e6-78ce-6788-a152b927e077,0.0560639006233928,3,0,High medication count; High prior inpatient encounters; High prior outpatient encounters,4,F,other,nonhispanic,5528.46,2050.34,1.0,8.0,14.0,4.0
+3112f5f3-2e88-5abd-ac24-b5ec8a7c3413,0.4226387952902795,8,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,18,F,white,nonhispanic,36414.59,42804.92,0.0,10.0,5.0,51.0
+cc275ebe-ba99-2448-a89b-f1cbe0140243,0.3136529305202565,7,0,High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden; High condition count,53,F,white,hispanic,74794.78,42291.29,3.0,25.0,25.0,65.0
+309d167c-7c75-ab8e-c502-f43db21aea2b,0.4548599025555399,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,77,M,asian,nonhispanic,151253.55000000002,137589.29,2.0,42.0,32.0,161.0
+f9a59a6d-998c-ce39-12b6-6f6f89ce866e,0.2634446755840344,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,47,F,white,nonhispanic,58302.71,35220.27,4.0,31.0,21.0,56.0
+acafc71f-5b8c-017f-b008-23c66df8491d,0.3876443129615189,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,57,F,asian,nonhispanic,106128.77,105056.93,2.0,25.0,29.0,78.0
+67289883-b6e8-85d3-6775-a61c479c6554,0.4197801055155118,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High condition count; High prior inpatient encounters,62,F,white,nonhispanic,31377.7,24020.0,1.0,21.0,5.0,40.0
+a94010e0-e666-5b4b-2fd5-e69dff81c66f,0.1553537599782219,5,0,High chronic condition burden; High condition count; High medication count; High procedure count,59,M,asian,hispanic,46473.07,44336.86,3.0,21.0,15.0,63.0
+d75e2fe8-f5ab-47ad-5c5a-dcd5286c6804,0.0143717127358142,1,0,High prior inpatient encounters,4,F,white,nonhispanic,8556.36,6005.0,0.0,5.0,1.0,12.0
+b32f3639-22ed-a89c-d402-78a6d0a6d2fe,0.0347831282281616,2,0,High prior inpatient encounters,1,F,white,nonhispanic,5968.14,1546.13,0.0,3.0,0.0,3.0
+98366322-4b94-840e-2e73-5e2aa0042386,0.0594251995321636,3,0,High prior inpatient encounters; High prior outpatient encounters,15,M,white,hispanic,14826.44,22518.82,0.0,9.0,3.0,41.0
+9e0cca20-6e6b-fdab-e351-519893bd7da0,0.1860741452374988,5,0,High HEALTHCARE EXPENSES; High prior inpatient encounters,29,M,asian,nonhispanic,17385.64,18615.5,0.0,16.0,9.0,32.0
+89fc67ed-55e8-771f-67ab-ade3d58e9cdf,0.2068298114970927,5,0,High chronic condition burden; High condition count; High medication count; High procedure count,67,M,white,hispanic,52026.4,38732.25,4.0,24.0,18.0,65.0
+95e9ad10-f7c2-5a1e-84a9-9edf73d8c61a,0.2281395110300437,6,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,51,M,asian,nonhispanic,102787.64,100612.7,3.0,24.0,13.0,130.0
+2dae7025-c266-5887-1444-bcdc2adaaebf,0.4504445725983979,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,62,M,white,hispanic,84939.92,59854.94,5.0,43.0,38.0,84.0
+780a3842-72fc-660b-4732-cd0b4a2f47ae,0.0614500230485988,3,0,High prior inpatient encounters,10,F,white,nonhispanic,23428.9,21440.96,0.0,3.0,2.0,33.0
+e745392c-d74c-f5c5-37ee-4f0b9f2d7e3f,0.0215008940294241,1,0,High prior inpatient encounters,3,M,white,nonhispanic,11470.5,5889.41,0.0,12.0,2.0,10.0
+eefaa1dd-811a-15dc-7b22-50a4696294df,0.0424436739607655,2,0,High prior inpatient encounters,1,F,white,nonhispanic,4213.24,900.75,0.0,3.0,0.0,3.0
+58e8092c-7069-bba7-a958-5cf3ae5f01cd,0.2342304784629496,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,65,F,white,nonhispanic,58475.82,50109.79,3.0,26.0,13.0,83.0
+f8ad7844-d2f6-c5a5-e09a-010c6683abb6,0.4481121787550785,8,0,High prior total cost; High prior payer coverage; High prior emergency encounters; High prior inpatient encounters,68,M,white,nonhispanic,127682.58,10451.77,1.0,17.0,5.0,18.0
+67be2852-6b38-c62f-a77d-c2c419033022,0.3381272396724504,7,1,High HEALTHCARE EXPENSES; High medication count; High prior inpatient encounters; High prior outpatient encounters,44,F,white,nonhispanic,68423.95,55911.41,1.0,19.0,14.0,26.0
+f465d33c-c161-33dd-3314-28d001671027,0.1200727947302359,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,56,M,white,nonhispanic,80543.61000000002,28800.75,4.0,23.0,19.0,34.0
+214e4a93-93a3-2069-8358-e275a59957ea,0.0253578162931014,1,0,High prior inpatient encounters,0,M,white,hispanic,4895.35,1647.6,0.0,5.0,2.0,4.0
+3228f622-ae72-6f83-ed15-7d5399bf245c,0.2140887129178915,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,84,F,other,hispanic,47553.12,39723.61,3.0,24.0,24.0,44.0
+63703696-3f8e-0aae-1610-0f10b18080d8,0.5283427618701243,9,0,High prior procedure cost; High prior payer coverage; High prior inpatient encounters; High prior outpatient encounters,33,F,white,nonhispanic,79797.44,76856.95,0.0,14.0,3.0,24.0
+58949c9d-cc97-b717-cb3a-be97f213c860,0.0169359736591513,1,0,High prior inpatient encounters,7,M,white,nonhispanic,9146.11,7105.08,0.0,5.0,1.0,11.0
+0a9b8cc0-c6df-c809-7aef-c7b2707ac73f,0.03665111462736,2,0,High prior emergency encounters; High prior inpatient encounters,16,M,white,nonhispanic,19563.45,22662.49,0.0,9.0,3.0,34.0
+a576d73b-b57b-bda0-c4ce-558c5a4a0949,0.1455800320619136,5,0,High prior emergency encounters; High prior inpatient encounters,7,F,white,hispanic,14361.15,10783.5,0.0,8.0,7.0,10.0
+3d400f3f-2a3c-360b-62a8-32c5d56df57d,0.6828484636319349,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,19,M,asian,nonhispanic,155437.03,156573.62,1.0,14.0,17.0,51.0
+9427194f-a980-036e-79e7-c461f7d7a075,0.4460277097501453,8,0,High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,64,M,white,nonhispanic,77637.01,83753.46,3.0,37.0,55.0,140.0
+48bd647b-a071-ec3f-4f06-7e0230799044,0.4804879274740305,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,72,F,black,hispanic,106135.49,113001.88,3.0,44.0,65.0,152.0
+389a8924-1c08-810c-6c52-c774934f40d1,0.7513653549750294,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,30,F,native,hispanic,194647.36,190106.1,1.0,19.0,9.0,76.0
+e921af40-a4fd-1f2f-917a-b922ccf77849,0.0542585074373353,3,0,High prior inpatient encounters,34,M,white,hispanic,10602.43,9608.0,0.0,11.0,1.0,16.0
+8721be39-bc10-8f98-4241-e7cbab7c57e2,0.2967789492023122,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,61,F,white,hispanic,47215.18,42924.75,2.0,24.0,6.0,55.0
+8202acf1-c138-0366-3a24-5cb077c71e23,0.7306685621132867,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,54,M,black,nonhispanic,117878.03,118080.64,4.0,52.0,83.0,199.0
+c0ddbe7e-10c0-59b0-5ad9-f80a4574acaf,0.3044143989436597,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,57,M,white,hispanic,42049.72,45332.72,4.0,31.0,43.0,69.0
+f28785f3-ffb1-d460-1fea-71f0e849703b,0.1283392106040331,5,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,7,M,asian,nonhispanic,38788.9,12010.0,0.0,8.0,7.0,19.0
+3a3df7e0-c748-2565-a8e0-ed3eb413baa2,0.0199002440875994,1,0,High prior inpatient encounters,6,F,black,nonhispanic,9086.42,6980.65,0.0,5.0,1.0,12.0
+8bb52365-fe3e-a419-0e45-8987b418917f,0.0350302061402062,2,0,High prior inpatient encounters,3,F,white,hispanic,14055.46,9241.84,0.0,4.0,1.0,13.0
+db470967-94a3-c29f-c9be-63bc33dd15fd,0.4082155633816032,8,0,High HEALTHCARE COVERAGE; High medication count; High prior encounters; High prior emergency encounters,10,F,white,nonhispanic,25545.160000000003,20768.14,1.0,14.0,23.0,36.0
+6ce8f115-d281-1e65-975c-410ab62b4635,0.8936402998655073,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,77,M,asian,nonhispanic,386860.43,335387.81,5.0,72.0,276.0,398.0
+665044d0-86aa-8361-2964-cb18ce2f5c15,0.3839851801727629,8,0,High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,72,F,black,hispanic,69486.55,74265.58,4.0,49.0,27.0,122.0
+b197afb5-8864-f9e9-eb62-5b6388fa786c,0.0865408729407585,4,0,High chronic condition burden; High condition count; High medication count; High prior emergency encounters,29,M,white,hispanic,25336.730000000003,30252.65,2.0,22.0,14.0,51.0
+ae0a4e4f-49ba-7091-690c-b69915950342,0.0741927796786246,4,0,High prior inpatient encounters,13,M,white,nonhispanic,21691.32,20398.55,0.0,7.0,3.0,36.0
+f0a0038c-8811-7107-8b51-147137f78aa2,0.7310809795837657,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,59,M,hawaiian,nonhispanic,99503.74,130279.65,3.0,69.0,89.0,211.0
+33ef4eca-5324-2642-5b7d-78062f551bbd,0.0597375893198932,3,0,High medication count; High prior inpatient encounters,7,M,white,nonhispanic,13646.06,11167.59,1.0,7.0,16.0,17.0
+c238a7fb-ef0c-50fe-f8e1-d06c32a9c265,0.3691623399744529,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High prior encounters,21,F,white,nonhispanic,111868.6,95921.88,0.0,18.0,3.0,57.0
+b9890753-fd65-c76b-c48b-9753b40c4b47,0.029718623675143,1,0,High prior inpatient encounters,8,F,white,nonhispanic,2179.76,300.25,0.0,4.0,3.0,1.0
+6a874fc2-db50-3604-3f17-104b9e719b54,0.0277047668781799,1,0,High prior inpatient encounters,1,M,white,hispanic,7084.82,2699.51,0.0,6.0,4.0,5.0
+60453f2e-399e-1775-1212-45d3a0c63806,0.2639489227494489,6,0,High prior total cost; High prior payer coverage; High chronic condition burden; High condition count,56,M,white,nonhispanic,112853.63,54467.85,2.0,21.0,15.0,55.0
+fdfeb8d5-82a6-5ba4-11d6-d00451076a5c,0.7356834512926961,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,30,F,white,hispanic,237523.15,228494.97,2.0,17.0,8.0,71.0
+c21e0b07-b9ff-a775-ca6a-23eea91866b5,0.7990973689586277,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,45,F,white,nonhispanic,402400.58,387126.94,1.0,13.0,3.0,103.0
+6f5962d7-4f03-19ef-2601-9cafa74cccdc,0.3748977906932696,8,0,High HEALTHCARE COVERAGE; High chronic condition burden; High medication count; High prior inpatient encounters,44,F,white,nonhispanic,41160.2,35543.67,2.0,18.0,14.0,33.0
+d8de85fd-6f65-03b0-8f68-d15c31c83063,0.2167165064366778,6,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,77,M,asian,nonhispanic,95255.56,87389.6,4.0,23.0,17.0,48.0
+e21c0209-6cb5-9210-b70e-8196505f2eff,0.3601006709249568,8,0,High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,48,F,asian,nonhispanic,81140.3,80417.65,2.0,20.0,10.0,56.0
+b7279145-3a83-b0ce-c6d2-e5146578553e,0.4540153556384677,8,0,High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,56,F,asian,hispanic,84690.76,85998.72,5.0,35.0,38.0,113.0
+f07bda8f-ea0e-cb82-0303-c05a5465c2c7,0.7391240407692828,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,34,F,white,nonhispanic,283119.35,282256.87,1.0,24.0,25.0,99.0
+feaae8d9-4000-3cb5-e233-be19af798648,0.8360732348840468,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High medication count,21,F,white,nonhispanic,325300.48,317709.62,0.0,12.0,13.0,82.0
+bc28b047-f15e-43d0-6c50-424b4fbd6b16,0.0235484774256842,1,0,High prior emergency encounters; High prior inpatient encounters,10,M,other,nonhispanic,18122.35,16213.5,0.0,6.0,2.0,27.0
+57f741e5-8062-c9ad-389b-851660219be5,0.0812153964736267,4,0,High prior inpatient encounters,7,F,white,hispanic,20702.77,17897.2,0.0,5.0,3.0,19.0
+3b82fc00-e576-47d1-0eac-db811a021704,0.3327031785931857,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,66,F,white,nonhispanic,37373.47,36212.77,2.0,16.0,3.0,35.0
+16a74f4f-cb7a-01f3-dd7b-82c0817d8285,0.8732724566726517,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,76,F,white,hispanic,643430.95,581409.43,5.0,127.0,112.0,809.0
+55f4f4c7-34ae-c754-2df6-d29091ebd801,0.1463480099487659,5,0,High prior emergency encounters; High prior inpatient encounters,10,M,white,nonhispanic,50573.43,48098.46,0.0,3.0,1.0,14.0
+abdd69af-3af0-9698-7f27-94d8c9169cb3,0.7980144188246889,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,53,F,white,nonhispanic,115544.08,144008.52,3.0,58.0,74.0,243.0
+bed645b3-bc9f-6799-f9de-2f2f2f1808f4,0.6778057442491667,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,71,M,white,hispanic,182469.29,136970.28,2.0,26.0,13.0,82.0
+af741d3e-5ad2-3ad3-74a3-371b8878c6d5,0.3114680426231812,7,0,High condition count; High prior inpatient encounters; High prior outpatient encounters,34,F,white,hispanic,31274.710000000003,29035.26,1.0,25.0,9.0,43.0
+8a9f1e57-7eef-f408-3ddd-71c883e0c783,0.1359477177676482,5,0,High chronic condition burden; High condition count; High medication count; High prior encounters,59,M,white,nonhispanic,58227.29,26370.96,3.0,23.0,14.0,44.0
+7170dda1-2044-4f1d-68ce-6e7f1a82e256,0.2862625418109363,6,0,High prior total cost; High prior payer coverage; High HEALTHCARE EXPENSES; High prior emergency encounters,43,F,asian,nonhispanic,87870.09,16891.22,0.0,10.0,1.0,12.0
+abd1cbc9-2d79-bfc9-42cf-62bcf52afe2e,0.1476473450137594,5,1,High HEALTHCARE EXPENSES; High prior inpatient encounters; High prior outpatient encounters,25,F,asian,hispanic,41626.51,42102.78,0.0,14.0,2.0,27.0
+61e34925-ccf3-389c-f66b-f42d364663d8,0.0923064086424138,4,0,High chronic condition burden; High condition count; High procedure count; High prior inpatient encounters,53,M,white,hispanic,55674.96,50910.18,2.0,25.0,6.0,62.0
+4ef90311-8c76-7586-a57b-ee94e730b510,0.1922958583302172,5,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,61,F,white,nonhispanic,50277.43,42688.69,2.0,21.0,9.0,43.0
+161dafbf-2717-1931-9e3b-0b3ec9c21eb9,0.8741141517843896,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,73,F,white,hispanic,141418.48,175208.82,4.0,74.0,185.0,278.0
+62e7350d-5b1e-7eac-5e0f-a25c355deba6,0.0545848016823599,3,0,High prior inpatient encounters,0,M,asian,nonhispanic,5041.22,2702.25,0.0,4.0,0.0,3.0
+d165e82d-663d-76c7-1b2a-689a61da04b9,0.1731526499552244,5,0,High prior total cost; High prior procedure cost; High prior inpatient encounters,54,M,white,nonhispanic,88264.4,72014.59,0.0,17.0,0.0,45.0
+e7465dbb-92f2-ff4d-3c8e-115f0fa90f0f,0.3638593983385724,8,0,High HEALTHCARE EXPENSES; High prior inpatient encounters,27,M,white,nonhispanic,19548.26,22170.55,0.0,16.0,11.0,37.0
+67df05f6-d2a5-2512-5395-d2ebcd9b5ea0,0.0250403230572257,1,0,High prior inpatient encounters,37,M,white,nonhispanic,16679.870000000003,15785.82,0.0,10.0,1.0,21.0
+a352c401-3aa9-849c-9401-9eba43e5f846,0.055793966801635,3,0,High prior inpatient encounters,0,M,native,nonhispanic,0.0,0.0,0.0,0.0,0.0,0.0
+2e651522-b240-5091-ca27-28f09506d2be,0.1230934249237155,5,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,50,M,white,nonhispanic,29589.6,28393.99,1.0,16.0,1.0,36.0
+bf72547e-fdaf-8932-4e95-37c0a9093910,0.0364649087182594,2,0,High prior inpatient encounters,1,F,other,hispanic,5414.91,947.58,0.0,3.0,2.0,2.0
+f635f712-8349-1745-7622-724fc1cccb56,0.1511585550416828,5,0,High chronic condition burden; High condition count; High procedure count; High prior inpatient encounters,50,M,white,hispanic,53714.58,49289.22,2.0,31.0,8.0,67.0
+30498147-dda0-665f-f68b-1a6eaa5f4e9f,0.2860967357441058,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,10,M,white,nonhispanic,20456.89,18315.25,0.0,7.0,2.0,31.0
+5399fce7-ca24-d0f4-5b5c-a29e7af19a09,0.0336415920271768,1,0,High prior inpatient encounters,5,F,white,hispanic,4293.78,1362.46,0.0,4.0,0.0,3.0
+71b2357a-613b-dc7b-afc0-58257553a616,0.0298893493153371,1,0,High prior inpatient encounters,6,M,white,nonhispanic,6855.79,4804.0,0.0,3.0,1.0,8.0
+3e0c7408-fcf1-ba40-37c3-79542a0cee3e,0.3614774246855601,8,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High medication count,53,F,white,hispanic,42473.52,26643.38,2.0,22.0,13.0,42.0
+5041ab10-feb1-5e25-e243-3c57a6d6f14d,0.7669139054574236,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,29,F,white,nonhispanic,172528.34,162944.52,0.0,10.0,9.0,69.0
+51c5de3c-bafd-84d0-ce88-c3ee50acc2c8,0.0325306037779405,1,0,High prior inpatient encounters,38,M,hawaiian,hispanic,11902.39,7672.33,0.0,6.0,1.0,13.0
+d1191487-23d8-14d9-b845-789da1f97d97,0.1331302499789972,5,0,High chronic condition burden; High medication count; High prior inpatient encounters,65,M,asian,hispanic,25855.31,23616.55,3.0,14.0,12.0,28.0
+228fe5f0-739e-95b4-f992-c484395f8a63,0.3184096424408491,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High medication count,76,F,white,hispanic,57350.16,42653.45,3.0,32.0,18.0,43.0
+dcaf328f-ffc8-3597-a088-03cfa0f2dcda,0.0774639448252148,4,0,High prior emergency encounters; High prior inpatient encounters,32,M,asian,nonhispanic,30093.93,30782.6,1.0,19.0,11.0,51.0
+e3ab5de5-9262-0dd4-f6aa-e6aec382593c,0.7683971760753624,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,20,M,black,nonhispanic,251550.56,245092.92,0.0,13.0,16.0,49.0
+7982da70-655c-25de-fc0a-cba6c3660ce1,0.0444893996990044,2,0,High prior inpatient encounters,1,F,asian,hispanic,7081.57,2659.5600000000004,0.0,4.0,0.0,4.0
+d8985855-62f3-5ca6-d670-04dc139e9822,0.0361805093870653,2,0,High prior inpatient encounters,8,M,white,nonhispanic,2275.09,942.1,0.0,4.0,2.0,2.0
+d850182c-0955-15de-7771-b5d44e2961a3,0.0493092460285094,2,0,High prior inpatient encounters,10,M,black,hispanic,21245.93,19695.9,0.0,5.0,1.0,10.0
+69d3a43e-aac0-261f-ead2-f4962df02bc0,0.300147889514007,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior inpatient encounters,63,M,black,hispanic,26436.27,21918.91,2.0,23.0,7.0,37.0
+fae4fbe4-f029-795e-6ac8-6759750c0a37,0.6025423913196042,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,47,F,white,hispanic,94405.43,79254.65000000001,1.0,12.0,6.0,30.0
+65e1d51f-44cf-aa14-97fa-35c81752eb3e,0.0359798841221152,2,0,High prior inpatient encounters,43,M,asian,nonhispanic,18570.0,13764.12,1.0,16.0,0.0,23.0
+51b2e50d-4133-d81a-c16b-9aea2b5f3866,0.2880851928926098,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,26,M,white,nonhispanic,14765.21,13183.6,1.0,13.0,10.0,22.0
+64dd627e-76e6-fa5e-b7e2-7bc549783de3,0.0283250140202435,1,0,High prior inpatient encounters,2,M,white,nonhispanic,9733.46,5028.6900000000005,0.0,9.0,0.0,8.0
+a3f684f4-d5da-5fe9-4812-14797d0c9af7,0.1840269775004955,5,0,High prior inpatient encounters,23,F,asian,hispanic,22704.8,20297.78,0.0,9.0,1.0,11.0
+4ac75c61-4faf-b088-ec6a-fd1b0c5f2878,0.8431026106540854,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,76,M,hawaiian,nonhispanic,175755.07,213708.29,4.0,88.0,93.0,355.0
+a768d968-aee6-f4f2-e97e-6df8f3f505b9,0.5936001483071484,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,19,F,white,hispanic,251985.97,254335.13,0.0,14.0,11.0,115.0
+ff0fb373-da59-1794-177f-7879abb1abc8,0.0990587328988202,4,0,High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,46,M,white,nonhispanic,33995.18,15012.5,1.0,14.0,0.0,24.0
+0e5f4c88-d5dd-fc14-c338-7cb1382ad643,0.040990746720601,2,0,High chronic condition burden; High prior inpatient encounters,41,M,black,nonhispanic,7310.54,2734.44,2.0,10.0,0.0,5.0
+48e662b0-5e74-2403-1b70-6f1af703dd29,0.1450148946777544,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,39,F,white,nonhispanic,41155.240000000005,23334.35,2.0,16.0,10.0,39.0
+9906b30c-e02d-1291-90d4-e7f2aa26db2f,0.0781527798101232,4,0,High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,27,M,white,hispanic,6519.68,4539.78,1.0,12.0,0.0,9.0
+87afc78e-451a-0c82-63a7-dc6b174caf4f,0.0777318674567514,4,0,High prior inpatient encounters,30,M,black,hispanic,20873.58,5404.5,0.0,11.0,0.0,9.0
+28fabe2a-17c5-716c-ac07-fa44472415c1,0.2728894829149561,6,0,High chronic condition burden; High condition count; High procedure count; High prior emergency encounters,65,M,white,nonhispanic,51820.14,53886.49,4.0,25.0,9.0,80.0
+e9a704cb-77bf-d4b0-7344-20c17af1047b,0.0330058705624927,1,0,High prior emergency encounters; High prior inpatient encounters,8,M,asian,hispanic,8466.900000000001,7167.68,0.0,7.0,1.0,13.0
+3305c412-0093-30f7-9b54-8a0f34e9a068,0.2623335500909736,6,0,High chronic condition burden; High condition count; High medication count; High prior encounters,58,M,hawaiian,nonhispanic,35448.28,31786.81,4.0,31.0,31.0,53.0
+3964f192-0e64-c2fd-22fb-55ed29d49126,0.4372434105542972,8,0,High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden; High condition count,45,F,white,nonhispanic,83522.0,60184.14,2.0,27.0,14.0,65.0
+c2fb3cf0-0ab0-f3c8-b973-c1db22d4d531,0.4845597224201234,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,27,M,white,nonhispanic,182897.21,180847.8,2.0,16.0,11.0,22.0
+232e017f-f8d1-5a71-9c80-7f0e97fa4aaa,0.1317862554069699,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,76,M,hawaiian,nonhispanic,62622.24,13044.0,2.0,17.0,4.0,23.0
+7ad0eb71-57c4-de69-d9dc-197ee90b98f8,0.1098782632703823,4,0,High prior emergency encounters; High prior inpatient encounters,6,F,white,nonhispanic,32708.77,30231.89,0.0,9.0,2.0,35.0
+82286867-feba-301c-812f-93da51a1e975,0.3487448491967948,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,52,F,asian,hispanic,59059.14,36657.51,3.0,18.0,9.0,41.0
+fc131c69-e161-42ea-7a32-4e418d684f34,0.2782559799432172,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,20,M,white,nonhispanic,12946.84,18658.74,0.0,9.0,2.0,30.0
+a4bc7bff-9116-10f8-54f7-ec15255749dd,0.206541712557653,5,0,High HEALTHCARE EXPENSES; High prior inpatient encounters; High prior outpatient encounters,20,F,white,nonhispanic,10013.67,12051.11,0.0,12.0,11.0,22.0
+835e9298-70a9-a689-319a-620116de3bbd,0.0510104249353839,3,0,High prior inpatient encounters,21,M,asian,hispanic,2649.78,1801.5,0.0,6.0,0.0,3.0
+7932f301-3c52-16e5-b3d8-26208a3c719d,0.8323161417734296,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,55,F,white,nonhispanic,230528.41,194676.27,4.0,34.0,173.0,220.0
+5e311f30-4e16-1252-78a5-3775ed936626,0.0198912937030748,1,0,High prior emergency encounters; High prior inpatient encounters,7,F,white,hispanic,8513.56,5913.91,0.0,8.0,1.0,3.0
+40a18bca-a31b-cf35-9797-b13c969bc309,0.7397615340489402,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,21,F,white,nonhispanic,198950.61,197168.84,0.0,8.0,3.0,58.0
+7f437bc0-c7c3-803b-ae2e-c2a54d2911eb,0.0214362668392156,1,0,High prior inpatient encounters,4,M,white,nonhispanic,13935.55,12128.93,0.0,6.0,2.0,20.0
+c3089afe-2d56-43f3-037c-7992b467a1bc,0.2360534777085728,6,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,16,F,white,nonhispanic,29975.16,34109.09,0.0,8.0,4.0,41.0
+34dcf318-d3fe-5d4d-8443-c7e514863182,0.0356251166706438,2,0,High prior inpatient encounters,1,F,white,nonhispanic,5108.59,686.5799999999999,0.0,3.0,0.0,2.0
+10657c89-2a46-4d68-ad63-4079c15f8a99,0.2294536676634314,6,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High medication count,36,M,white,nonhispanic,31544.66,34436.73,4.0,20.0,15.0,58.0
+0a7a621f-14d8-60e8-2aca-0b050f317054,0.0502465324659969,3,0,High prior emergency encounters; High prior inpatient encounters,12,M,white,hispanic,11335.2,9656.04,1.0,6.0,11.0,18.0
+730a56e9-3444-85a6-0b01-a2f1c42f819a,0.0508390975480649,3,0,High prior inpatient encounters,21,M,black,nonhispanic,10255.54,14412.0,0.0,7.0,1.0,23.0
+15c11d50-6797-491f-008b-cca4c5d3da0c,0.3480775269477451,7,0,High prior procedure cost; High chronic condition burden; High condition count; High medication count,62,M,white,nonhispanic,71231.48,65739.94,4.0,36.0,61.0,96.0
+f705f6bc-5ba0-92bb-9fed-0d81c5508b43,0.3470984291230752,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,25,F,white,hispanic,45037.9,43220.34,0.0,12.0,2.0,28.0
+7050d4ce-0977-c01b-0402-4a053f4417a5,0.5698938660708833,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,37,F,white,hispanic,248276.32,240651.51,0.0,11.0,3.0,56.0
+412895cc-745a-ffe9-7e88-8e03f8f7a058,0.8142458333402017,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,16,M,black,hispanic,779484.54,775454.53,0.0,3.0,3.0,86.0
+4d05cdfe-8d83-5568-dc2a-dc15b95984d0,0.4464650382098112,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,58,F,white,nonhispanic,103489.26,63025.2,1.0,24.0,7.0,61.0
+66de2117-7136-51a2-84fd-0882e1766560,0.0434379714547603,2,0,High prior inpatient encounters,13,M,white,nonhispanic,21157.31,22290.56,0.0,6.0,3.0,40.0
+28e8ea3b-cffe-c592-c34a-4016a2cb3362,0.0386095842106211,2,0,High prior inpatient encounters,47,M,white,nonhispanic,8662.17,10474.3,1.0,12.0,1.0,17.0
+14b43178-c22a-8347-0b37-314066428f3e,0.2898854655209149,6,0,High prior total cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,98,M,white,nonhispanic,119407.6,58459.33,4.0,31.0,17.0,60.0
+cdc4fd89-ad9e-e6a8-54ec-66fc60a5866d,0.4801401123533326,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,76,M,white,hispanic,164337.99,26121.75,4.0,28.0,21.0,43.0
+e313d10d-ca65-2086-3e5b-fc7333e65548,0.864783555225293,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,67,F,white,nonhispanic,178337.89,164795.6,4.0,55.0,124.0,242.0
+4a3dd8e8-8899-ac2e-0fe1-d67a8e374954,0.825308053366469,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,17,F,white,hispanic,631082.5,626685.53,0.0,4.0,5.0,68.0
+9ee82be3-2f69-fe8d-03c8-b85fdb4e5992,0.8209816222548448,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,13,M,asian,hispanic,282338.71,279779.7,0.0,7.0,6.0,57.0
+74738f3b-b5b9-f248-c6ee-e35df187b5a1,0.1500217563566076,5,0,High chronic condition burden; High condition count; High medication count; High prior encounters,64,M,white,nonhispanic,31341.24,18915.75,4.0,23.0,17.0,31.0
+a26b6280-29db-9dd1-21f9-27308315212a,0.0317642796115353,1,0,High prior inpatient encounters,6,F,white,hispanic,8312.18,5711.26,0.0,5.0,1.0,10.0
+84c6c017-f446-ec99-5003-4f40633ba2b5,0.0557611378555354,3,0,High prior emergency encounters; High prior inpatient encounters,17,M,white,nonhispanic,19554.960000000003,27766.82,0.0,6.0,2.0,50.0
+235ae5d6-0e9b-caae-d582-1a49e96bb7b8,0.3403181299036459,7,0,High prior procedure cost; High prior payer coverage; High chronic condition burden; High condition count,40,M,white,nonhispanic,78457.06,89304.51,4.0,47.0,28.0,136.0
+2744acb7-9a61-eda5-7dc9-5ea349ef9634,0.7367165609425306,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,56,M,white,nonhispanic,277314.19,229284.82,3.0,24.0,238.0,270.0
+1e8c6679-37d7-9b28-8e06-552e0baf0325,0.2084790590332578,5,0,High prior inpatient encounters,12,F,white,nonhispanic,24775.550000000003,24189.29,0.0,9.0,4.0,33.0
+d8baf5de-c82b-03cc-e62c-13a44352c3f0,0.0486991043673315,2,0,High prior inpatient encounters,4,M,black,nonhispanic,4335.58,1801.5,0.0,3.0,0.0,3.0
+d716eb60-efd1-7e79-cb8f-ec64fa1da69d,0.04387520743786,2,0,High prior emergency encounters; High prior inpatient encounters,15,M,white,hispanic,16871.81,21028.81,0.0,8.0,2.0,38.0
+ae3c0e10-ab24-556e-b2e7-4a320281f767,0.62946249161802,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High prior emergency encounters,24,F,asian,hispanic,111961.71,110034.79,0.0,11.0,4.0,44.0
+ab82e6c6-1770-f5c0-909d-7c5434f61697,0.0379947704933498,2,0,High prior inpatient encounters,2,M,white,hispanic,7756.44,2768.91,0.0,6.0,0.0,5.0
+5d68927e-5ff4-defb-392c-3390e26c1e4f,0.7974218560886134,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,31,F,asian,nonhispanic,180718.6,177421.33,0.0,9.0,3.0,63.0
+a2d40c37-c21d-b3d3-2e13-ebf3cf3f7b4e,0.0777081328321142,4,0,High prior inpatient encounters,7,M,native,hispanic,7842.81,6248.58,0.0,3.0,1.0,11.0
+5c3a5bcb-f472-9276-cd98-19c34969be74,0.783124055056115,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,19,M,white,nonhispanic,220088.62,221387.19,1.0,10.0,11.0,47.0
+6a8f0592-e920-315c-e873-6c9cb2d571a7,0.0230549988790542,1,0,High prior inpatient encounters,2,F,white,hispanic,6245.65,1458.86,0.0,5.0,1.0,3.0
+ee6dc4cd-bebb-cb85-6432-562513ed9a9f,0.3184453041583466,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,50,M,white,nonhispanic,26689.5,25700.67,1.0,13.0,3.0,43.0
+b2b2e0eb-bc53-8bc1-4f15-74f3ad599742,0.3219016073180456,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,51,F,white,nonhispanic,36643.79,25421.25,2.0,14.0,3.0,28.0
+88dc2ee2-abf3-4522-193f-9a89a40faae9,0.0270091316857822,1,0,High prior inpatient encounters,1,F,white,hispanic,6929.64,2507.63,0.0,5.0,0.0,5.0
+163c77e2-b17f-3a74-6712-be3d237da57c,0.0626810252883215,3,0,High prior inpatient encounters,10,F,asian,hispanic,8974.26,7506.25,0.0,6.0,1.0,13.0
+540a11be-e3ce-1cad-d68d-697feed38350,0.0128284536662223,1,0,High prior emergency encounters; High prior inpatient encounters,3,M,other,nonhispanic,13796.6,8359.34,0.0,7.0,1.0,6.0
+215f9b8f-4385-1490-4dac-bbe69dbe3fef,0.0304923674461236,1,0,High prior inpatient encounters,2,F,white,nonhispanic,7859.97,2872.44,0.0,5.0,0.0,4.0
+db44eb5c-9ef3-4693-9d75-3e873fe94a4f,0.0327192380168385,1,0,High prior inpatient encounters; High prior outpatient encounters,28,M,white,hispanic,16108.31,16814.0,1.0,13.0,1.0,28.0
+bf80df5e-6310-8322-a9ef-f9e3583f6aca,0.0427266835527061,2,0,High prior inpatient encounters,0,F,white,nonhispanic,0.0,0.0,0.0,0.0,0.0,0.0
+06c88e9b-bcc2-d689-28f8-c7f874a26e53,0.0489060491442501,2,0,High prior inpatient encounters,8,F,asian,hispanic,12379.03,10420.02,0.0,4.0,1.0,18.0
+a49799b7-f9f7-e1ad-7e83-4ae9f04aae5b,0.2989975205341077,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters,74,F,white,nonhispanic,22955.57,22324.89,2.0,15.0,2.0,38.0
+a8eb15b9-683e-e146-88c1-ae20d3302751,0.2793200006414075,6,0,High prior procedure cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden,53,F,asian,hispanic,77276.48,72206.94,2.0,23.0,1.0,29.0
+f27fbc24-fa52-3251-3fd9-0f94bdbe2bfa,0.2642495027507758,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High procedure count,65,F,white,nonhispanic,59361.29,55091.07,2.0,18.0,2.0,91.0
+6eb2a414-0400-948d-370c-d74d3b74af7a,0.2842093498527782,6,0,High prior procedure cost; High prior payer coverage; High procedure count; High prior emergency encounters,10,F,white,hispanic,84444.71,82055.39,0.0,10.0,3.0,85.0
+857f5361-bb37-396f-9a8a-8cddd5e2e69a,0.8276732499247169,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,73,M,white,nonhispanic,171453.01,187727.19,4.0,43.0,66.0,137.0
+ab1235a3-fb00-9674-95a4-2c1ddce6e4b0,0.3231051043347364,7,0,High prior inpatient encounters; High prior outpatient encounters,26,F,white,hispanic,21379.14,20823.61,0.0,7.0,4.0,14.0
+7a5e907e-d7ce-4e03-8f48-bcc9693d5a6e,0.3044294715507902,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,59,F,white,nonhispanic,29806.25,17450.53,2.0,18.0,1.0,30.0
+dedc2908-6b6c-9d60-6f8d-641ee3d96e4c,0.0755329143646391,4,0,High prior inpatient encounters,20,M,white,nonhispanic,20092.25,25274.66,0.0,12.0,3.0,44.0
+959adb82-21b2-8251-17b6-8feecc772984,0.3835044324336419,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,65,M,white,nonhispanic,160270.61000000002,84293.20999999999,4.0,26.0,24.0,56.0
+a72acc2d-c730-872c-f9e6-2c0df7970a4e,0.21699172251166,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High procedure count,71,F,other,nonhispanic,59179.58,46839.0,2.0,22.0,3.0,79.0
+387874e6-31b8-96d8-00cb-b03e95513437,0.1612374804202015,5,0,High prior inpatient encounters; High prior outpatient encounters,26,F,white,nonhispanic,20133.67,18053.61,1.0,9.0,1.0,21.0
+47f95a06-3353-2edf-318a-b8c8e50eb598,0.1414812862064413,5,0,High chronic condition burden; High prior inpatient encounters,54,M,white,hispanic,21404.8,14426.78,2.0,13.0,5.0,25.0
+ea27e326-9c65-27f2-ca5a-dbb82900565a,0.0509574992523307,3,0,High chronic condition burden; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,48,M,white,nonhispanic,29187.24,27831.48,2.0,18.0,2.0,21.0
+c0b6f58d-9a81-8e5e-1cf9-d584ec4b7aa5,0.0343199051253409,2,0,High prior emergency encounters; High prior inpatient encounters,12,M,white,hispanic,9904.990000000002,10217.04,0.0,5.0,0.0,18.0
+e2673edf-9817-e426-70a0-9cf85e5ffa33,0.0212702691720882,1,0,High prior inpatient encounters,3,M,white,nonhispanic,11265.94,6288.28,0.0,7.0,3.0,12.0
+a5de1da4-a317-709b-2a75-7b0d530be782,0.121051703511565,4,0,High chronic condition burden; High medication count; High prior emergency encounters; High prior inpatient encounters,28,M,white,hispanic,23450.26,26149.55,2.0,17.0,15.0,46.0
+1ca5e467-179c-c27c-70ec-764b0b2ad15f,0.3104927773138642,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,60,M,white,nonhispanic,50240.0,42769.86,4.0,18.0,7.0,29.0
+c6ba5ede-c9f4-7d6a-1a04-060c96126516,0.1781850535189292,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior emergency encounters,61,F,white,nonhispanic,65159.5,57981.75,3.0,22.0,9.0,26.0
+8b0dc976-c08d-38d7-2d54-4964de014845,0.1421953359210493,5,0,High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,59,M,white,nonhispanic,23429.22,21151.58,2.0,18.0,4.0,36.0
+08f0dfbd-120a-b5c0-17a1-017ae4c60bcd,0.4832113246584363,8,1,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,64,F,native,nonhispanic,24601.45,19816.5,3.0,18.0,5.0,33.0
+bea72653-bbeb-b06a-768e-f2f32d1f2fb7,0.7900168662472157,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,29,F,white,nonhispanic,219848.98,217006.93,2.0,16.0,7.0,62.0
+bde6153d-3c75-ef7f-bb3c-f1b6713d2c7c,0.2981514553688282,7,0,High medication count; High prior emergency encounters; High prior inpatient encounters,8,M,white,nonhispanic,11423.36,6427.1,1.0,5.0,15.0,10.0
+cbce5f3d-9c53-4432-4d04-636f83245146,0.0192701168547347,1,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,5,M,white,nonhispanic,11668.0,9869.63,0.0,9.0,4.0,17.0
+50aa7a90-a64e-3c07-f69b-3a22336ee9b4,0.0416456053904523,2,0,High prior inpatient encounters,6,M,white,nonhispanic,15617.02,13511.25,0.0,3.0,1.0,22.0
+1be455da-84e7-5088-581f-a1e2d0d764d2,0.4296122631440241,8,0,High prior procedure cost; High prior encounters; High prior inpatient encounters; High prior outpatient encounters,40,F,white,nonhispanic,73441.59,69675.25,1.0,12.0,3.0,39.0
+92468dd0-cc66-0ebe-2fa9-e9cc068e09cc,0.2705901341762437,6,0,High procedure count; High prior inpatient encounters,17,F,white,hispanic,32657.24,37886.12,0.0,9.0,5.0,67.0
+d92cf769-1daf-581e-20d3-776560d6c5bf,0.0408142478435738,2,0,High prior inpatient encounters,14,F,white,nonhispanic,3003.8,7940.76,0.0,2.0,1.0,16.0
+4c7b8d03-378a-991b-82d9-715f1cfb2fe1,0.8869836793214997,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,94,M,white,nonhispanic,217788.41,307157.03,5.0,135.0,614.0,509.0
+14eeb433-ddf8-0eee-260c-19dfefeaa275,0.2599638925838882,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,75,F,asian,nonhispanic,57483.23,46887.04,3.0,26.0,26.0,80.0
+75858ed6-1a87-9d66-8848-4ab3c310c8d6,0.385228045784367,8,0,High prior procedure cost; High HEALTHCARE EXPENSES; High prior encounters; High prior inpatient encounters,47,F,white,nonhispanic,83536.76,83434.32,0.0,12.0,2.0,48.0
+c99bbf91-3056-7124-c204-c55fddade67d,0.5375780375026503,9,1,High HEALTHCARE COVERAGE; High medication count; High prior inpatient encounters; High prior outpatient encounters,27,F,white,nonhispanic,19746.620000000003,20417.0,0.0,16.0,17.0,34.0
+85f946d5-a032-3f88-8b02-510f6ec2a5ac,0.272261918453256,6,0,High chronic condition burden; High prior encounters; High prior inpatient encounters; High prior outpatient encounters,33,F,white,nonhispanic,63127.23,56582.08,2.0,14.0,2.0,41.0
+5acc3405-7704-0047-ef41-757acbe0d3a8,0.0436924873837088,2,0,High prior inpatient encounters,34,M,white,nonhispanic,25808.89,23553.6,0.0,14.0,2.0,35.0
+55bf9997-856b-a2bf-e49f-8d0632cdf4a1,0.562352464580755,9,1,High HEALTHCARE COVERAGE; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,48,F,asian,hispanic,40267.14,35609.6,1.0,15.0,5.0,47.0
+ef68dd83-99e5-c4a9-0518-14be324509c1,0.1830655985504745,5,0,High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,50,M,black,nonhispanic,24780.9,29124.25,2.0,16.0,5.0,49.0
+82e8ac70-5e83-d44e-30e8-d8ccb346178f,0.7608819253905611,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,68,F,asian,hispanic,104127.99,131255.81,4.0,74.0,88.0,219.0
+1a368808-b61d-d86d-6ba6-92ff46fa326f,0.1594893923696396,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,43,F,white,nonhispanic,41387.47,21934.86,2.0,22.0,12.0,37.0
+2cb4c064-af31-b55d-ae81-ac4587d6db56,0.3031845703838118,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,60,F,white,nonhispanic,40624.77,39530.34,2.0,18.0,8.0,36.0
+a52be362-660a-6183-dd45-bbae95170884,0.06086446322852,3,0,High prior inpatient encounters; High prior outpatient encounters,13,M,white,hispanic,14668.77,15241.84,0.0,10.0,3.0,29.0
+4093a625-bac4-3048-8aab-b9b9e5b6d3c9,0.0121453978926027,1,0,High prior inpatient encounters,8,F,white,nonhispanic,3710.59,1550.84,0.0,4.0,2.0,2.0
+f2597221-e646-081c-db8b-f2563b32250e,0.1511381622744398,5,0,High prior emergency encounters; High prior inpatient encounters,18,M,white,nonhispanic,42392.41,50509.03,0.0,13.0,3.0,54.0
+857f3740-72a3-22ec-6e7b-212181318908,0.8226562219054153,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,26,F,white,hispanic,209883.05,149622.05,0.0,20.0,12.0,81.0
+2ac38fa1-3c60-a358-ddd9-dc23e28f9a8f,0.1461424657149158,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High medication count; High procedure count,76,M,white,nonhispanic,57047.6,54045.0,3.0,17.0,16.0,90.0
+c054d0d6-b198-e6e7-054e-3811276c6db7,0.0836222965579554,4,0,High chronic condition burden; High condition count; High medication count; High procedure count,65,M,white,nonhispanic,62947.57,61355.35,3.0,24.0,12.0,59.0
+5ecdd245-dd56-ad15-a9f4-6e6c5c7a601c,0.7693259489170251,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,16,M,white,hispanic,648384.6,643426.58,0.0,7.0,4.0,75.0
+8c1a2043-c68f-9a32-9953-bd741fe706c2,0.695659583102016,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,19,M,white,hispanic,142306.94,150952.4,1.0,18.0,25.0,86.0
+f0398dd7-e2ec-b380-4bba-60dc7f17ef9b,0.7489143874616667,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,25,F,white,hispanic,484840.86,466038.63,1.0,21.0,2.0,138.0
+8ccd5409-e376-ee1d-61fa-4c1d1cfed3b9,0.0510005767579998,3,0,High prior emergency encounters; High prior inpatient encounters,13,M,white,hispanic,22201.070000000003,22530.82,0.0,9.0,2.0,38.0
+190d6ecc-178f-1415-fe35-4eea61179545,0.5927390623509657,9,0,High prior total cost; High prior procedure cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES,55,F,asian,nonhispanic,102807.51,107058.18,4.0,65.0,64.0,167.0
+cfa011d1-4874-bb64-8ad3-6af5d1067a9b,0.0390958311563483,2,0,High prior inpatient encounters; High prior outpatient encounters,1,M,white,nonhispanic,7664.86,2914.77,0.0,6.0,6.0,5.0
+a6291111-be70-fbae-0d72-c0f41eb20a9a,0.0722449495774268,4,0,High HEALTHCARE EXPENSES; High prior inpatient encounters,60,M,asian,hispanic,31496.83,29844.74,1.0,10.0,1.0,22.0
+b6ddc788-6e0a-056e-408e-c456fba84f2e,0.0727561511363297,4,0,High prior inpatient encounters,18,M,white,nonhispanic,15607.330000000002,19771.4,1.0,11.0,1.0,34.0
+2e9ce048-0de4-afe7-ce69-70c34329f069,0.3634488525938712,8,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,103,F,white,nonhispanic,71212.91,23964.09,3.0,35.0,30.0,39.0
+b5cef249-62ec-bc37-0274-6da09aef430d,0.2513354007797853,6,0,High prior procedure cost; High HEALTHCARE EXPENSES; High procedure count; High prior emergency encounters,32,F,asian,nonhispanic,82691.16,78194.1,0.0,8.0,3.0,63.0
+c13ec6d9-6500-e555-89fe-5d0c683438ec,0.0293696829256162,1,0,High prior inpatient encounters,1,F,white,hispanic,5422.27,1201.0,0.0,2.0,2.0,1.0
+52134b31-880a-32df-57d6-76083fed2fd2,0.0536551179429994,3,0,High prior emergency encounters; High prior inpatient encounters,6,M,white,nonhispanic,23743.54,19916.2,0.0,6.0,5.0,26.0
+a57fb133-923b-abe2-e5e7-663300d76d64,0.4702998269414605,8,0,High prior inpatient encounters; High prior outpatient encounters,31,F,white,nonhispanic,12107.03,15449.39,0.0,15.0,8.0,26.0
+0d979fc4-9705-8f29-ddb9-abbc78623bf7,0.0717458931974386,4,0,High prior inpatient encounters,12,M,other,hispanic,11569.45,10258.98,0.0,3.0,0.0,18.0
+cc58ee31-35f8-77ad-1062-8d80e953213e,0.8674396840900916,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,58,M,white,nonhispanic,202626.57,206450.81,4.0,83.0,110.0,295.0
+47144e8a-87fa-9004-7d4b-6374266eb65c,0.6830008184513638,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,49,F,white,nonhispanic,187744.73,127866.41,2.0,19.0,16.0,37.0
+284ed6b3-71a8-ce80-30df-c392b1774307,0.0324039844830093,1,0,High prior inpatient encounters,37,M,white,nonhispanic,15810.600000000002,15004.45,1.0,17.0,4.0,26.0
+6a7eb6bf-2e59-7388-ade1-52c3c73a0886,0.7617733562211204,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,33,F,white,hispanic,174044.03,167468.16999999998,1.0,18.0,17.0,71.0
+0130fa61-a3ba-7a9e-6154-43c0243d6424,0.3336444181782673,7,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,29,F,white,nonhispanic,54201.08,49095.21,0.0,9.0,4.0,47.0
+1690d489-8475-5a5b-ed5a-925ef6fec60b,0.035647656991451,2,0,High prior inpatient encounters,15,M,white,nonhispanic,13665.55,22451.09,0.0,5.0,2.0,42.0
+2285551f-f1f0-1156-6e0f-903074791436,0.2490083584810808,6,0,High prior procedure cost; High HEALTHCARE EXPENSES; High prior encounters; High prior emergency encounters,41,F,white,nonhispanic,77374.96,63696.89,1.0,13.0,1.0,41.0
+3942534b-e31f-c184-327a-26042a06a8d2,0.02616569983748,1,0,High prior inpatient encounters,9,M,white,nonhispanic,15152.52,12910.75,0.0,5.0,0.0,21.0
+cdb938c0-d360-ab26-e843-d336e1d670f2,0.452180282097311,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,19,F,white,hispanic,117535.82,125434.04,0.0,30.0,14.0,104.0
+b70cbf76-fcf2-7eda-767e-77c01c2f5dda,0.3875631062914265,8,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,27,F,white,hispanic,29504.95,28177.32,1.0,15.0,3.0,45.0
+4aa04346-2298-0d83-883c-2b4dc2298805,0.0924817575416143,4,0,High prior inpatient encounters; High prior outpatient encounters,17,F,other,nonhispanic,6384.1900000000005,8786.029999999999,0.0,4.0,4.0,17.0
+478df32f-9f6c-1c32-c8c6-c3b218fe6bc7,0.069858621786271,3,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,7,M,white,nonhispanic,35429.11,32975.05,0.0,9.0,4.0,12.0
+0a9b70dd-797d-8a26-c68d-34e53ea1dd1d,0.0298613915990157,1,0,High prior inpatient encounters,5,F,white,hispanic,10382.61,8021.23,0.0,6.0,2.0,12.0
+9878952d-13df-5a60-cd5e-9ee899b8d46c,0.7008857666373904,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,26,F,white,nonhispanic,173255.05,166558.13,1.0,9.0,1.0,59.0
+9ebec39f-d75b-e19b-0fbf-11b076dfaa33,0.0288166661398084,1,0,High prior emergency encounters; High prior inpatient encounters,5,F,white,nonhispanic,16834.63,13326.24,0.0,5.0,2.0,20.0
+e2cd0a7d-48e7-8af6-23d2-292573833438,0.0291836183301345,1,0,High prior emergency encounters; High prior inpatient encounters,7,F,asian,hispanic,10079.24,7806.5,0.0,5.0,2.0,13.0
+3552e0df-8e24-f780-57ae-e294c1575296,0.3579444120291285,8,0,High HEALTHCARE COVERAGE; High condition count; High prior inpatient encounters,25,M,asian,hispanic,26142.4,32727.25,0.0,21.0,8.0,53.0
+48eecfff-9345-20ae-1673-7f344d447b88,0.2425599585884629,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,38,M,white,hispanic,11941.78,7312.32,1.0,8.0,1.0,12.0
+6f3b1274-9769-1a12-5394-b401112a7d77,0.7758809497718084,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,31,F,asian,nonhispanic,429733.98,417246.13,1.0,22.0,6.0,127.0
+d91e64c0-519d-617d-6874-8799b74d47da,0.0352425054112378,2,0,High prior inpatient encounters,49,M,white,nonhispanic,8068.68,9608.0,1.0,13.0,5.0,15.0
+6111fe35-dadb-84cf-bbac-e40f75d65c10,0.2682989070995877,6,0,High prior procedure cost; High prior payer coverage; High chronic condition burden; High condition count,57,M,white,hispanic,70932.2,66948.73999999999,3.0,22.0,18.0,71.0
+83594b6d-56dd-4d63-fc11-cbcc754a716f,0.274607430917561,6,0,High HEALTHCARE COVERAGE; High chronic condition burden; High medication count; High prior inpatient encounters,72,F,white,nonhispanic,40212.07,31738.1,3.0,17.0,12.0,21.0
+5a834607-4602-0c0c-9049-22455b356b44,0.7686143207582926,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,26,F,white,nonhispanic,490212.09,410954.7,1.0,22.0,9.0,144.0
+4ca3c2cb-eb7b-a979-0368-49b8a0686879,0.141888074357772,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,91,M,hawaiian,hispanic,60887.47,31374.49,2.0,16.0,6.0,53.0
+c0af463d-cab7-ee39-0bb0-87fd7b019873,0.4366127270520141,8,0,High HEALTHCARE COVERAGE; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,43,F,white,nonhispanic,28643.18,23009.07,1.0,13.0,7.0,20.0
+55320a25-203b-9b59-88cc-c6b4d6662a3c,0.0429623260447229,2,0,High chronic condition burden; High prior inpatient encounters,49,M,asian,nonhispanic,12651.65,7806.5,2.0,12.0,0.0,13.0
+3f3249f4-b337-62fe-932e-c60756e114c6,0.2978053515215653,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,62,F,asian,hispanic,34141.49,29836.32,2.0,25.0,14.0,50.0
+33608855-3dfc-50a6-6534-75c72f20f902,0.3486248943292415,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High prior inpatient encounters,56,F,white,hispanic,30299.41,18103.3,3.0,21.0,11.0,31.0
+56a21bf1-c7ae-db47-c4ec-0f6ee684c272,0.3334188939881177,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior inpatient encounters,56,F,black,nonhispanic,25243.26,22218.5,2.0,17.0,0.0,37.0
+a65756c3-550a-ff28-b7ad-6c7bd563e48d,0.1746086002207812,5,0,High prior inpatient encounters; High prior outpatient encounters,19,F,asian,hispanic,19808.47,25719.28,0.0,9.0,3.0,46.0
+e18a5670-c541-14c9-bb64-b13d82c81f33,0.0715445558889795,4,0,High prior inpatient encounters,12,M,white,hispanic,3864.94,3816.59,0.0,3.0,0.0,7.0
+824cc1b4-6bd4-21f1-a559-e74f3a37260f,0.2493626020375849,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,49,M,black,nonhispanic,16802.65,10700.31,3.0,17.0,9.0,18.0
+d3c54f95-6192-9dba-0669-0140afe114bf,0.7604054434604631,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,45,F,white,hispanic,175508.72,171389.77,0.0,13.0,3.0,61.0
+8befe1cb-07eb-43ac-6207-d8671e47c53e,0.6097525742297198,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,39,F,white,nonhispanic,113883.91,108161.24,1.0,9.0,5.0,51.0
+b4425715-90fe-3b16-6b3b-45e9ece52a5b,0.3739230873231643,8,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,58,F,white,nonhispanic,31036.52,23761.89,2.0,19.0,10.0,42.0
+2a3c9fb3-f25c-4982-6802-307764c46aee,0.7939237943419083,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,13,F,other,hispanic,168296.61,169695.02,0.0,5.0,5.0,49.0
+e2de9443-287f-4e8d-75fb-2995e47aa65c,0.3129242333325542,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,97,F,white,hispanic,53798.35,11409.5,3.0,19.0,4.0,19.0
+21897b8e-8fe9-d090-5ac7-550cc0a5a7e7,0.1012995327090708,4,0,High medication count; High prior inpatient encounters; High prior outpatient encounters,17,M,white,nonhispanic,21952.27,25695.58,1.0,8.0,17.0,40.0
+3145c590-b056-ba9e-3539-905f6c8ea43c,0.0997223751674881,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior inpatient encounters,56,F,white,hispanic,54009.64,39341.17,3.0,20.0,7.0,54.0
+593f9e48-3e6a-df1c-577f-3227ebeddaf7,0.0658803048419726,3,0,High prior emergency encounters; High prior inpatient encounters,11,F,white,nonhispanic,28151.660000000003,25878.92,0.0,8.0,2.0,22.0
+b6a22560-6a19-4d97-68c6-df372a031753,0.1859446295577169,5,0,High chronic condition burden; High condition count; High procedure count; High prior emergency encounters,74,F,white,nonhispanic,76460.22,40239.04,3.0,27.0,10.0,68.0
+17a27aed-e1be-8db6-c42c-7d230cca2033,0.0345875729652987,2,0,High prior inpatient encounters,17,M,white,nonhispanic,10892.76,13299.57,0.0,6.0,1.0,23.0
+161d54bf-64ec-8680-d655-2760be627e8d,0.7310065921911577,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,56,F,white,nonhispanic,182683.42,160042.25,2.0,28.0,16.0,117.0
+96061e3a-b005-cdff-c9a9-cf003c92afda,0.1082991648902558,4,0,High prior emergency encounters; High prior inpatient encounters,13,F,white,hispanic,39167.44,38030.94,0.0,11.0,2.0,42.0
+cf33dfca-bd78-675d-f521-ababda6904c6,0.3155796564289897,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,70,M,white,nonhispanic,35023.53,24862.85,3.0,27.0,40.0,42.0
+f3830afd-ecaf-f90e-ae3f-13aa100837e4,0.7138923866522834,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,30,F,asian,nonhispanic,165179.86000000002,116002.19,3.0,19.0,11.0,42.0
+69f02f9e-1071-80a6-6331-fb9da120ddf0,0.0475951795392401,2,0,High prior inpatient encounters,26,M,white,nonhispanic,3666.79,2208.56,0.0,6.0,0.0,4.0
+4e85570d-b867-98c3-a625-944d72fe4793,0.060286834662403,3,0,High prior emergency encounters; High prior inpatient encounters,28,M,white,hispanic,9221.84,8523.119999999999,0.0,6.0,0.0,13.0
+a6b901a0-0861-47ed-2839-f0e0b8300236,0.0573351468731284,3,0,High prior emergency encounters; High prior inpatient encounters,14,M,other,hispanic,23245.300000000003,27881.11,0.0,8.0,1.0,38.0
+7b8e698e-a4dc-1169-dc89-2d20b6f89ed5,0.6897732603267037,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,43,F,white,nonhispanic,162024.81,68815.01,2.0,17.0,7.0,31.0
+c89e8957-668e-dd6a-96c6-853ecd1f162d,0.0554637289885132,3,0,High prior inpatient encounters,14,F,white,hispanic,9594.2,13097.28,0.0,3.0,2.0,23.0
+73987ef2-c969-2631-3033-1d41809deae7,0.1370376946495669,5,0,High condition count; High medication count; High prior encounters; High prior emergency encounters,21,M,white,hispanic,36975.59,41321.35,1.0,21.0,12.0,51.0
+a9ec81d6-089d-b787-9718-741d43e4c351,0.8406692732682443,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,14,F,white,nonhispanic,374085.2,356848.08,0.0,15.0,7.0,78.0
+d0c1ba61-ced1-40ee-923e-8b5b1be5d1a2,0.0171037117737855,1,0,High prior emergency encounters; High prior inpatient encounters,10,F,asian,nonhispanic,10193.64,7904.83,0.0,5.0,2.0,13.0
+4b117589-60f4-defb-cb13-7490b248cb4f,0.7416798625754378,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,38,F,white,hispanic,261166.72000000003,254982.16,2.0,17.0,12.0,88.0
+3b95ae46-e509-62c5-2362-ed815df24159,0.4737622136845745,8,0,High prior procedure cost; High prior payer coverage; High prior emergency encounters; High prior inpatient encounters,47,M,white,nonhispanic,77542.32,76164.84,0.0,10.0,4.0,26.0
+b5503e57-79a5-9e36-46c2-91d4cf677ca4,0.3166441612078018,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,56,F,white,nonhispanic,40773.28,17954.420000000002,1.0,17.0,1.0,17.0
+7a20d774-8deb-2c67-bcca-69fc1af524b8,0.1042081311923266,4,0,High medication count; High prior emergency encounters; High prior inpatient encounters,38,M,white,hispanic,16382.13,17714.75,1.0,19.0,13.0,30.0
+ee42d63d-f963-f76d-ce1a-9697c4b71215,0.2111029046467488,6,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,16,F,black,nonhispanic,34313.97,37612.35,0.0,7.0,8.0,48.0
+1eff78be-6468-16cf-c5f0-77a2ceba5448,0.0518743089130302,3,0,High prior inpatient encounters,0,M,white,nonhispanic,0.0,0.0,0.0,0.0,0.0,0.0
+04d9dcdd-5a54-8eec-62cf-cab7ace5da4f,0.5548988114041347,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,38,M,white,nonhispanic,94812.38,64760.49,0.0,15.0,10.0,45.0
+1bc80f40-71f3-4781-0a6f-874f5196ce20,0.0578986734061707,3,0,High prior inpatient encounters,28,M,asian,hispanic,12193.67,14454.96,1.0,16.0,5.0,25.0
+cd0a945a-ee56-631f-692e-ce067c158af2,0.0167884477438313,1,0,High prior inpatient encounters,4,M,white,hispanic,12578.95,9136.09,0.0,5.0,1.0,16.0
+d8286231-9e7e-063c-3172-f06cf0d605f9,0.3890152704378766,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior inpatient encounters; High prior outpatient encounters,40,F,black,hispanic,38806.06,35391.45,0.0,8.0,2.0,28.0
+bfd861ab-9aec-d849-d9d5-7ef66e00384b,0.1615284161904539,5,0,High prior inpatient encounters,18,F,white,hispanic,12496.71,16910.08,0.0,8.0,1.0,30.0
+e6820f9d-5c62-8440-5f48-397ea81f88c0,0.2416308914411812,6,0,High prior total cost; High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,39,F,white,nonhispanic,95032.46,11109.25,0.0,15.0,11.0,18.0
+9d166548-c8bd-8c79-6179-406523e68a08,0.024880325293233,1,0,High prior inpatient encounters,1,F,white,nonhispanic,8340.89,3918.88,0.0,6.0,0.0,5.0
+84fedb96-6678-e8f9-58c2-67c0fbd1ba71,0.0270000127771474,1,0,High prior inpatient encounters,2,M,white,nonhispanic,10836.37,6049.58,0.0,7.0,0.0,7.0
+acaacda5-68db-bde3-00ab-d633654a7bee,0.1036729802079693,4,0,High prior inpatient encounters,12,M,white,nonhispanic,34448.25,13247.03,0.0,5.0,2.0,22.0
+87be2ea7-733f-5bb6-f87c-237f5b7c4994,0.2496343435830895,6,0,High HEALTHCARE EXPENSES; High condition count; High procedure count; High prior emergency encounters,54,F,asian,hispanic,53396.17,48671.57,1.0,27.0,8.0,81.0
+ee1f59a4-6174-b404-d089-fcba1cc5f7f7,0.5076750682455614,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,29,M,white,nonhispanic,116161.79,70463.9,0.0,14.0,14.0,47.0
+5f23899c-e48b-3660-16a3-88ac33bc6ba4,0.0654528454092427,3,0,High prior inpatient encounters,14,F,black,nonhispanic,16999.21,17854.07,0.0,5.0,3.0,32.0
+aec974d4-2944-30bc-4aa2-635f3681d575,0.5681986872441291,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,15,M,white,nonhispanic,184269.45,189242.48,0.0,5.0,2.0,64.0
+ff12527a-1347-d6b7-536b-1941f55b5f08,0.5938453632279351,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,18,F,white,hispanic,221296.34,224137.06,0.0,10.0,4.0,76.0
+32ff932b-aa3c-0e88-c7f1-fa0848cead31,0.0731946768719005,4,0,High prior procedure cost; High chronic condition burden; High condition count; High medication count,56,M,white,nonhispanic,68018.57,62963.14,4.0,24.0,19.0,60.0
+c39cd4b8-dc57-71a2-e465-7a6d7a97f86b,0.4056783435207838,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,63,M,white,hispanic,87634.3,44148.81,5.0,34.0,41.0,70.0
+d892ee0d-48df-ba66-5ec3-42179f908ee8,0.2974250297139061,7,0,High HEALTHCARE EXPENSES; High prior inpatient encounters; High prior outpatient encounters,43,F,white,nonhispanic,26546.93,6041.03,0.0,12.0,0.0,11.0
+899164d3-5e6d-96e4-d77e-de6dcbb1e410,0.126056955880312,5,0,High prior emergency encounters; High prior inpatient encounters,51,M,white,nonhispanic,21369.06,20717.25,1.0,17.0,6.0,35.0
+37468290-1258-3400-9ea6-0113bed0834f,0.7281887770219502,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,37,F,asian,nonhispanic,311144.3,213706.11,1.0,22.0,5.0,65.0
+c2ca69cd-3729-7a8c-3f09-d39d41dc6164,0.7423535210443388,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,43,F,white,nonhispanic,220985.51,220534.46,1.0,23.0,10.0,91.0
+ddaedd9d-e374-fb3c-e126-d858770b0d8a,0.5743025375412568,9,0,High prior total cost; High prior procedure cost; High HEALTHCARE COVERAGE; High condition count,20,M,white,nonhispanic,133348.12,137111.28,1.0,26.0,21.0,164.0
+445cb89a-84f0-f701-af81-2f5ca84a0709,0.2314493878266475,6,0,High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,48,F,white,nonhispanic,63440.47,62896.84,2.0,21.0,20.0,61.0
+83af58e9-caa9-1f04-4437-718ca551cce4,0.2123183400829388,6,0,High prior inpatient encounters,50,M,white,nonhispanic,15890.81,15496.03,1.0,12.0,0.0,14.0
+e6b04f9a-5ce7-07a8-e72b-fc19890990b1,0.7490337080996727,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,57,M,white,nonhispanic,219375.09,179870.08,4.0,27.0,160.0,201.0
+bb44cf04-067f-71de-ad3c-32ef89ae408c,0.1381135693275316,5,0,High prior inpatient encounters,30,F,white,nonhispanic,12135.91,3939.28,1.0,8.0,1.0,8.0
+939fe08a-663e-9d41-7119-f9b96a497fe0,0.3276670106078355,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High medication count; High prior inpatient encounters,61,F,white,nonhispanic,41910.68,35019.7,4.0,18.0,14.0,28.0
+4d02eccc-28be-2b0c-1856-8e00dec11bd2,0.4471933843536049,8,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,25,F,white,hispanic,37393.64,39481.21,0.0,10.0,3.0,28.0
+8fcca7b8-9536-9776-c81b-605bada73080,0.3781629914383063,8,0,High HEALTHCARE COVERAGE; High condition count; High prior inpatient encounters; High prior outpatient encounters,58,F,white,nonhispanic,36807.15,33287.38,1.0,20.0,4.0,57.0
+0d90424c-2bb5-067e-9ac1-c1c05791b24e,0.0336972758011798,1,0,High chronic condition burden; High condition count; High prior inpatient encounters,30,M,white,nonhispanic,13176.56,17073.92,2.0,20.0,8.0,30.0
+76536033-056a-d5a7-033a-c3bf7b741cd6,0.0532416963702955,3,0,High prior inpatient encounters,34,M,white,nonhispanic,16775.010000000002,21134.6,0.0,14.0,4.0,35.0
+acf35c1a-85d6-e952-a76a-954c0a5c4a2a,0.0520552297319084,3,0,High prior inpatient encounters,18,M,black,nonhispanic,15768.14,19575.64,0.0,10.0,0.0,33.0
+0991aabf-e844-aeab-b7d2-db6b423ff689,0.0626648559590996,3,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,5,F,asian,nonhispanic,24029.22,20870.52,0.0,9.0,2.0,34.0
+51f3f355-61cf-5135-4212-dadbf41c7ff0,0.0917844766824162,4,0,High prior inpatient encounters,5,F,white,nonhispanic,21332.66,18073.26,0.0,7.0,5.0,25.0
+baad0d30-5d3a-f5f6-96d0-e29797bde7b2,0.0540086659241782,3,0,High prior inpatient encounters,0,F,white,hispanic,0.0,0.0,0.0,0.0,0.0,0.0
+2a7976a4-2366-e257-972e-e2ba0c46d16c,0.639752627395179,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,58,M,white,nonhispanic,267125.29000000004,171805.71,5.0,27.0,43.0,61.0
+835679ca-bf52-2f3b-391b-e8d2d91b1dcd,0.0572574488954969,3,0,High chronic condition burden; High medication count; High prior emergency encounters; High prior inpatient encounters,48,M,white,nonhispanic,17175.7,16491.45,2.0,14.0,13.0,27.0
+14fd05b2-1b06-25bb-8f64-bb2c2064d1c0,0.1758001510435446,5,0,High chronic condition burden; High condition count; High medication count; High prior inpatient encounters,75,M,white,hispanic,71359.88,58073.09,3.0,23.0,26.0,30.0
+1f4e1fc0-f92b-cf66-472e-40b9741d5ac2,0.239997667734584,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,42,M,white,nonhispanic,16591.370000000003,11572.5,1.0,15.0,3.0,21.0
+69e4f537-ab6a-578a-3a54-174be71aebbe,0.2833193551063846,6,0,High prior inpatient encounters,9,M,hawaiian,nonhispanic,10240.83,7596.5,0.0,8.0,3.0,13.0
+38beeaee-0c24-5bc5-03d0-bd0966fc3927,0.4753717381672523,8,0,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High procedure count,23,F,asian,hispanic,240607.88,237041.56,1.0,18.0,3.0,82.0
+9cfb979c-97d9-db4a-564c-35f3206bb74b,0.331637307289132,7,0,High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden; High condition count,56,F,white,nonhispanic,65910.62,62538.52,2.0,30.0,19.0,73.0
+db95393c-c230-088a-d8fd-321bf88c5cd0,0.2931126941870349,7,0,High prior payer coverage; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden,71,F,white,hispanic,84647.29000000001,55321.05,2.0,28.0,36.0,93.0
+9f2839dd-2046-d3b1-c836-033e75567c59,0.115868538835701,4,0,High prior emergency encounters; High prior inpatient encounters,55,M,native,nonhispanic,23967.06,25596.74,1.0,13.0,3.0,30.0
+6179e639-afd8-d1ce-9dc1-a078044775bd,0.2970769096200592,7,0,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden,52,F,white,hispanic,104137.01,81541.91,3.0,33.0,40.0,109.0
+478df3e8-d712-1e71-18d4-b2a0006a0367,0.0461901766450994,2,0,High prior inpatient encounters,0,F,white,hispanic,0.0,0.0,0.0,0.0,0.0,0.0
+10e37f3f-0490-9aab-30b0-c11865c71c67,0.1388867204205218,5,0,High chronic condition burden; High condition count; High medication count; High prior emergency encounters,59,M,white,nonhispanic,53378.73,22277.85,2.0,21.0,16.0,37.0
+d7ed2cdc-09e9-3b47-7bf4-5f229a7806e4,0.0302659329719723,1,0,High prior inpatient encounters,3,M,white,nonhispanic,9484.93,3886.56,0.0,9.0,2.0,8.0
+6e4f6985-804e-a458-c8cb-e91f0a8b9054,0.1892640133440999,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,45,F,white,hispanic,54295.47,47361.95,2.0,13.0,2.0,19.0
+6c902325-7289-2025-ded3-05d7efa65a38,0.3129487031873952,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,62,F,white,nonhispanic,46379.84,39398.32,2.0,23.0,23.0,57.0
+244924cf-ce55-c35b-a706-ce03289f1f5e,0.3196771799684604,7,0,High HEALTHCARE COVERAGE; High medication count; High prior emergency encounters; High prior inpatient encounters,43,M,asian,hispanic,24202.84,24620.5,0.0,19.0,12.0,39.0
+4cfe5f7d-c911-b6e9-8fc8-73344bc06faa,0.2989412367177698,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High medication count,69,M,asian,hispanic,58682.26,34829.0,4.0,21.0,50.0,58.0
+601a927d-4452-72cd-5c03-902c9753841f,0.0296038687593209,1,0,High prior emergency encounters; High prior inpatient encounters,13,M,white,nonhispanic,18131.96,11057.38,0.0,6.0,1.0,21.0
+164f3339-b300-f291-2175-25afd27c1c3f,0.0719159556383116,4,0,High medication count; High prior emergency encounters; High prior inpatient encounters,5,M,white,nonhispanic,11823.43,7983.93,1.0,10.0,14.0,13.0
+7ee4c78a-8723-5046-1100-c9b6cab5c00f,0.0659716824838906,3,0,High medication count; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,6,F,white,nonhispanic,6961.93,4203.5,1.0,8.0,16.0,6.0
+b65bbe14-3817-ec49-d94f-3603e4fad00d,0.0363781299404448,2,0,High prior inpatient encounters,4,M,white,nonhispanic,7312.73,4495.89,0.0,6.0,0.0,6.0
+0423ac18-6d18-7734-fa09-4489093cf542,0.513865706057918,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,74,M,white,nonhispanic,182247.66,177844.44,4.0,30.0,32.0,95.0
+542bafe3-2b14-74b6-36a0-ac7836d29db0,0.6756255005559383,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,59,M,white,hispanic,193741.3,122719.57,5.0,21.0,28.0,74.0
+a6bd81ae-ca91-823c-6979-8f629af0011c,0.3398879281697208,7,0,High prior procedure cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden,37,F,black,nonhispanic,81758.77,74277.85,2.0,18.0,11.0,56.0
+8db9548b-53af-745e-f839-d91c97b69dc3,0.2133349208491697,6,0,High HEALTHCARE EXPENSES; High condition count; High prior inpatient encounters; High prior outpatient encounters,52,F,white,nonhispanic,53008.5,37999.78,1.0,23.0,6.0,40.0
+59284984-e78b-4e9f-e9ab-9cf7b649a4ee,0.8185403581464054,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,28,F,white,nonhispanic,432740.68,427151.52,0.0,15.0,3.0,115.0
+b9684c12-acc7-14be-156f-68009c5f5fbf,0.5834881762519287,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,52,F,white,hispanic,105174.8,65967.73,1.0,14.0,4.0,58.0
+1599da04-bc1a-5dab-8ce0-e669113056fd,0.0296170293364326,1,0,High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,48,M,white,nonhispanic,8686.47,1801.5,2.0,10.0,1.0,3.0
+9c14d5a1-a7a7-7997-566b-ea7955b9e207,0.2156241257272621,6,0,High chronic condition burden; High condition count; High procedure count; High prior encounters,47,M,white,hispanic,59985.22,47538.93,2.0,27.0,6.0,79.0
+d1e4bd17-81fa-e172-b85c-480beed9f9ab,0.2477583060715953,6,0,High prior inpatient encounters,18,F,white,nonhispanic,15779.88,21051.44,0.0,8.0,2.0,35.0
+14fe24f3-d451-1fda-a9f5-b1b0c3549b2c,0.0323832836406001,1,0,High prior inpatient encounters,1,M,white,nonhispanic,6420.28,2281.03,0.0,5.0,0.0,5.0
+eda6d33d-74a9-259c-8f23-5fdfbefc6529,0.0467393703508821,2,0,High prior inpatient encounters,4,F,asian,hispanic,2660.05,952.73,0.0,3.0,0.0,2.0
+c55765d3-40a2-e865-2707-d176bc8813f9,0.0513906222458876,3,0,High prior inpatient encounters,21,M,white,nonhispanic,8136.3,8407.0,0.0,9.0,1.0,14.0
+d5bfc2db-0d9b-871a-2660-8f7e903a5cf5,0.4589909683285461,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,45,M,white,hispanic,139894.06,131215.08000000002,3.0,26.0,19.0,79.0
+3162beda-bdfe-5627-e957-69b047cf6fe2,0.0191525358901881,1,0,High prior emergency encounters; High prior inpatient encounters,2,F,white,nonhispanic,8116.04,2879.52,0.0,9.0,2.0,6.0
+7c4420cb-2f69-b2a9-e276-aea70bcd8427,0.6680251180311539,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High prior inpatient encounters,32,F,white,nonhispanic,120116.77,116964.29,1.0,10.0,1.0,38.0
+a8f54de9-eebd-0688-cc71-3baa89ee9a60,0.0546700957431627,3,0,High medication count; High prior inpatient encounters; High prior outpatient encounters,42,M,white,hispanic,17227.52,19314.9,0.0,14.0,13.0,32.0
+e5a23e3f-3b73-ab33-8730-763cffb468cc,0.7457232079202004,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,26,F,white,nonhispanic,229824.21,223231.71,1.0,12.0,3.0,65.0
+8e59bb8d-0709-f382-449f-89c1669874d6,0.2979869748170674,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High medication count,61,F,hawaiian,nonhispanic,14489.94,8893.2,2.0,17.0,16.0,15.0
+251f4342-1a19-e21f-f5b1-8bab8b9d3955,0.0993154831903977,4,0,High prior emergency encounters; High prior inpatient encounters,29,M,white,nonhispanic,35690.06,41366.04,0.0,18.0,9.0,54.0
+4faced7b-2776-8f81-55c7-f8c36dad9220,0.0573663802178991,3,0,High prior inpatient encounters,10,F,white,hispanic,1513.31,300.25,0.0,3.0,0.0,1.0
+c4049ba0-d09b-6bb0-aeec-3c351403d260,0.3389484462361418,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,58,F,asian,nonhispanic,64533.39,27510.53,2.0,18.0,5.0,36.0
+5c225746-399e-09c7-e9f6-fba92005d6cc,0.2161039198274949,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,56,F,white,nonhispanic,48216.06,35219.04,2.0,18.0,2.0,37.0
+b8c5dfb4-86f8-3f3d-5187-5571ce2b5ff1,0.030564329908663,1,0,High prior inpatient encounters,1,M,white,hispanic,7119.43,2332.64,0.0,5.0,2.0,4.0
+de6d1b74-0d2d-6ce4-60fd-c6d306c69875,0.1649197864645108,5,0,High prior inpatient encounters; High prior outpatient encounters,17,F,white,nonhispanic,29651.97,32795.49,0.0,7.0,6.0,50.0
+462e4f2b-c44f-6ee1-8f2b-6179ed3c00c1,0.0168781026495216,1,0,High prior inpatient encounters; High prior outpatient encounters,9,F,white,nonhispanic,8110.559999999999,5104.25,0.0,6.0,2.0,10.0
+29eac513-39c8-ee4b-563a-578648d126b7,0.057649758077311,3,0,High prior emergency encounters; High prior inpatient encounters,37,M,asian,hispanic,4311.38,3939.28,1.0,8.0,0.0,8.0
+b34e831e-9c3a-d4cd-3893-343806c37104,0.0412135924634399,2,0,High chronic condition burden; High prior inpatient encounters,47,M,asian,nonhispanic,23857.09,19880.36,2.0,14.0,2.0,33.0
+e8abaa01-1e94-bd0d-8797-e093b8eb282a,0.3271246823965817,7,0,High prior total cost; High prior procedure cost; High prior encounters; High prior inpatient encounters,30,F,other,nonhispanic,91950.21,85420.95,1.0,14.0,5.0,31.0
+9b175c03-1b18-5d61-648a-dc7ef0b5d054,0.063079844160522,3,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,57,M,white,nonhispanic,38873.08,35657.65,2.0,17.0,9.0,49.0
+1919a7bd-7249-593b-cd7b-39c6fff3ebe2,0.4638012385915113,8,1,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,57,F,asian,nonhispanic,49027.73,45168.78,3.0,29.0,15.0,65.0
+bf2c09d1-f685-3e0b-21a4-70c5e9e6ec48,0.098505821931635,4,0,High prior inpatient encounters; High prior outpatient encounters,37,M,white,hispanic,16661.9,16814.0,1.0,17.0,7.0,29.0
+8f65b14d-5585-9ccd-8391-f6cea05dbfb5,0.0319998890759555,1,0,High prior inpatient encounters,12,M,white,hispanic,14833.06,12946.78,0.0,6.0,1.0,22.0
+b02241c8-a588-fc8c-b6cb-52b09f48971a,0.0457104993272716,2,0,High prior inpatient encounters,24,M,black,hispanic,10851.87,7206.0,0.0,9.0,0.0,12.0
+d38c9dea-9d42-4df4-9c3a-8ba0fc946b35,0.0702392311888144,3,0,High chronic condition burden; High prior inpatient encounters,52,M,white,nonhispanic,24709.71,23455.53,3.0,18.0,4.0,41.0
+87fea4f9-bc19-d31d-29be-90314319e6bd,0.0465172662149813,2,0,High chronic condition burden; High prior inpatient encounters,30,M,white,nonhispanic,6895.86,2101.75,2.0,12.0,0.0,4.0
+b9139aa8-fee0-0d8a-52c2-36b9402f4e8f,0.29232968069432,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior encounters; High prior inpatient encounters,59,F,white,hispanic,45379.66,28086.13,2.0,19.0,2.0,37.0
+3a9ec464-a328-fd90-c657-6d8ccdd96a81,0.0612094402297058,3,0,High prior inpatient encounters; High prior outpatient encounters,23,M,white,nonhispanic,18384.56,21912.97,0.0,15.0,3.0,38.0
+af68a2fa-6b4e-de8d-737f-5ccb8bc28d25,0.1107154969073284,4,0,High prior emergency encounters; High prior inpatient encounters,66,M,white,nonhispanic,15682.65,13888.71,1.0,19.0,4.0,24.0
+2be184da-493d-bee7-120f-111f5e373f14,0.0292536730084363,1,0,High prior inpatient encounters,30,M,white,nonhispanic,7322.78,3603.0,1.0,9.0,1.0,6.0
+6c978127-f11b-d4f6-804e-ef90ddec8b39,0.1237520670480196,5,0,High prior emergency encounters; High prior inpatient encounters,4,F,white,hispanic,21802.66,17782.73,0.0,8.0,5.0,30.0
+2c978c84-16ff-cce8-b558-68ca07c0cd32,0.0088910836199864,1,0,High prior inpatient encounters,7,F,white,nonhispanic,7316.71,5275.68,0.0,5.0,1.0,4.0
+35328639-0706-1582-21f1-a56804e9ca55,0.0324315702120023,1,0,High prior inpatient encounters,24,M,white,nonhispanic,6670.880000000001,7206.0,1.0,6.0,1.0,12.0
+5d00cd6e-7cad-0234-50b1-da6759d88d7f,0.0430472144160745,2,0,High prior inpatient encounters,52,M,asian,nonhispanic,33785.68,33657.72,1.0,14.0,2.0,35.0
+33ad86d1-dcc6-06e8-39d8-d96c8db0ff9b,0.8201414042136194,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,15,M,asian,nonhispanic,509671.26,508029.73,1.0,6.0,15.0,74.0
+5244cc72-d956-ae55-055f-a9e6988b6b78,0.7548868738109391,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,24,F,asian,nonhispanic,235298.2,227573.41,0.0,13.0,4.0,75.0
+f7eed535-f3e5-6019-97e1-3678f9ceaf53,0.3843244743221082,8,0,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,40,F,white,hispanic,17873.14,19984.75,1.0,16.0,3.0,34.0
+a2752001-46be-ec7f-284d-16e8da917db5,0.216646344735969,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,43,F,white,hispanic,36059.85,31487.83,3.0,35.0,86.0,51.0
+eca769ac-c0cb-0ced-8575-839230b60a0e,0.0634834950266969,3,0,High chronic condition burden; High prior inpatient encounters,30,M,white,hispanic,14960.61,14826.32,2.0,14.0,7.0,24.0
+a57a506a-1c41-6245-e5b6-8186039e7139,0.1995414347602786,5,0,High prior inpatient encounters; High prior outpatient encounters,18,F,white,nonhispanic,56228.93,56855.65,0.0,9.0,4.0,43.0
+1150bdf2-26ee-c911-6653-a38571354c02,0.7712076616481722,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,42,F,white,nonhispanic,204726.63,194550.5,1.0,11.0,5.0,58.0
+2f3f344d-9b45-6241-d9fc-8614b80d2458,0.1177534852376416,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,46,M,white,nonhispanic,43335.44,29424.5,2.0,26.0,23.0,48.0
+694e17a6-399b-e071-2ec3-264fa7af02c1,0.0370759914141672,2,0,High prior emergency encounters; High prior inpatient encounters,10,M,asian,nonhispanic,15440.14,12650.32,0.0,12.0,2.0,22.0
+4e7bb798-72d9-7992-7c6b-54c6e307d9ed,0.3498958312794563,7,0,High medication count; High prior emergency encounters; High prior inpatient encounters,9,F,white,hispanic,53587.44,48670.600000000006,1.0,11.0,19.0,50.0
+47148645-cd42-7d8a-7502-a987a721cf82,0.2040487452958034,5,0,High prior procedure cost; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,70,M,white,nonhispanic,76482.94,84164.57,2.0,17.0,6.0,54.0
+dd766f46-0896-b7c2-e63e-0583c9531ff2,0.0282885040431566,1,0,High prior inpatient encounters,30,M,black,nonhispanic,14729.99,14573.16,1.0,14.0,5.0,25.0
+a2adbbd2-1d3c-1fa9-c34c-9b61fbff52b1,0.1846628188613225,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,60,F,white,hispanic,32711.5,21780.08,2.0,21.0,14.0,23.0
+1bce367c-2226-8c90-9c8a-43beda6822e6,0.7633394397769806,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,35,F,white,nonhispanic,401453.71,388537.25,1.0,14.0,2.0,95.0
+80840e51-7803-0102-dfb2-106138655220,0.3590009716862706,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,66,F,asian,nonhispanic,60580.97,47433.49,3.0,25.0,6.0,80.0
+811c9e1e-1cf9-ece0-2536-1c6ee7a5ef54,0.5754897527686245,9,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,51,F,white,nonhispanic,238058.75,49689.03,3.0,18.0,11.0,28.0
+e8f462ad-a1e2-c4fc-c8be-6296ba4e9f65,0.3030962943602633,7,0,High HEALTHCARE EXPENSES; High prior encounters; High prior inpatient encounters; High prior outpatient encounters,63,F,native,hispanic,68895.39,60548.84,1.0,19.0,2.0,51.0
+add83b73-8004-a7cc-b6ca-2d89abd9fce2,0.0692038033753709,3,0,High prior emergency encounters; High prior inpatient encounters,16,M,white,nonhispanic,20733.99,23976.81,0.0,7.0,3.0,43.0
+b20b3ae0-1ce5-7c94-29a8-81f7152dda1b,0.4011374791878384,8,0,High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,52,F,white,nonhispanic,80503.54,66264.42,2.0,21.0,21.0,56.0
+9183f88f-2de1-00b3-fc29-4aaedfb66bb0,0.1685157442841503,5,0,High prior emergency encounters; High prior inpatient encounters,5,M,asian,hispanic,19419.59,10692.7,0.0,5.0,4.0,9.0
+66b0483a-793f-f450-b597-b4fa55af7d72,0.0560700693942267,3,0,High prior emergency encounters; High prior inpatient encounters,5,F,white,hispanic,4030.29,300.25,0.0,10.0,4.0,1.0
+52e52f71-5812-50cc-4ce5-f37cda93803e,0.3796214934970858,8,1,High prior total cost; High prior procedure cost; High prior payer coverage; High prior inpatient encounters,15,F,asian,hispanic,91682.06,93407.99,0.0,8.0,3.0,55.0
+f6598b89-266d-d4b3-207e-e6bf615fc481,0.0247370665487989,1,0,High prior inpatient encounters,0,F,black,nonhispanic,5847.38,2517.61,0.0,4.0,2.0,4.0
+a6affb8a-41d9-1ff3-8496-2c7dd95a0897,0.0805437467413306,4,0,High prior emergency encounters; High prior inpatient encounters,56,M,hawaiian,nonhispanic,46850.22,40361.28,1.0,18.0,1.0,57.0
+9147c24b-3f6a-c86d-b643-4e12d48fc9f1,0.2842618432540115,6,0,High HEALTHCARE COVERAGE; High chronic condition burden; High condition count; High prior inpatient encounters,60,F,other,hispanic,49674.86,47713.47,3.0,21.0,8.0,45.0
+62d8f80c-7947-8cde-a385-0b0ad3ce678b,0.4114337232340105,8,0,High prior inpatient encounters; High prior outpatient encounters,27,F,white,hispanic,19739.07,18051.03,1.0,17.0,7.0,31.0
+b11a8e76-f697-a71e-4357-2a249819e7cf,0.8306010714437736,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,14,F,black,nonhispanic,316409.55,313144.48,1.0,9.0,13.0,62.0
+83cf7337-01c5-2795-c25a-2c14958edcba,0.044319899342548,2,0,High prior inpatient encounters,0,F,white,nonhispanic,4366.73,1201.0,0.0,2.0,0.0,1.0
+7c3cb172-69ec-f9e3-9ad3-407438dfa19c,0.2597773216424254,6,0,High condition count; High medication count; High procedure count; High prior emergency encounters,22,F,asian,nonhispanic,36047.03,41482.54,0.0,25.0,16.0,70.0
+2e9215a8-2b1b-758e-5ec9-dcae92cac816,0.0944322390315406,4,0,High chronic condition burden; High medication count; High prior inpatient encounters,56,M,white,nonhispanic,36546.75,29178.9,3.0,19.0,12.0,36.0
+c2817775-3d92-3643-f0e8-56204591b85e,0.0340225102116872,2,0,High chronic condition burden; High prior inpatient encounters,40,M,white,hispanic,8902.89,3653.84,2.0,15.0,1.0,9.0
+e523f1bb-2d03-22b4-ca15-50c6354d922f,0.2762242016581455,6,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,26,M,white,nonhispanic,7305.75,6975.5,0.0,9.0,3.0,12.0
+43d4f224-7a5c-dbed-b668-47071110b596,0.0759795751077226,4,0,High medication count; High prior emergency encounters; High prior inpatient encounters,8,M,white,nonhispanic,17381.56,13552.12,1.0,9.0,17.0,22.0
+bff13e74-2b2a-a409-d577-7afebb2510a6,0.0389637730889935,2,0,High prior inpatient encounters,21,M,white,nonhispanic,8979.380000000001,12330.24,0.0,8.0,1.0,21.0
+46e152c8-71b2-d44e-0545-4827bc91434e,0.7092552935498024,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,52,F,white,nonhispanic,225859.34,211697.43,2.0,18.0,2.0,74.0
+4f4ea8e5-360c-6033-6423-f4fb02dc7e98,0.0247491527975177,1,0,High prior inpatient encounters,7,M,white,hispanic,13374.740000000002,11333.71,0.0,5.0,2.0,19.0
+329ceecf-0075-f527-b3fd-85df874ced0b,0.0404890413797475,2,0,High prior inpatient encounters,1,F,white,hispanic,4213.24,900.75,0.0,3.0,0.0,3.0
+96c815bb-dcd8-8118-316d-c774ca5cc391,0.2548371096270106,6,0,High prior total cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,61,F,hawaiian,hispanic,124284.57,51553.64,3.0,28.0,24.0,40.0
+e89c8bda-2532-c0e9-7b3a-d25ea4c88b93,0.8702246750429617,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,73,M,asian,nonhispanic,333348.45,367957.21,5.0,107.0,118.0,467.0
+560063e9-25b8-8aa4-9537-e394df200166,0.0306383894621637,1,0,High prior inpatient encounters,27,M,white,nonhispanic,14202.22,9007.5,0.0,6.0,0.0,15.0
+e4dbc635-80b0-1091-3d7b-b9f728aa497a,0.751331095895056,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,29,F,black,hispanic,390666.33,383442.73,0.0,19.0,7.0,123.0
+e708fa04-fcc0-ae04-dbc6-f81f254dde29,0.3574816086183797,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,46,F,white,nonhispanic,41440.42,41838.87,4.0,15.0,7.0,38.0
+ed993556-4085-13a0-0f7b-c8949d6590b9,0.0659158935766462,3,0,High prior emergency encounters; High prior inpatient encounters,10,M,black,hispanic,31933.050000000003,21260.15,0.0,9.0,4.0,20.0
+9088e82e-ef9f-6bdc-fb2c-ee1f16639ad8,0.885836487124374,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,75,M,white,nonhispanic,329642.87,286188.75,4.0,140.0,255.0,485.0
+f935c4b3-e492-11f7-dd37-214b08ffbf0d,0.0598707257633924,3,0,High chronic condition burden; High prior inpatient encounters,58,M,white,nonhispanic,47216.170000000006,44516.35,2.0,18.0,1.0,38.0
+482644bb-5a64-ac2d-ed6a-1da01603e24d,0.2466152617442935,6,0,High prior procedure cost; High prior payer coverage; High procedure count; High prior emergency encounters,11,M,white,hispanic,79750.53,77263.59,0.0,5.0,2.0,61.0
+0cba8649-44a2-f74b-55f6-cf70c4d49112,0.3762565657454181,8,0,High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,51,M,asian,hispanic,46932.67,41645.39,0.0,18.0,7.0,24.0
+8ec7661f-08e1-ae73-69cf-d4b1c8d3a395,0.8566033805392116,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,67,F,black,nonhispanic,127640.46,139704.12,5.0,57.0,74.0,201.0
+969fe5ad-9cc9-0701-e8ab-517f2b2be9ea,0.7272636961412512,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,39,F,white,nonhispanic,235625.5,229489.88,1.0,24.0,10.0,72.0
+f018f8a1-c3ad-38dc-1d16-04458ffa1726,0.0147124867127343,1,0,High prior inpatient encounters; High prior outpatient encounters,9,M,white,hispanic,11869.57,10208.5,0.0,6.0,3.0,17.0
+fea44205-1ce0-59ad-c737-f17bea5afc1f,0.1122459204917725,4,0,High procedure count; High prior emergency encounters; High prior inpatient encounters,17,M,white,hispanic,29681.72,32905.54,0.0,9.0,4.0,58.0
+0244f3a5-dd12-d03f-9edc-8f4d1124ab9d,0.4787151533789804,8,1,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,27,F,asian,nonhispanic,15955.65,19816.5,0.0,9.0,9.0,33.0
+8688166e-73a4-c2d6-34cb-0db6f0fb4371,0.7695675454293532,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,36,F,white,hispanic,326826.15,251480.85,2.0,32.0,16.0,108.0
+ef67ffd8-53fa-df20-0c9a-47fbfa2afa8a,0.1236154816710262,5,0,High prior procedure cost; High HEALTHCARE EXPENSES; High condition count; High prior inpatient encounters,61,M,white,hispanic,71548.09000000001,67056.77,1.0,22.0,2.0,49.0
+5b4cc103-b98d-e050-7cf0-79d393caddde,0.0475227326592604,2,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,59,M,white,nonhispanic,13223.89,9307.75,2.0,14.0,1.0,16.0
+337769cb-2964-345c-0fda-e2293150c892,0.0540865761742498,3,0,High prior inpatient encounters,13,F,white,hispanic,15622.160000000002,16767.42,0.0,6.0,1.0,30.0
+4873d143-ca65-d462-1aa4-06ff4d032c19,0.6949645119227528,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,102,M,hawaiian,hispanic,142525.74,89346.35,5.0,49.0,82.0,150.0
+af8925de-26e6-bcb6-48d3-dd0f140a3598,0.038197861399709,2,0,High prior inpatient encounters,7,M,native,nonhispanic,12649.29,10809.0,0.0,3.0,4.0,17.0
+da3b949f-ad81-cf4e-0d88-7c2a615cfadc,0.0565054354490188,3,0,High prior inpatient encounters,21,M,asian,hispanic,6897.610000000001,8707.25,0.0,7.0,1.0,15.0
+e261d6c0-ff13-b179-493a-fe736b41eee2,0.5225009216536849,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High medication count,33,M,asian,hispanic,117807.06,122074.34,1.0,18.0,22.0,76.0
+1ac72211-c79d-182f-5ce0-7fe1921b15ba,0.0303067808993264,1,0,High prior inpatient encounters,5,M,white,nonhispanic,8176.57,5989.99,0.0,6.0,0.0,5.0
+dcab980a-5cc3-386b-79af-d2df5e403ac1,0.0374081839108846,2,0,High prior inpatient encounters,7,F,native,nonhispanic,3747.96,2071.71,0.0,3.0,1.0,3.0
+1f3338f4-3acf-bf10-5869-c8bca4f3d8b4,0.3178205003540951,7,0,High condition count; High medication count; High procedure count; High prior encounters,96,F,white,nonhispanic,56304.4,35177.29,1.0,27.0,14.0,60.0
+b820a7cf-d621-388b-8f97-7b03599590b5,0.4480210705863833,8,0,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden,22,F,white,nonhispanic,256125.74,255753.41,2.0,20.0,18.0,128.0
+85ae7484-0d19-68af-fd84-8b53a30a4a50,0.373302425199232,8,0,High HEALTHCARE COVERAGE; High prior encounters; High prior emergency encounters; High prior inpatient encounters,44,F,black,nonhispanic,53797.91,11346.43,1.0,19.0,0.0,27.0
+467ce91f-92ad-39af-7120-bb5134610abc,0.0575026541429748,3,0,High prior inpatient encounters,0,F,white,hispanic,0.0,0.0,0.0,0.0,0.0,0.0
+75390750-4523-5510-a0ab-c292e4a9b9d1,0.0515730670596894,3,0,High prior inpatient encounters; High prior outpatient encounters,6,M,white,hispanic,11123.61,8407.0,0.0,5.0,5.0,12.0
+b3a1849a-17a0-c7ec-a91f-c8dabe8a78e6,0.8173347885491039,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,17,M,asian,nonhispanic,620259.16,619687.26,0.0,12.0,6.0,105.0
+c176e5b3-92a9-c8bb-865b-2df42c7567fe,0.310501193115267,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,61,F,white,hispanic,39954.490000000005,33974.91,2.0,20.0,13.0,45.0
+2968597e-a1d7-2c15-74e6-e0a54f520316,0.3402850648221113,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior inpatient encounters,54,F,white,hispanic,23871.97,21435.39,2.0,19.0,0.0,35.0
+e518d0b0-b87b-861a-9682-7059209e4d44,0.2321719228694299,6,1,High prior inpatient encounters,7,M,white,hispanic,7606.76,5265.27,0.0,2.0,0.0,9.0
+680da711-1569-31c8-b4f7-8ec4072681cf,0.0914060070235805,4,0,High prior inpatient encounters; High prior outpatient encounters,3,M,white,nonhispanic,12580.85,6982.48,0.0,8.0,7.0,13.0
+4cac0bad-3f24-65ea-4c56-fc47dd7bf9a9,0.0414689207425478,2,0,High prior emergency encounters; High prior inpatient encounters,5,F,white,nonhispanic,4126.38,300.25,0.0,7.0,5.0,1.0
+562377a6-19c2-e87c-3067-c955ad80e0d9,0.2782898380358144,6,0,High chronic condition burden; High condition count; High medication count; High procedure count,55,M,white,hispanic,60974.52,44865.03,2.0,29.0,28.0,62.0
+7a0cf52b-bb81-1a37-2c66-ea54453534a9,0.1384717022473708,5,0,High chronic condition burden; High condition count; High medication count; High prior inpatient encounters,55,M,white,hispanic,35115.98,24147.78,3.0,22.0,18.0,29.0
+06a5e822-5a4b-d18f-6cff-0e2018ad74bc,0.2328622784947629,6,0,High chronic condition burden; High condition count; High medication count; High procedure count,54,M,white,hispanic,64181.47,60950.75,4.0,32.0,23.0,101.0
+64bfa7f8-9f39-87de-88ae-3803d9e70a43,0.3155196588343893,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,25,M,white,hispanic,9151.37,7206.0,1.0,10.0,11.0,12.0
+639a1d3a-e2a9-25bc-b0a0-e2c6fd57500f,0.0546710954192254,3,0,High prior inpatient encounters,8,F,white,nonhispanic,16811.66,14159.79,0.0,7.0,3.0,26.0
+2a0c386c-950a-e320-5f03-fac2da07f610,0.0197054361169296,1,0,High prior emergency encounters; High prior inpatient encounters,2,F,white,hispanic,6296.63,1142.13,0.0,5.0,1.0,2.0
+75308cc2-9755-659b-2af4-5e6ad8360f6c,0.7157646655631252,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,36,F,white,hispanic,226816.07,213741.52,1.0,21.0,7.0,79.0
+dcc2367f-7c62-9727-bb16-ed0ce1655b62,0.3125606495646149,7,0,High prior procedure cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden,55,F,white,hispanic,72935.01,66779.85,3.0,21.0,23.0,31.0
+877d044f-976e-d25e-4e5a-3b355cbbf960,0.6688646224523613,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,22,F,white,nonhispanic,336271.45,334466.14,0.0,30.0,8.0,99.0
+c4933c8e-4311-2dff-b892-64993eeb74cd,0.1942298465463854,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,63,F,white,nonhispanic,77886.07,13211.0,2.0,20.0,18.0,22.0
+539682de-ba21-0254-b048-c3cadd678331,0.0596846361667994,3,0,High prior inpatient encounters,13,M,white,hispanic,9096.98,7720.52,0.0,3.0,1.0,14.0
+2d7e0091-d9c7-fa3b-a919-45fce100f2f9,0.660278855807413,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,61,F,asian,nonhispanic,141619.91999999998,144399.8,3.0,29.0,20.0,82.0
+5dc84838-fd86-4f54-f59a-e636195f7743,0.5903973825763039,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,24,F,white,hispanic,108983.42,110147.53,1.0,23.0,15.0,58.0
+49f47837-706d-d6df-d001-0f7081ad7f1d,0.0935855893510958,4,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,39,M,white,nonhispanic,35944.49,22264.74,1.0,19.0,2.0,37.0
+1ca06777-530b-bdc4-0b97-041fb7adb29c,0.038666488388275,2,0,High prior inpatient encounters,14,M,white,hispanic,9722.27,10694.8,0.0,3.0,3.0,19.0
+a179b033-41a6-e4d5-e9cd-b2de99990182,0.1654656813632535,5,0,High medication count; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,6,F,white,hispanic,35799.67,31594.92,1.0,16.0,23.0,54.0
+c56ed72d-093a-0dd5-177d-edde09b349cb,0.0404164769090377,2,0,High prior inpatient encounters,0,M,asian,nonhispanic,4178.93,1757.94,0.0,4.0,1.0,2.0
+2bb2578c-aec3-60b6-27c5-216ec19e0875,0.331908434065611,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High medication count,71,F,white,nonhispanic,16228.47,16561.79,2.0,16.0,13.0,28.0
+5491ab14-8e30-1b39-3a19-3aa13fc55c63,0.0438070268348105,2,0,High prior inpatient encounters,10,M,white,hispanic,17694.97,15915.18,0.0,5.0,0.0,20.0
+741debfc-bc35-d5ac-167f-becf254d79ba,0.0534696421948445,3,0,High prior inpatient encounters,11,M,white,nonhispanic,13589.59,10763.39,0.0,2.0,0.0,18.0
+0a1b3465-40cd-2126-2944-21351b7940ae,0.0558525064390863,3,0,High prior emergency encounters; High prior inpatient encounters,7,F,white,nonhispanic,15249.990000000002,12277.45,0.0,5.0,3.0,21.0
+8ff25ec3-1e4c-f524-25bc-147b7e14a829,0.1006417713682804,4,0,High prior inpatient encounters,51,M,asian,nonhispanic,20187.23,21493.57,1.0,10.0,1.0,25.0
+5f8cc63e-6069-a5e4-7638-12e4ad74063c,0.6056957784988278,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,59,M,white,nonhispanic,189422.27,182312.34,2.0,22.0,29.0,86.0
+78ae3b18-1bce-ac9f-050a-cb3c430b7747,0.3508285402068589,7,0,High HEALTHCARE COVERAGE; High chronic condition burden; High prior inpatient encounters,59,F,white,hispanic,38930.08,19516.25,2.0,19.0,0.0,33.0
+cef78c82-9872-bfc1-c845-28812b25f4ad,0.0932238114508253,4,0,High medication count; High prior inpatient encounters,14,F,white,nonhispanic,18695.07,19803.7,1.0,5.0,12.0,35.0
+065c6a37-c51e-1476-1bdb-24454cab2601,0.0896350388230628,4,0,High condition count; High prior inpatient encounters; High prior outpatient encounters,37,M,white,hispanic,20669.94,18740.95,0.0,20.0,4.0,32.0
+d4e43bd1-a07c-5a7b-470a-96490b875138,0.1414395800365657,5,0,High chronic condition burden; High condition count; High prior emergency encounters; High prior inpatient encounters,47,M,white,hispanic,23423.73,23419.5,3.0,21.0,11.0,40.0
+3a4adac8-157f-40ed-60d7-8bbeb653e46d,0.3121109684961281,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,24,M,white,nonhispanic,12574.43,15854.08,0.0,18.0,10.0,27.0
+4eb0b8ec-5789-e4ac-c052-7554a673baad,0.507015798905879,9,1,High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,51,F,hawaiian,nonhispanic,74537.31,76043.09,3.0,29.0,11.0,65.0
+b487b072-9318-35a2-b5b5-d8d67003ff1f,0.0453751449860137,2,0,High prior inpatient encounters,21,M,white,nonhispanic,2527.73,4964.71,0.0,5.0,0.0,8.0
+9c765415-9677-0807-154f-4d4dc7c778a1,0.2929998724533523,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior inpatient encounters,60,F,white,nonhispanic,15395.31,15403.98,1.0,14.0,2.0,28.0
+5705170a-3821-290c-88c5-fa6484e084fe,0.3949302397391859,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior encounters,48,F,asian,nonhispanic,54655.47,49002.48,2.0,17.0,6.0,36.0
+8f659e37-0cb9-e50f-365f-0839a47d0c58,0.4835479704266456,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,100,M,black,nonhispanic,124061.36,45938.25,3.0,29.0,33.0,75.0
+75bb3b17-a133-9fbf-4380-ef4dc4c02c93,0.0355756468033641,2,0,High prior inpatient encounters,40,M,white,nonhispanic,18567.06,19216.0,1.0,10.0,10.0,33.0
+7493835a-4575-bff6-11b0-1e91fb226cf2,0.2358157197589566,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters,61,F,asian,hispanic,34665.990000000005,31096.63,2.0,18.0,2.0,31.0
+64af0629-3a80-2301-54e7-e76119ca72bc,0.0675886767624322,3,0,High prior emergency encounters; High prior inpatient encounters,55,M,white,hispanic,52805.57,53309.85,1.0,17.0,3.0,42.0
+917b5736-a348-9394-157b-f9c406447caf,0.0912252570658453,4,0,High prior emergency encounters; High prior inpatient encounters,14,F,white,nonhispanic,19731.54,24128.09,0.0,6.0,2.0,43.0
+cddbfea5-f695-26ae-62d3-b19db0fb0877,0.1279118204899732,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High medication count; High prior inpatient encounters,60,F,white,hispanic,60862.25,46041.77,3.0,19.0,14.0,38.0
+8d2a24e2-a6a0-6ad6-07ed-9e9d0b5773c9,0.4464502939773627,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,19,F,hawaiian,nonhispanic,105080.96,103919.97,0.0,11.0,7.0,69.0
+fe2dbdea-14f4-0d34-3141-6c36c8146b58,0.3371661594205541,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,58,F,white,nonhispanic,31772.74,27288.94,3.0,20.0,10.0,46.0
+7d0f6067-5e3b-cd85-a5b2-af18fa65617e,0.6875401835771479,9,1,High prior total cost; High prior procedure cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES,38,F,white,hispanic,89732.31,117174.79,4.0,45.0,85.0,177.0
+78b2b36b-7820-6762-73e6-6e72699f232b,0.0315507793764667,1,0,High prior inpatient encounters,1,F,white,hispanic,4700.53,1388.04,0.0,4.0,0.0,3.0
+f4d94c5a-5688-3931-6484-715110e796cc,0.1677870879271898,5,0,High chronic condition burden; High prior inpatient encounters,52,M,white,nonhispanic,43685.83,39603.8,2.0,16.0,5.0,30.0
+fd6a0ed5-1fe3-32b4-5320-b8cadee36252,0.0446043665494767,2,0,High prior inpatient encounters,14,F,white,hispanic,8473.320000000002,13319.09,0.0,5.0,3.0,25.0
+53012834-71be-3e01-b9ef-e076cc0c6035,0.2814936040476991,6,0,High HEALTHCARE COVERAGE; High condition count; High prior encounters; High prior inpatient encounters,55,F,white,nonhispanic,49081.38,34352.64,1.0,22.0,7.0,47.0
+5dca8033-0882-53a5-943a-880d5b640c86,0.5198782718581564,9,1,High HEALTHCARE COVERAGE; High prior inpatient encounters; High prior outpatient encounters,32,F,white,nonhispanic,28829.49,13849.08,1.0,11.0,6.0,23.0
+d19a8f2c-771b-1802-c555-dbdb666e815c,0.6593947698097917,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,28,F,asian,nonhispanic,209786.16,208755.05,1.0,28.0,27.0,106.0
+01c35e86-73fa-c686-3278-e0a79ee44146,0.1111821477585147,4,0,High prior emergency encounters; High prior inpatient encounters,16,F,asian,nonhispanic,23630.800000000003,27733.79,0.0,7.0,6.0,43.0
+4c199714-a2c3-7532-217d-42009b97fb83,0.0416117819976084,2,0,High chronic condition burden; High condition count; High prior inpatient encounters,43,M,white,nonhispanic,14686.75,11409.5,2.0,21.0,5.0,19.0
+991445a2-b3e4-5f01-4783-41e17ebaaed6,0.1002918333930013,4,0,High chronic condition burden; High condition count; High medication count; High prior emergency encounters,53,M,black,nonhispanic,41624.04,34057.740000000005,3.0,23.0,22.0,26.0
+531f8652-bce8-ccbc-d6a1-b6aa65cfc530,0.1631725386815286,5,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,34,M,white,hispanic,33154.45,18479.23,0.0,16.0,6.0,28.0
+bd9154a2-b9c3-9abd-ed96-f7bf6121ace2,0.1011497466844104,4,0,High prior emergency encounters; High prior inpatient encounters,5,F,white,nonhispanic,36046.55,33327.75,0.0,8.0,1.0,57.0
+dadac412-2868-6615-df99-888cbfe7bbe0,0.0292391600535234,1,0,High prior inpatient encounters,10,F,white,nonhispanic,2796.33,1501.25,0.0,4.0,0.0,2.0
+304f2046-3682-a8ca-f7e8-4b6f64c2636f,0.0651688154476038,3,0,High prior inpatient encounters,1,M,white,hispanic,5714.49,2402.0,0.0,2.0,0.0,2.0
+8d6eef97-2be5-67e5-5b99-1d08fc523fb3,0.3968059269471605,8,0,High prior inpatient encounters,28,F,white,nonhispanic,43355.48,42888.49,1.0,10.0,0.0,18.0
+50173ce1-a66d-9465-e990-e3df10967910,0.5469431129115263,9,1,High prior inpatient encounters; High prior outpatient encounters,25,F,white,hispanic,24643.13,27091.4,1.0,12.0,7.0,35.0
+b9d26777-290b-3323-cffd-e5f5962513a2,0.7671352616990471,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,45,F,white,hispanic,269433.77,253240.64,3.0,13.0,6.0,75.0
+6333c2d4-b8cf-959c-8f4d-b69b8adaf997,0.0906848914661935,4,0,High chronic condition burden; High condition count; High medication count; High prior inpatient encounters,73,M,white,nonhispanic,37741.060000000005,20927.73,3.0,21.0,14.0,35.0
+ed5868d8-b9b7-9444-39fe-ad11fa20901c,0.0355421449927592,2,0,High prior inpatient encounters,13,F,hawaiian,nonhispanic,15490.47,16585.81,0.0,7.0,2.0,29.0
+1253667c-7698-c850-ff66-a61fb0aaa309,0.2923228646001228,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,65,F,asian,nonhispanic,54897.71,47700.35,3.0,21.0,7.0,80.0
+9b12731e-e6a8-6886-f511-10275333ae89,0.1230222343964329,5,0,High HEALTHCARE EXPENSES; High condition count; High prior encounters; High prior emergency encounters,38,M,white,nonhispanic,40536.45,25869.85,1.0,22.0,3.0,44.0
+f5e770b8-7cc0-81af-1019-675fd980cb20,0.2839979342766928,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior inpatient encounters,61,F,white,hispanic,49098.59,37675.06,2.0,20.0,4.0,49.0
+bd1f7916-bbeb-9807-0392-6e64e37ece38,0.0340514442154746,2,0,High prior emergency encounters; High prior inpatient encounters,0,M,white,nonhispanic,8023.25,5353.27,0.0,3.0,3.0,4.0
+d2857ce7-c488-2ed5-8bdc-97e68b9ca282,0.2174557645044812,6,0,High prior total cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden,63,F,white,hispanic,85043.63,38101.42,3.0,21.0,17.0,52.0
+a27a3d14-99cb-fe02-3920-2a9b67778c80,0.033521721152171,1,0,High prior emergency encounters; High prior inpatient encounters,23,M,white,hispanic,8952.87,8106.75,0.0,9.0,1.0,14.0
+d9ba270f-9ca1-9b7b-b31a-493b775d5d29,0.4443624263032296,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,45,F,black,nonhispanic,86688.32,27850.09,3.0,16.0,15.0,19.0
+b4e8baeb-caa3-d3a3-d037-24ebb9829dd3,0.0371616683941629,2,0,High prior emergency encounters; High prior inpatient encounters,36,M,white,nonhispanic,9456.58,7206.0,0.0,8.0,1.0,12.0
+93a2fece-23cd-b5df-ca66-2dae63975034,0.5034262057954259,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,43,F,asian,nonhispanic,101794.21,78425.36,4.0,40.0,54.0,102.0
+d49592a3-a9c5-bee8-c264-c2bb31f265d0,0.1999626344034471,5,0,High prior inpatient encounters,8,M,white,nonhispanic,8053.410000000001,6156.62,0.0,5.0,4.0,11.0
+50c36ea4-9e55-1531-8b1a-d309243d5f55,0.3502770750509471,7,0,High prior payer coverage; High prior inpatient encounters; High prior outpatient encounters,20,F,white,hispanic,60303.98,58127.63,0.0,8.0,3.0,29.0
+f0acef67-7480-456e-3ba5-10407d6abdc8,0.2839241172826295,6,0,High prior total cost; High prior procedure cost; High prior payer coverage; High medication count,20,M,asian,nonhispanic,93704.08,98037.11,0.0,10.0,14.0,33.0
+61b0e4fe-9959-4cee-c539-a94cf309d2da,0.3192290505572878,7,0,High prior total cost; High prior payer coverage; High chronic condition burden; High condition count,58,M,asian,hispanic,88996.67,52987.43,2.0,25.0,2.0,39.0
+c011ec09-656e-86bb-5f31-61f0cdb55b55,0.3863539891286981,8,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,44,F,hawaiian,nonhispanic,49415.73,45366.82,4.0,41.0,32.0,78.0
+b274d4e4-ba1f-9336-2c51-dcf4735b3fbe,0.196954914452693,5,0,High HEALTHCARE EXPENSES; High prior inpatient encounters,55,F,white,hispanic,50606.49,45463.36,1.0,18.0,8.0,36.0
+03caec33-1e24-aaa5-8b1a-2a95d669ba5c,0.1572940107652317,5,0,High prior inpatient encounters; High prior outpatient encounters,4,F,white,hispanic,22013.24,18404.01,0.0,12.0,4.0,32.0
+1c41861b-cb26-fac1-e3fc-f2da3191d27e,0.0593270011681303,3,0,High prior inpatient encounters,0,M,white,nonhispanic,0.0,0.0,0.0,0.0,0.0,0.0
+c384a2f3-0057-3971-d1d9-78031dffbf3f,0.1667875035675974,5,0,High procedure count; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,6,F,white,nonhispanic,41980.61,39561.34,0.0,8.0,6.0,65.0
+18c12a71-8332-dfbe-32c9-951c7e30de8f,0.0260313320802581,1,0,High prior inpatient encounters,40,M,native,nonhispanic,14083.63,14412.0,1.0,7.0,0.0,24.0
+2b476485-d6a0-12c4-7fd0-34325666245e,0.0678314357403513,3,0,High prior inpatient encounters; High prior outpatient encounters,3,M,white,nonhispanic,14425.42,8598.27,0.0,11.0,4.0,15.0
+dd692dc5-dd16-330e-f010-9c6d0aac6fee,0.0418788355834268,2,0,High prior inpatient encounters; High prior outpatient encounters,27,M,white,nonhispanic,8777.67,6421.82,1.0,10.0,0.0,11.0
+52db853d-5ad9-67af-acba-2e81e45b23fe,0.3805265751378472,8,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior encounters,56,F,asian,hispanic,24925.96,21481.56,2.0,17.0,11.0,26.0
+ff035b45-b281-45b6-8f6e-c47c94851fe9,0.0394429679484487,2,0,High prior inpatient encounters,12,F,white,nonhispanic,17279.79,16213.5,0.0,6.0,2.0,26.0
+d18d28ff-0530-7c3c-8953-35c3cbd65636,0.3125547494449729,7,0,High prior inpatient encounters; High prior outpatient encounters,40,F,white,hispanic,48471.34,53598.96,0.0,9.0,4.0,46.0
+3ce6694f-1afa-bc41-9cec-7dbbc2de950d,0.3202474166515482,7,0,High prior total cost; High prior procedure cost; High prior payer coverage; High prior emergency encounters,19,M,asian,hispanic,97111.67,94234.98,0.0,17.0,5.0,43.0
+b20eb2d1-8630-ee87-acf6-d3167254766e,0.0741979617082366,4,0,High chronic condition burden; High medication count; High prior inpatient encounters,45,M,white,nonhispanic,24867.94,25076.07,2.0,19.0,13.0,40.0
+35bb09d5-47da-a404-b97c-e5cb4d9a7232,0.5020298528691592,9,1,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High prior inpatient encounters,30,F,white,nonhispanic,147696.2,144403.41,0.0,15.0,4.0,57.0
+6fae8e9d-30cd-2d18-dc73-989f45c2ad41,0.0210995013724049,1,0,High prior inpatient encounters,4,F,asian,hispanic,13759.59,9325.93,0.0,8.0,2.0,15.0
+70363666-c4fa-8e7c-d844-b61772003872,0.0774978194035191,4,0,High chronic condition burden; High condition count; High prior emergency encounters; High prior inpatient encounters,53,M,native,nonhispanic,32159.88,33628.0,2.0,22.0,4.0,57.0
+485ab3a9-3e10-51ce-0e27-d10b017bc31e,0.0178843378121118,1,0,High prior inpatient encounters,2,F,black,hispanic,6570.8,1501.25,0.0,4.0,1.0,2.0
+e638bc86-63ce-28db-e0eb-1a30ad700d50,0.0322652693249331,1,0,High prior inpatient encounters,10,M,white,hispanic,18146.63,16485.56,0.0,8.0,3.0,25.0
+af6bea25-6f0d-9dda-c238-1706b47fe298,0.0529827048927621,3,0,High prior emergency encounters; High prior inpatient encounters,40,M,white,hispanic,13377.48,6693.07,1.0,13.0,0.0,11.0
+f595a6bc-5e06-3b4e-660c-901e3724122b,0.101419376726735,4,0,High chronic condition burden; High prior inpatient encounters,66,M,asian,nonhispanic,41675.22,37051.23,2.0,17.0,3.0,46.0
+52817e7f-e722-19ad-298a-f27adf66bc4d,0.1253634914320408,5,0,High prior inpatient encounters,4,F,hawaiian,nonhispanic,19574.730000000003,14676.29,0.0,11.0,7.0,26.0
+947bda67-eb72-fdc8-b487-6d6ab35a67b4,0.0472837367959704,2,0,High prior inpatient encounters,0,F,white,nonhispanic,1886.45,1201.0,0.0,2.0,0.0,1.0
+4f0021ea-e95f-1e57-0c23-05602bde69b4,0.3405719931430113,7,0,High HEALTHCARE COVERAGE; High prior inpatient encounters,62,F,white,hispanic,23455.48,19644.03,1.0,18.0,4.0,22.0
+86f12a6a-cfe7-9265-9d8f-b73deaae3d1a,0.72949909739566,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,34,F,white,hispanic,122100.2,120836.25,1.0,17.0,13.0,69.0
+dfbfc6ce-3e49-4713-4b70-0b679eb3005d,0.4396166057502607,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,23,F,asian,hispanic,118750.97000000002,115878.94,0.0,21.0,24.0,193.0
+ea000cd6-4db0-74ca-6c6d-35245a22924a,0.0377882181536642,2,0,High prior inpatient encounters; High prior outpatient encounters,37,M,white,nonhispanic,11573.23,9905.56,0.0,14.0,4.0,17.0
+876cf799-d2f4-ac2a-517b-d67d2b555e6a,0.3181338033072796,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,68,F,asian,nonhispanic,28400.99,26782.3,3.0,20.0,14.0,44.0
+87b4ed3a-d842-e0c9-a24c-27bd0ac28a77,0.118525421178164,4,0,High prior emergency encounters; High prior inpatient encounters,18,M,white,nonhispanic,15678.68,15096.75,0.0,11.0,7.0,25.0
+2defaafe-a67d-8bf5-267c-053eb1510004,0.2719952170143594,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,31,M,white,hispanic,47470.920000000006,54006.87,2.0,26.0,23.0,72.0
+cc455bef-5770-0c95-9def-4e07d15d0615,0.3865875419191681,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,59,F,white,hispanic,97322.41,97353.17,1.0,21.0,5.0,94.0
+7ffa6575-26d4-d8ad-c83b-da26a02479a2,0.1217321509059283,4,0,High prior emergency encounters; High prior inpatient encounters,21,M,black,nonhispanic,13477.7,15099.96,0.0,10.0,2.0,27.0
+87e58b38-b079-141f-c5e2-662f42b98282,0.6068550539611004,9,0,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High procedure count,30,F,black,nonhispanic,202658.87,198609.06,0.0,14.0,5.0,141.0
+8cbe8a41-7479-d1d4-67d1-9d8e111e1630,0.0557609407980746,3,0,High prior inpatient encounters,27,M,white,hispanic,4658.33,4035.09,0.0,5.0,0.0,7.0
+2cbb6644-7c70-1d63-62e8-114dff4930fa,0.026244634224721,1,0,High prior inpatient encounters,11,F,white,nonhispanic,16077.45,13851.75,0.0,4.0,2.0,24.0
+33315eea-5d3b-ae26-6e3c-803eeb62e93c,0.1403344001874666,5,0,High condition count; High procedure count; High prior encounters; High prior emergency encounters,20,M,white,hispanic,45459.68,49224.38,0.0,23.0,9.0,81.0
+7f3f70b3-2dcd-0aa6-3b9d-eb41c74bd82e,0.1487444230460443,5,0,High chronic condition burden; High condition count; High prior inpatient encounters; High prior outpatient encounters,21,M,white,nonhispanic,23493.6,29494.36,2.0,23.0,9.0,50.0
+335c433a-867a-a512-8f6a-5351f3f02144,0.0589971456134249,3,0,High prior inpatient encounters,38,M,asian,nonhispanic,16190.37,13547.28,1.0,15.0,5.0,24.0
+15b029ba-718a-8bda-c003-075811ef5daa,0.7756730264169558,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,31,F,white,hispanic,308275.19,306907.5,0.0,11.0,1.0,98.0
+52c4c70f-ac87-9d20-23b7-ce569d2e957b,0.2364806546990298,6,0,High prior total cost; High HEALTHCARE EXPENSES; High prior encounters; High prior inpatient encounters,56,F,white,nonhispanic,117195.28,40639.79,1.0,14.0,0.0,54.0
+4e71bd2c-cc64-18d9-2726-2ece381a7c6d,0.0473706290694535,2,0,High prior inpatient encounters,36,M,white,nonhispanic,15587.54,11757.79,1.0,17.0,5.0,21.0
+238f80c1-36fb-1714-448a-e7a16fdeb522,0.0606481544657788,3,0,High prior inpatient encounters,10,F,white,hispanic,2819.03,461.47,0.0,3.0,0.0,1.0
+7e93ca7b-8df3-a444-0033-e7f591d24997,0.8854150837349534,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,77,F,white,nonhispanic,338156.27,419281.48,3.0,130.0,184.0,644.0
+73cd6070-b4b8-ef06-ef65-34098652a307,0.0372693695080965,2,0,High prior inpatient encounters,5,M,white,nonhispanic,7510.269999999999,5404.5,0.0,3.0,2.0,8.0
+cbeac22e-ae50-7ed0-f47c-348abd901b6d,0.0320059098149,1,0,High prior emergency encounters; High prior inpatient encounters,34,M,asian,nonhispanic,18202.44,15710.91,0.0,13.0,2.0,21.0
+ec3714ce-3653-3315-e90a-f1fe2abbe64c,0.8121404843628443,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,33,F,white,hispanic,357190.61,343757.58,1.0,20.0,21.0,127.0
+fcc200e3-50e7-1bc0-26ad-747880e3ce22,0.8956953796598678,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,77,M,white,nonhispanic,677719.0,683289.44,5.0,217.0,642.0,998.0
+99d93c43-377e-2884-f039-a5310885c211,0.8171529761284854,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,28,F,white,nonhispanic,401381.01,394851.49,1.0,12.0,5.0,114.0
+4f2b2161-9c24-ac5b-9a36-bba79a371a54,0.8066414461961693,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,39,F,white,nonhispanic,386182.77,363867.5,2.0,13.0,3.0,110.0
+336f6224-4c37-166e-0748-aac2ae0081a6,0.2552610537328805,6,0,High medication count; High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,14,F,white,nonhispanic,17563.100000000002,20934.55,1.0,11.0,21.0,39.0
+00cf9874-0b3a-1802-6d82-e6e631ac170b,0.2955292510091575,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior encounters,68,F,white,hispanic,46666.39,39547.55,2.0,22.0,1.0,56.0
+ae584330-79e3-1dbe-e364-ceae63fabeb5,0.180103624878824,5,0,High prior emergency encounters; High prior inpatient encounters,16,F,white,nonhispanic,17196.67,21461.87,0.0,4.0,3.0,40.0
+14bcd7f0-ec26-a3a0-554e-0a704d72b828,0.466661182461921,8,0,High HEALTHCARE COVERAGE; High medication count; High prior inpatient encounters; High prior outpatient encounters,50,F,hawaiian,nonhispanic,24568.550000000003,27661.61,0.0,13.0,22.0,38.0
+0b0b525e-08e2-2f00-112d-38fca9076e37,0.1002898054809971,4,0,High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,51,M,white,nonhispanic,25276.3,15012.5,3.0,19.0,9.0,26.0
+9e66e8f1-1045-a0ff-5e61-96aad304018f,0.6977046033261175,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,22,F,white,nonhispanic,363564.85,352079.66,1.0,12.0,2.0,96.0
+2e8939c8-b7d7-c2f0-1721-3fbe643f164c,0.3967919198590552,8,0,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High condition count,26,F,white,hispanic,177661.55,116794.99,1.0,27.0,24.0,59.0
+97f77893-bbf5-4fbb-85ad-2ba33ae9b49a,0.4267715504887049,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,41,F,white,hispanic,84933.15000000001,82664.92,1.0,21.0,11.0,54.0
+58aaf996-7952-ad14-3c31-e377b33c3d19,0.3320274316015826,7,1,High prior inpatient encounters,19,F,white,hispanic,19494.33,24704.57,0.0,10.0,3.0,43.0
+625b2fad-4fef-98e5-d462-18b7c937901c,0.078623915392506,4,0,High prior emergency encounters; High prior inpatient encounters,3,F,black,hispanic,16333.01,10942.32,0.0,11.0,2.0,17.0
+2ff1b958-6db3-8681-eedc-8633a75d3184,0.0850494742804031,4,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,51,M,white,nonhispanic,48836.65,44220.41,3.0,18.0,4.0,47.0
+e66a0c27-b733-c161-e671-38dd0e1647f3,0.4287656802629745,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,63,F,asian,nonhispanic,113490.66,33332.45,2.0,26.0,13.0,56.0
+d60b2310-384e-efc7-045f-d467ba8ba3f0,0.0711486636363201,4,0,High prior emergency encounters; High prior inpatient encounters,13,M,black,hispanic,20986.56,23460.62,0.0,9.0,3.0,34.0
+16247428-01fb-5fa1-a0fd-a02678ffc903,0.2807519823743673,6,0,High prior total cost; High prior procedure cost; High prior payer coverage; High chronic condition burden,51,M,asian,nonhispanic,104665.13,104116.24,3.0,15.0,4.0,36.0
+076a8cd9-0689-9091-fcbe-d1c8e0b08d1b,0.8122641228803986,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,30,F,white,hispanic,192879.82,188593.15,1.0,12.0,3.0,65.0
+0523ae45-46ae-0069-117a-cfef2a463a74,0.8261022389496716,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High condition count,31,F,asian,hispanic,469905.03,459046.82,1.0,20.0,11.0,116.0
+3ff16886-e816-5fa7-1bfb-9114432d9b04,0.0425325725902727,2,0,High prior inpatient encounters,11,M,white,nonhispanic,12221.62,10316.59,0.0,3.0,2.0,17.0
+6466ddce-934c-734d-b3b7-9d99930b7dc9,0.7894932497453392,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,14,M,white,hispanic,260696.5,257463.46,1.0,7.0,14.0,40.0
+d0551d5a-e103-8e82-300c-0f607bf48840,0.0740807330559351,4,0,High prior inpatient encounters,12,F,white,hispanic,17887.56,18803.9,0.0,3.0,1.0,33.0
+b8f3362d-fed5-cf14-ad4e-7bf870fbb0fe,0.0517219300901767,3,0,High prior inpatient encounters,17,M,white,nonhispanic,23952.55,27853.13,0.0,5.0,2.0,35.0
+38649c8a-cd42-d9e3-f74a-b30510bcd8f0,0.0753162895580186,4,0,High chronic condition burden; High medication count; High prior emergency encounters; High prior inpatient encounters,37,M,white,nonhispanic,28874.59,21406.18,2.0,19.0,18.0,34.0
+e6d6fb43-6f38-9afe-09cb-27810423a0ee,0.4562926165258837,8,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,15,F,white,nonhispanic,100464.94,106274.27,0.0,16.0,8.0,61.0
+ededc6d4-fca8-73ad-bd0e-e38a4f7194af,0.6695131861558582,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,75,M,white,nonhispanic,268731.57,202917.56,2.0,23.0,32.0,136.0
+2a5fafcc-d2e7-35da-3cb2-0726ef7ecc33,0.1586883690948649,5,0,High chronic condition burden; High medication count; High prior emergency encounters; High prior inpatient encounters,47,M,white,hispanic,35487.64,26878.3,3.0,16.0,12.0,37.0
+db0c4e95-559b-2cbf-7be3-cf872055de8b,0.7083766604329662,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,32,F,white,hispanic,131363.91,128410.72,1.0,16.0,4.0,62.0
+380c283b-e049-d4d8-c039-ec1b8626704c,0.1284867725079588,5,0,High prior inpatient encounters; High prior outpatient encounters,39,M,white,nonhispanic,28904.09,22762.56,1.0,11.0,1.0,20.0
+75e84c20-ef75-2ffa-b3bc-2474b4fc1d25,0.1253874866555386,5,0,High prior emergency encounters; High prior inpatient encounters,7,M,white,nonhispanic,14315.16,11175.65,0.0,7.0,4.0,11.0
+320d8c7f-6474-945d-e49e-d460df7c9857,0.2196370920387859,6,0,High prior inpatient encounters,8,M,white,hispanic,3097.79,1201.0,0.0,4.0,3.0,1.0
+261cbee8-7803-139d-5f5b-ef55c879c223,0.2296060778583341,6,0,High prior emergency encounters; High prior inpatient encounters,27,F,white,nonhispanic,60616.36,57388.53,1.0,11.0,2.0,18.0
+ca661c5a-3478-9e57-82c4-0ceae9e30eac,0.1833183976482718,5,0,High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,52,F,native,hispanic,54887.95,51993.09,1.0,18.0,2.0,39.0
+b211d0ec-139b-cb36-75a6-b10052f28674,0.6881328374465994,9,1,High prior total cost; High prior procedure cost; High prior payer coverage; High prior emergency encounters,21,F,white,nonhispanic,116664.8,115091.41,0.0,11.0,4.0,50.0
+b97b56ce-2cb9-d27e-4105-842b6359b2a9,0.1042723382261194,4,0,High HEALTHCARE EXPENSES; High prior emergency encounters; High prior inpatient encounters,48,M,white,nonhispanic,21686.35,7806.5,0.0,11.0,0.0,12.0
+f18e4a8c-3b6f-2b80-9997-9851cefc7345,0.1777022152285295,5,0,High medication count; High prior encounters; High prior emergency encounters; High prior inpatient encounters,5,F,white,hispanic,30074.1,21535.28,1.0,16.0,20.0,25.0
+8192f27b-23e8-adef-4c3d-7d356b5e697e,0.0512867349825598,3,0,High prior emergency encounters; High prior inpatient encounters,5,F,white,nonhispanic,12601.23,8236.82,0.0,8.0,4.0,13.0
+a3dd2d78-7f1c-07d7-5511-bc3372d95115,0.7408007491498759,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,24,F,black,nonhispanic,218119.87,210818.77,0.0,21.0,7.0,84.0
+ea9b681a-146a-61de-0a7b-ee397ea3730c,0.0156817030924455,1,0,High prior inpatient encounters,5,F,white,hispanic,4838.12,2852.28,0.0,4.0,1.0,3.0
+0ae0e09f-6139-f1e9-b9c3-19c35a7d69a7,0.044205559447743,2,0,High prior emergency encounters; High prior inpatient encounters,18,M,white,hispanic,14696.88,19779.11,0.0,8.0,3.0,35.0
+82d12835-035e-31b2-ed7c-e5922b87494b,0.2328562192370481,6,0,High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,52,F,white,hispanic,84468.66,68302.67,3.0,22.0,29.0,59.0
+5ca47788-52fb-d3b6-9826-5eb5a609e5fe,0.7509800650826579,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,72,F,asian,hispanic,195892.73,110918.99,3.0,54.0,27.0,186.0
+9715989f-cc28-5fca-8ded-18e2cdf61cea,0.4681089404731258,8,1,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior inpatient encounters,64,F,white,nonhispanic,40806.61,12059.49,2.0,23.0,5.0,21.0
+cb32e23a-03d0-3a8b-79fd-6c50ce94f853,0.0517742759254908,3,0,High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,44,M,white,hispanic,25627.89,17600.04,2.0,18.0,5.0,29.0
+1e63a50c-3f84-8062-b375-0f5340261d12,0.771330301733144,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High procedure count,19,M,white,nonhispanic,265596.64,265061.89,0.0,18.0,8.0,65.0
+67db99ec-a132-6495-355b-0d5eaed8b423,0.2485951755212123,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High prior inpatient encounters,58,F,white,hispanic,37768.43,23901.07,2.0,21.0,6.0,30.0
+f0e27404-c70a-9fb9-635d-4d11f451c85c,0.4744702440335229,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE EXPENSES; High prior emergency encounters,44,M,asian,nonhispanic,124232.78,12658.54,1.0,12.0,2.0,21.0
+add5755c-92ea-4fd2-805e-54ba06a76adc,0.0375175229016986,2,0,High prior inpatient encounters,6,F,white,nonhispanic,7210.02,5104.25,0.0,3.0,2.0,9.0
+57c1a7d5-7259-4593-2b9f-7aa7c0779d75,0.3651139460483528,8,1,High HEALTHCARE COVERAGE; High prior emergency encounters; High prior inpatient encounters,30,F,other,nonhispanic,34112.59,28726.56,0.0,15.0,2.0,9.0
+36531316-eb6a-338d-40df-7d227fc21f77,0.3509065518937506,7,0,High medication count; High prior inpatient encounters; High prior outpatient encounters,25,F,white,nonhispanic,17802.370000000003,22408.49,0.0,14.0,13.0,37.0
+b760e4aa-9d35-6772-9ff9-1d5023334635,0.0550555393873695,3,0,High prior inpatient encounters,14,M,white,nonhispanic,18999.93,24252.78,0.0,5.0,2.0,38.0
+0ed93ea5-967f-e244-2a93-5f719f82c25f,0.7013274909139929,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,53,F,asian,nonhispanic,262172.9,257388.86,1.0,20.0,1.0,78.0
+dbe9df49-e86c-5623-6104-50189eee28d3,0.0225655158011625,1,0,High prior emergency encounters; High prior inpatient encounters,7,M,asian,nonhispanic,4513.34,1722.12,0.0,6.0,2.0,3.0
+992f06af-6ec3-b70f-550c-9a09d880f281,0.0755412303930641,4,0,High prior emergency encounters; High prior inpatient encounters,7,F,asian,hispanic,36695.8,34341.04,0.0,5.0,2.0,20.0
+b9211767-01de-0dd3-9100-f5bed092c3bc,0.0241378702002805,1,0,High prior inpatient encounters,14,M,asian,nonhispanic,6759.92,10671.96,0.0,5.0,1.0,20.0
+6ed5b1ac-9b37-7c6c-ee77-37b0a24e3e44,0.3559798144516236,7,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,15,F,white,hispanic,33165.6,38006.79,0.0,4.0,6.0,42.0
+85cee9b9-322f-eda3-97aa-6ae5d71ef9df,0.752115028949671,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,27,F,black,nonhispanic,228956.5,226488.89,1.0,22.0,27.0,117.0
+55460f20-fa2a-1b4e-399d-38f52808494d,0.2500300327497594,6,0,High prior procedure cost; High prior payer coverage; High procedure count; High prior emergency encounters,16,M,white,hispanic,64854.79,66665.18,0.0,8.0,1.0,112.0
+761f55fc-8cd8-8919-7880-35ee8edca1da,0.1947684705492687,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High condition count; High medication count,43,F,white,nonhispanic,41226.3,43537.76,2.0,24.0,19.0,51.0
+eeb01806-ed88-ea0c-6fd1-73752be1974f,0.0437091051068379,2,0,High prior inpatient encounters,0,F,other,nonhispanic,0.0,0.0,0.0,0.0,0.0,0.0
+be3d0294-4bcb-68cf-da7f-65d4a06fddc8,0.6172273997832173,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,52,F,white,nonhispanic,189782.18,113894.58,2.0,22.0,6.0,37.0
+4a9f5936-a3f9-d067-a4e2-61f7a5d9b90a,0.1576934123127828,5,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,4,F,white,hispanic,20740.27,17421.63,0.0,8.0,5.0,30.0
+75b911f8-f76d-18d0-7ef2-8afa2c532c16,0.7701059312045176,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,47,F,asian,hispanic,134220.48,129737.07,3.0,16.0,10.0,57.0
+bcba9802-f994-ea7d-fb83-a4a18ce5c52a,0.0414218109370814,2,0,High prior emergency encounters; High prior inpatient encounters,18,M,white,nonhispanic,18241.18,19641.56,0.0,8.0,0.0,36.0
+c2a8763d-495b-4f3d-4e5c-e360cae0571b,0.1816582406178183,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,59,M,white,nonhispanic,63752.3,40895.18,4.0,16.0,8.0,16.0
+9b8dc911-21b9-c5aa-60c4-7deb1800f1c8,0.0905947725844842,4,0,High prior inpatient encounters; High prior outpatient encounters,29,M,white,nonhispanic,40888.0,24620.5,0.0,14.0,1.0,41.0
+11a8c494-230a-e182-c98d-293d1bbe0da4,0.1343921465498979,5,0,High prior emergency encounters; High prior inpatient encounters,60,M,white,nonhispanic,30337.07,28809.02,1.0,15.0,4.0,38.0
+9b84e9f4-07c3-b8f0-31b1-00b1f84ba32b,0.3527572069277448,7,0,High HEALTHCARE COVERAGE; High condition count; High medication count; High procedure count,59,F,white,nonhispanic,56370.45,45089.06,0.0,32.0,26.0,77.0
+75471608-618f-0d04-d5a2-5ba9a748d240,0.8767969273097088,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,75,F,white,hispanic,394502.75,435197.21,5.0,112.0,418.0,616.0
+0accc217-357e-f9a6-a3f7-d7f50b74b717,0.4961860616244921,9,0,High prior total cost; High prior procedure cost; High HEALTHCARE EXPENSES; High chronic condition burden,35,F,white,nonhispanic,306831.28,214970.92,2.0,14.0,4.0,62.0
+4174faa4-3419-ff24-f5c5-3559e956274f,0.0372593075156897,2,0,High prior inpatient encounters,2,M,asian,nonhispanic,8750.96,3763.43,0.0,7.0,0.0,7.0
+c96ce7d6-0aca-0c22-5386-d0debba34cfd,0.0458540302676949,2,0,High prior inpatient encounters,31,M,white,hispanic,12273.38,11053.09,1.0,12.0,0.0,17.0
+770581db-5393-f65f-f1af-9899032e574d,0.2443305525024069,6,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High procedure count,60,F,white,hispanic,36450.92,38732.25,2.0,19.0,2.0,65.0
+fae35895-0361-4d41-babe-72ff8bcc1eb4,0.2794417032054787,6,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,21,F,white,nonhispanic,33440.16,31049.58,0.0,12.0,5.0,22.0
+e0909893-4f6e-6e88-80bf-e2c18ae77d31,0.0178415898092066,1,0,High prior emergency encounters; High prior inpatient encounters,2,M,white,hispanic,6601.72,1565.94,0.0,6.0,1.0,3.0
+fe58a216-133d-5fe5-e27c-32d42f2aab85,0.859258384985788,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,57,M,white,nonhispanic,391127.69,355459.87,2.0,47.0,334.0,436.0
+4004280a-64f4-f810-227d-bb610c23c49e,0.2109704899424166,6,0,High chronic condition burden; High prior inpatient encounters,53,M,white,hispanic,57615.96,54800.7,3.0,13.0,5.0,38.0
+f019539b-ea06-3d8e-6512-ad267de43f27,0.132729054736537,5,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,55,F,white,hispanic,65273.87,54083.990000000005,2.0,19.0,7.0,50.0
+0bca55e9-c86c-5c58-9ef4-46ccd378c369,0.8529406542120315,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,41,F,asian,hispanic,147543.1,188885.97,4.0,91.0,63.0,310.0
+cd9186c6-ba88-3d9d-996b-9109de345063,0.1987206240302513,5,0,High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,49,M,white,hispanic,37342.61,31773.36,2.0,19.0,11.0,52.0
+80384099-7273-2028-15a5-3defc46cdca7,0.3799774759291066,8,0,High prior procedure cost; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior inpatient encounters,46,F,white,hispanic,76416.31,69515.79000000001,1.0,17.0,7.0,33.0
+793a5bfa-bd10-46dd-32a5-7a9b2f98964c,0.3698628419897091,8,0,High prior payer coverage; High chronic condition burden; High condition count; High prior emergency encounters,33,F,white,hispanic,61251.51,19425.36,2.0,23.0,6.0,32.0
+44ada61e-b4b0-b981-5952-3d6ddf7a8f20,0.0409714643700859,2,0,High prior inpatient encounters,13,M,white,nonhispanic,9136.1,11328.66,0.0,5.0,0.0,21.0
+c8080801-3efc-8894-c46b-2232e06685aa,0.0484711942766479,2,0,High prior inpatient encounters,25,M,white,hispanic,9076.3,10538.55,0.0,5.0,1.0,18.0
+d8a34149-ff3e-e2a5-f845-271ff8b972b8,0.1346820837776309,5,0,High prior inpatient encounters,18,M,white,nonhispanic,27766.31,33738.85,0.0,10.0,4.0,52.0
+a1bf9a45-3d18-d55f-a3fb-0e8f7187b829,0.0372508082578065,2,0,High prior inpatient encounters,4,M,white,nonhispanic,4439.73,1823.63,0.0,4.0,0.0,3.0
+1b8e9ecf-92d9-0b85-ca9d-ef9ab0aabc41,0.7232139929252308,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High prior inpatient encounters,35,F,white,nonhispanic,148728.72,143745.88,0.0,18.0,3.0,38.0
+1be87263-7800-78d4-a509-083e324cee9b,0.5910449940678985,9,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES,48,F,white,nonhispanic,130839.49,52676.94,4.0,16.0,19.0,20.0
+d5d0f230-0d35-c337-1a49-ed9f51c1607c,0.5732032886565599,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,77,M,white,nonhispanic,113772.83,84624.6,4.0,49.0,54.0,131.0
+ba0485ed-99ae-ec9f-a7fe-8e46867a2b5b,0.7706381161180166,10,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,42,F,other,nonhispanic,237878.24,220732.33,0.0,17.0,3.0,81.0
+d3fbbfed-f833-b029-5f24-96b1c0fe2f99,0.0583328504115552,3,0,High prior inpatient encounters,0,M,white,hispanic,0.0,0.0,0.0,0.0,0.0,0.0
+46aa4c0b-895b-6076-770b-6701bbc2aee1,0.03513193484228,2,0,High prior inpatient encounters,2,F,white,nonhispanic,8744.47,3510.88,0.0,6.0,4.0,6.0
+37275c8e-79ec-13e6-428f-af14f4db66fa,0.8948350161117156,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,72,F,white,nonhispanic,443960.0,363628.5,5.0,82.0,281.0,489.0
+3949e9df-aa2a-4884-0c49-fcaa6f368cff,0.0233282764328467,1,0,High prior emergency encounters; High prior inpatient encounters,10,F,white,hispanic,3157.7,1695.65,0.0,7.0,1.0,3.0
+54ec0339-4de8-67e0-bf33-39fb871a85da,0.1190694539071672,4,0,High prior inpatient encounters,11,F,white,nonhispanic,25417.26,22510.99,0.0,8.0,6.0,33.0
+d17fd379-1395-7b4c-7e7b-94923cbb450c,0.5313438883381142,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,57,F,white,hispanic,130339.2,76796.6,3.0,26.0,15.0,53.0
+c44118b2-c7d6-d649-b7b3-0c606d8d0d03,0.0581746815587062,3,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,12,M,white,nonhispanic,9489.33,9019.56,0.0,9.0,4.0,16.0
+b53a735c-2e56-b7ff-7b7b-fcd65e2fc7c3,0.2648674458278679,6,0,High HEALTHCARE EXPENSES; High prior inpatient encounters,72,F,white,nonhispanic,26104.200000000004,30099.42,1.0,13.0,5.0,42.0
+4e9a85ad-eaba-fac4-dde2-a82c559ec29f,0.1755898794978184,5,0,High prior inpatient encounters; High prior outpatient encounters,17,F,asian,nonhispanic,41152.24,45318.34,0.0,5.0,5.0,44.0
+d6f5d5a4-edd1-7e30-4be6-aa154ec610d0,0.2610023105112541,6,0,High prior emergency encounters; High prior inpatient encounters; High prior outpatient encounters,17,F,white,nonhispanic,9482.45,11171.22,0.0,5.0,3.0,21.0
+b4bdd338-468c-8f61-8fe5-12d3eac9a450,0.2723993582571263,6,0,High prior inpatient encounters; High prior outpatient encounters,25,F,hawaiian,hispanic,45064.47,48382.34,0.0,13.0,4.0,34.0
+37a8292e-e1dd-2ceb-dfde-8d6e1048b447,0.3946220746484106,8,0,High prior total cost; High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden,102,M,white,nonhispanic,93891.01,20633.73,3.0,18.0,28.0,33.0
+40473fab-ae14-4b91-5cc8-df347f0265f8,0.0603299436126705,3,0,High prior inpatient encounters,30,M,white,nonhispanic,4016.61,4300.06,0.0,3.0,0.0,7.0
+54d7186e-dd0e-56c6-a328-7bc33fe38539,0.5125868035321035,9,0,High prior procedure cost; High prior payer coverage; High chronic condition burden; High condition count,48,M,white,nonhispanic,84834.73000000001,101474.25,4.0,53.0,46.0,170.0
+e1359ad7-d477-a551-a4f6-a7a03cdd8d5b,0.0851534021254619,4,0,High chronic condition burden; High prior emergency encounters; High prior inpatient encounters,54,M,asian,nonhispanic,27369.19,32531.11,2.0,17.0,4.0,55.0
+93669ccb-e84d-1d3a-0187-28a86f199e22,0.3021942410076414,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters; High prior outpatient encounters,44,F,black,nonhispanic,84012.89,18915.75,2.0,19.0,9.0,32.0
+aa7d9229-4001-6088-260b-a7bd5a7e8d0b,0.5614465642901678,9,0,High prior total cost; High prior payer coverage; High prior emergency encounters; High prior inpatient encounters,27,F,asian,hispanic,142466.58000000002,62682.55,1.0,15.0,7.0,50.0
+37e6abac-3750-9e5a-d337-fe07ba48bcaa,0.11439340420983,4,0,High procedure count; High prior emergency encounters; High prior inpatient encounters,10,M,white,nonhispanic,43588.19,41629.18,0.0,10.0,2.0,69.0
+8712c87a-21ad-ea8f-b2f6-d5f23178813d,0.0345461025678272,2,0,High prior emergency encounters; High prior inpatient encounters,16,M,white,nonhispanic,9987.39,16138.68,0.0,9.0,1.0,29.0
+29c850de-3df0-cb8f-c7fb-b139d75860ff,0.2796067367257854,6,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE EXPENSES,69,F,white,hispanic,103239.61,99377.88,1.0,25.0,9.0,118.0
+0d3ef94c-e6a7-5f07-f51f-c1ae41489637,0.0517368169554405,3,0,High prior inpatient encounters,3,M,white,nonhispanic,8011.54,2413.17,0.0,6.0,5.0,4.0
+b911c172-c0a4-25d8-6e7b-e7911f3ddc6b,0.1348005107958417,5,0,High prior inpatient encounters,57,M,white,nonhispanic,33301.21,15418.14,1.0,18.0,1.0,14.0
+4303bb37-3235-561e-4eed-2f5a394b8013,0.0559673085423538,3,0,High prior emergency encounters; High prior inpatient encounters,30,M,white,hispanic,18995.1,13400.29,0.0,18.0,1.0,21.0
+f76183bc-472a-d041-f2e9-9548264c7e76,0.0437913629128764,2,0,High prior inpatient encounters,19,M,white,nonhispanic,13695.170000000002,19100.0,0.0,10.0,3.0,35.0
+4212437e-e923-d47d-f79d-c8f676c404b8,0.0610285852030194,3,0,High prior emergency encounters; High prior inpatient encounters,52,M,white,nonhispanic,39740.43,36837.06,1.0,16.0,10.0,47.0
+5db94c6d-55a2-4411-1259-54da3250c314,0.7815802523809491,10,1,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,26,F,black,hispanic,224397.1,222825.77,0.0,14.0,11.0,84.0
+3ede0c5a-96f1-d38e-656d-ae79c92584ea,0.5278047569327966,9,1,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High prior inpatient encounters; High prior outpatient encounters,27,F,white,hispanic,10458.11,9007.5,0.0,11.0,5.0,15.0
+b109e4eb-84ca-1aaa-b9d0-eb6e07c54c42,0.2087687194882463,6,0,High prior total cost; High prior payer coverage; High HEALTHCARE EXPENSES; High chronic condition burden,77,M,asian,nonhispanic,111125.14,61774.32,2.0,21.0,9.0,56.0
+85b18e25-f0e3-e5e7-4e54-8ddb2c8b83d2,0.7234868357130086,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,52,F,white,hispanic,233971.3,209418.79,3.0,20.0,11.0,85.0
+db8c5540-0685-3dc2-b419-1ec95bde4eec,0.2939863483560017,7,0,High HEALTHCARE COVERAGE; High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,37,F,black,nonhispanic,20044.64,13151.95,2.0,10.0,1.0,6.0
+8f3b208a-59a0-72a7-29a3-f3a36c9b649f,0.0541562475996891,3,0,High prior emergency encounters; High prior inpatient encounters,13,F,white,nonhispanic,16537.77,15913.25,0.0,7.0,3.0,26.0
+98603837-caf0-7e4e-f469-4e430e998ea0,0.0321702052176793,1,0,High prior inpatient encounters,5,M,white,hispanic,3371.19,1467.37,0.0,5.0,2.0,4.0
+1dce77c0-404f-5703-8a8b-a596b22ec771,0.018381589965471,1,0,High prior inpatient encounters,2,F,white,nonhispanic,6470.66,1683.87,0.0,5.0,0.0,3.0
+96841572-546c-b211-690a-70060756ec37,0.3280653320915924,7,0,High HEALTHCARE EXPENSES; High chronic condition burden; High prior inpatient encounters,59,F,asian,nonhispanic,27023.46,12963.28,2.0,11.0,6.0,22.0
+15de50b9-1fa9-d771-8574-d506b8e99e27,0.7039498530987713,9,0,High prior total cost; High prior procedure cost; High prior payer coverage; High HEALTHCARE COVERAGE,50,F,white,hispanic,154655.38,131446.83,3.0,26.0,21.0,76.0
+006b4ba9-5401-b549-8a78-81ebfdc104bc,0.4107132489471662,8,0,High HEALTHCARE EXPENSES; High prior encounters; High prior inpatient encounters; High prior outpatient encounters,39,F,white,hispanic,80352.41,57763.42,1.0,9.0,5.0,25.0
+7cf33773-20aa-86e0-911f-1154c09f5aa5,0.3592881148186011,8,0,High HEALTHCARE COVERAGE; High chronic condition burden; High medication count; High procedure count,40,F,white,hispanic,58301.1,60315.95,2.0,18.0,18.0,60.0
+4201c492-1b2b-b455-70a2-09f736449417,0.0595414844177196,3,0,High chronic condition burden; High condition count; High prior inpatient encounters,50,M,white,nonhispanic,39110.38,36757.29,2.0,21.0,10.0,41.0
+bc5c6bc8-7ee4-3797-4e26-0bf6d766f4de,0.3528873204705914,7,0,High HEALTHCARE EXPENSES; High procedure count; High prior encounters; High prior emergency encounters,52,F,white,hispanic,69325.47,59301.740000000005,1.0,18.0,3.0,61.0
+bfb6a46a-563c-bfe7-ee6f-08907893c8b4,0.392970759064098,8,0,High prior payer coverage; High HEALTHCARE COVERAGE; High chronic condition burden; High condition count,86,F,white,nonhispanic,67465.03,38670.61,4.0,35.0,31.0,59.0
+876ea3ba-0f6a-f909-0e99-aea217e85bf0,0.1612099347013503,5,0,High prior inpatient encounters,66,M,white,hispanic,45871.4,18322.24,1.0,18.0,11.0,31.0
+d659e606-9aad-d31c-e9a5-0e264eb4fe81,0.3289223136389996,7,0,High prior total cost; High prior procedure cost; High prior encounters; High prior inpatient encounters,50,F,white,hispanic,90289.59,72746.8,1.0,18.0,11.0,51.0
+9e58f744-ed4a-120a-6977-7770f20211f3,0.2394091236700556,6,0,High HEALTHCARE EXPENSES; High chronic condition burden; High medication count; High prior inpatient encounters,50,F,asian,nonhispanic,31449.79,30227.79,2.0,12.0,21.0,32.0
+6cfe3145-b8a4-0282-4cac-20febfe8b420,0.1369448968279748,5,0,High condition count; High procedure count; High prior inpatient encounters; High prior outpatient encounters,58,M,white,nonhispanic,40546.53,46124.43,1.0,27.0,10.0,65.0
+3ec8461a-0695-8f6b-5d22-42cb9ffae7c4,0.1371560866833644,5,0,High prior total cost; High HEALTHCARE EXPENSES; High chronic condition burden; High condition count,74,M,white,nonhispanic,112921.95,37267.03,3.0,23.0,13.0,63.0
+bf020b24-3516-7f8d-87f0-7b299b03fae0,0.100728644557808,4,0,High chronic condition burden; High prior inpatient encounters,58,M,white,nonhispanic,55204.22,51709.77,2.0,19.0,6.0,42.0

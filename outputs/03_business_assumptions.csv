@@ -1,0 +1,7 @@
+assumption,value,description
+intervention_cost_low,250.0,Lower-bound cost per selected care-management patient
+intervention_cost_base,500.0,Base-case cost per selected care-management patient
+intervention_cost_high,1000.0,Higher-bound cost per selected care-management patient
+savings_rate_low,0.1,Lower-bound percent of future cost avoided
+savings_rate_base,0.2,Base-case percent of future cost avoided
+savings_rate_high,0.3,Higher-bound percent of future cost avoided

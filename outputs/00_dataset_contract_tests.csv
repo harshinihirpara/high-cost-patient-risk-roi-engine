@@ -1,0 +1,9 @@
+dataset,dataset_exists,rows,required_columns_checked,missing_required_columns,contract_status,business_purpose
+patients,True,1100,"Id, BIRTHDATE, GENDER, RACE, ETHNICITY, HEALTHCARE_EXPENSES, HEALTHCARE_COVERAGE, INCOME",,PASS,Patient demographics and baseline cost/covariate foundation.
+encounters,True,59982,"Id, PATIENT, START, STOP, ENCOUNTERCLASS",,PASS,Utilization and encounter history for risk modeling.
+conditions,True,36538,"PATIENT, ENCOUNTER, CODE, DESCRIPTION, START",,PASS,Clinical condition burden and chronic disease flags.
+medications,True,46816,"PATIENT, ENCOUNTER, CODE, DESCRIPTION, START",,PASS,Medication burden and clinical complexity.
+procedures,True,162981,"PATIENT, ENCOUNTER, CODE, DESCRIPTION, START",,PASS,Procedure history and cost/procedure utilization.
+claims,True,106798,"PATIENTID, SERVICEDATE",,PASS,Claims/cost signal for financial risk analysis.
+claims_transactions,True,924634,"PATIENTID, CLAIMID",,PASS,Claim transaction detail for payment and cost analysis.
+patient_model_table,True,869,"PATIENT, future_12mo_cost, high_cost_next_12mo",,PASS,Final patient-level modeling table.

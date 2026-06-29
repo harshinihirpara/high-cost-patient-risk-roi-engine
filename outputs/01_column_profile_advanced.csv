@@ -1,0 +1,298 @@
+dataset,column,dtype,missing_count,missing_rate,unique_values,sample_values,is_empty_column,is_constant_or_single_value,is_high_missing,is_moderate_missing
+allergies,START,str,0,0.0,179,"1983-09-30, 1983-09-30, 1998-05-27",False,False,False,False
+allergies,STOP,float64,966,1.0,0,,True,True,True,False
+allergies,PATIENT,str,0,0.0,179,"f1f05592-2511-92df-6f3e-c64ac3152b26, f1f05592-2511-92df-6f3e-c64ac3152b26, 65e491ad-3985-e16e-73c6-65651b7f5b57",False,False,False,False
+allergies,ENCOUNTER,str,0,0.0,179,"f1f05592-2511-92df-cbce-fb450cb913f1, f1f05592-2511-92df-cbce-fb450cb913f1, 65e491ad-3985-e16e-010d-c2af3fba9c48",False,False,False,False
+allergies,CODE,int64,0,0.0,22,"609328004, 442571000124108, 609328004",False,False,False,False
+allergies,SYSTEM,str,0,0.0,2,"SNOMED-CT, SNOMED-CT, SNOMED-CT",False,False,False,False
+allergies,DESCRIPTION,str,0,0.0,22,"Allergic disposition (finding), Tree nut (substance), Allergic disposition (finding)",False,False,False,False
+allergies,TYPE,str,0,0.0,2,"allergy, allergy, allergy",False,False,False,False
+allergies,CATEGORY,str,0,0.0,3,"environment, food, environment",False,False,False,False
+allergies,REACTION1,float64,553,0.572463768115942,17,"39579001.0, 247472004.0, 878820003.0",False,False,True,False
+allergies,DESCRIPTION1,str,553,0.572463768115942,17,"Anaphylaxis (disorder), Wheal (finding), Rhinoconjunctivitis (disorder)",False,False,True,False
+allergies,SEVERITY1,str,553,0.572463768115942,3,"SEVERE, MILD, MODERATE",False,False,True,False
+allergies,REACTION2,float64,715,0.7401656314699793,14,"247472004.0, 49727002.0, 62315008.0",False,False,True,False
+allergies,DESCRIPTION2,str,715,0.7401656314699793,14,"Wheal (finding), Cough (finding), Diarrhea (finding)",False,False,True,False
+allergies,SEVERITY2,str,715,0.7401656314699793,2,"MODERATE, MODERATE, MILD",False,False,True,False
+careplans,Id,str,0,0.0,3367,"5c9f20d5-8361-b331-2cb2-961dc8b83dff, 72b5373b-e9f1-db2d-9cd4-8b368f754bcd, c4d5d909-433c-fccf-7c2f-0869222a6dbb",False,False,False,False
+careplans,START,str,0,0.0,2727,"2015-12-24, 1965-01-20, 2019-09-12",False,False,False,False
+careplans,STOP,str,1604,0.47638847638847637,1440,"2016-11-03, 1965-03-27, 2019-10-18",False,False,True,False
+careplans,PATIENT,str,0,0.0,993,"5c9f20d5-8361-b331-9267-5303ca5b136a, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, c4d5d909-433c-fccf-5984-4213b88417cb",False,False,False,False
+careplans,ENCOUNTER,str,0,0.0,3281,"5c9f20d5-8361-b331-7a8a-4af1a0d8ea81, 72b5373b-e9f1-db2d-184a-d642c6ce5fbf, c4d5d909-433c-fccf-0bd4-9354654324d1",False,False,False,False
+careplans,CODE,int64,0,0.0,37,"53950000, 385691007, 773513001",False,False,False,False
+careplans,DESCRIPTION,str,0,0.0,37,"Respiratory therapy (procedure), Fracture care (regime/therapy), Physiotherapy care plan (record artifact)",False,False,False,False
+careplans,REASONCODE,float64,1683,0.49985149985149985,55,"65966004.0, 70704007.0, 44465007.0",False,False,True,False
+careplans,REASONDESCRIPTION,str,1683,0.49985149985149985,55,"Fracture of forearm (disorder), Sprain of wrist (disorder), Sprain of ankle (disorder)",False,False,True,False
+claims,Id,str,0,0.0,106798,"3c4b499b-090b-c6fa-317c-80ecfe0f1499, 72b5373b-e9f1-db2d-85b3-bc69b7842400, a35dfdc9-1d97-63e0-cad8-f3e02cdf4a52",False,False,False,False
+claims,PATIENTID,str,0,0.0,1100,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1",False,False,False,False
+claims,PROVIDERID,str,0,0.0,1861,"1c8ac575-4c8b-349c-b11f-2760c1bd342b, 4b915246-19a3-3e32-90dd-065ae9bb74dc, 34148a2a-6e4e-363c-bd15-47ff01ad82f1",False,False,False,False
+claims,PRIMARYPATIENTINSURANCEID,str,8148,0.0762935635498792,9,"df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811",False,False,False,False
+claims,SECONDARYPATIENTINSURANCEID,str,77227,0.7231127923743891,2,"b046940f-1664-3047-bca7-dfa76be352a4, b046940f-1664-3047-bca7-dfa76be352a4, b046940f-1664-3047-bca7-dfa76be352a4",False,False,True,False
+claims,DEPARTMENTID,int64,0,0.0,11,"2, 10, 10",False,False,False,False
+claims,PATIENTDEPARTMENTID,int64,0,0.0,11,"2, 10, 10",False,False,False,False
+claims,DIAGNOSIS1,int64,0,0.0,208,"389095005, 314529007, 314529007",False,False,False,False
+claims,DIAGNOSIS2,float64,75522,0.7071480739339688,186,"160903007.0, 307426000.0, 424393004.0",False,False,True,False
+claims,DIAGNOSIS3,float64,95830,0.8973014475926515,114,"66383009.0, 65966004.0, 66383009.0",False,False,True,False
+claims,DIAGNOSIS4,float64,103316,0.9673963931908838,62,"73595000.0, 73595000.0, 66383009.0",False,False,True,False
+claims,DIAGNOSIS5,float64,105377,0.9866945073877788,40,"80583007.0, 706893006.0, 706893006.0",False,False,True,False
+claims,DIAGNOSIS6,float64,106342,0.9957302571209199,24,"706893006.0, 36955009.0, 66383009.0",False,False,True,False
+claims,DIAGNOSIS7,float64,106548,0.9976591321934868,17,"840539006.0, 840539006.0, 132281000119108.0",False,False,True,False
+claims,DIAGNOSIS8,float64,106773,0.9997659132193487,6,"36955009.0, 840539006.0, 36955009.0",False,False,True,False
+claims,REFERRINGPROVIDERID,float64,106798,1.0,0,,True,True,True,False
+claims,APPOINTMENTID,str,0,0.0,59982,"3c4b499b-090b-c6fa-e979-6a4ac19f4734, 72b5373b-e9f1-db2d-303c-62db41ac1f94, a35dfdc9-1d97-63e0-2eec-c1b470dad75a",False,False,False,False
+claims,CURRENTILLNESSDATE,str,0,0.0,49362,"2016-04-09T03:04:04Z, 1963-06-11T17:37:47Z, 2011-08-21T03:43:59Z",False,False,False,False
+claims,SERVICEDATE,str,0,0.0,59361,"2016-04-09T03:04:04Z, 1963-06-11T17:37:47Z, 2011-08-21T03:43:59Z",False,False,False,False
+claims,SUPERVISINGPROVIDERID,str,0,0.0,1861,"1c8ac575-4c8b-349c-b11f-2760c1bd342b, 4b915246-19a3-3e32-90dd-065ae9bb74dc, 34148a2a-6e4e-363c-bd15-47ff01ad82f1",False,False,False,False
+claims,STATUS1,str,0,0.0,2,"CLOSED, CLOSED, CLOSED",False,False,False,False
+claims,STATUS2,str,29571,0.276887207625611,2,"CLOSED, CLOSED, CLOSED",False,False,False,True
+claims,STATUSP,str,0,0.0,2,"CLOSED, CLOSED, CLOSED",False,False,False,False
+claims,OUTSTANDING1,float64,0,0.0,13,"0.0, 0.0, 0.0",False,False,False,False
+claims,OUTSTANDING2,float64,29571,0.276887207625611,12,"0.0, 0.0, 0.0",False,False,False,True
+claims,OUTSTANDINGP,float64,0,0.0,14,"0.0, 0.0, 0.0",False,False,False,False
+claims,LASTBILLEDDATE1,str,0,0.0,59909,"2016-04-09T03:19:04Z, 1963-06-11T17:52:47Z, 2011-08-21T04:03:58Z",False,False,False,False
+claims,LASTBILLEDDATE2,str,29571,0.276887207625611,47022,"2016-04-09T03:19:04Z, 1963-06-11T17:52:47Z, 2011-08-21T04:03:58Z",False,False,False,True
+claims,LASTBILLEDDATEP,str,0,0.0,59909,"2016-04-09T03:19:04Z, 1963-06-11T17:52:47Z, 2011-08-21T04:03:58Z",False,False,False,False
+claims,HEALTHCARECLAIMTYPEID1,int64,0,0.0,2,"2, 1, 1",False,False,False,False
+claims,HEALTHCARECLAIMTYPEID2,int64,0,0.0,3,"2, 1, 1",False,False,False,False
+claims_transactions,ID,str,0,0.0,924634,"57cd325d-8188-66dd-a348-c15c64761318, 9bf0d432-1c85-ee22-4549-e6aef6b647d4, 635a6595-deb8-43d6-ab77-faa9bae50656",False,False,False,False
+claims_transactions,CLAIMID,str,0,0.0,106798,"3c4b499b-090b-c6fa-317c-80ecfe0f1499, 72b5373b-e9f1-db2d-85b3-bc69b7842400, c4d5d909-433c-fccf-01b7-bd7a3aca6141",False,False,False,False
+claims_transactions,CHARGEID,int64,0,0.0,924634,"0, 1, 3",False,False,False,False
+claims_transactions,PATIENTID,str,0,0.0,1100,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, c4d5d909-433c-fccf-5984-4213b88417cb",False,False,False,False
+claims_transactions,TYPE,str,0,0.0,4,"CHARGE, CHARGE, CHARGE",False,False,False,False
+claims_transactions,AMOUNT,float64,499411,0.540117495138617,34253,"136.7, 146.76, 146.76",False,False,True,False
+claims_transactions,METHOD,str,564180,0.610165752070549,5,"COPAY, COPAY, ECHECK",False,False,True,False
+claims_transactions,FROMDATE,str,0,0.0,163743,"2016-04-09T03:04:04Z, 1963-06-11T17:37:47Z, 1996-05-08T12:30:47Z",False,False,False,False
+claims_transactions,TODATE,str,0,0.0,181421,"2016-04-09T03:19:04Z, 1963-06-11T17:52:47Z, 1996-05-08T13:29:28Z",False,False,False,False
+claims_transactions,PLACEOFSERVICE,str,0,0.0,1861,"91c06a76-6103-3c0e-ad98-5ff871ac86ee, 5f938750-798f-3375-b3b6-5f1de2ec15e5, acba658f-d813-391e-bd5e-07ab9179a13a",False,False,False,False
+claims_transactions,PROCEDURECODE,int64,0,0.0,666,"698314001, 410620009, 162673000",False,False,False,False
+claims_transactions,MODIFIER1,float64,924634,1.0,0,,True,True,True,False
+claims_transactions,MODIFIER2,float64,924634,1.0,0,,True,True,True,False
+claims_transactions,DIAGNOSISREF1,int64,0,0.0,1,"1, 1, 1",False,True,False,False
+claims_transactions,DIAGNOSISREF2,float64,613275,0.6632624368128363,1,"2.0, 2.0, 2.0",False,True,True,False
+claims_transactions,DIAGNOSISREF3,float64,824722,0.8919442720038415,1,"3.0, 3.0, 3.0",False,True,True,False
+claims_transactions,DIAGNOSISREF4,float64,896321,0.9693792354596521,1,"4.0, 4.0, 4.0",False,True,True,False
+claims_transactions,UNITS,int64,0,0.0,1,"1, 1, 1",False,True,False,False
+claims_transactions,DEPARTMENTID,int64,0,0.0,11,"2, 10, 20",False,False,False,False
+claims_transactions,NOTES,str,0,0.0,678,"Consultation for treatment (procedure), Well child visit (procedure), General examination of patient (procedure)",False,False,False,False
+claims_transactions,UNITAMOUNT,float64,0,0.0,24505,"136.7, 146.76, 146.76",False,False,False,False
+claims_transactions,TRANSFEROUTID,float64,785677,0.849716752790834,138957,"8.0, 14.0, 13.0",False,False,True,False
+claims_transactions,TRANSFERTYPE,str,499411,0.540117495138617,3,"1, 1, 1",False,False,True,False
+claims_transactions,PAYMENTS,float64,0,0.0,35409,"0.0, 0.0, 0.0",False,False,False,False
+claims_transactions,ADJUSTMENTS,float64,0,0.0,1,"0.0, 0.0, 0.0",False,True,False,False
+claims_transactions,TRANSFERS,float64,646720,0.699433505581668,13572,"146.76, 96.76, 146.76",False,False,True,False
+claims_transactions,OUTSTANDING,float64,0,0.0,14607,"0.0, 0.0, 0.0",False,False,False,False
+claims_transactions,APPOINTMENTID,str,0,0.0,59982,"3c4b499b-090b-c6fa-e979-6a4ac19f4734, 72b5373b-e9f1-db2d-303c-62db41ac1f94, c4d5d909-433c-fccf-7c2e-697b278528b8",False,False,False,False
+claims_transactions,LINENOTE,float64,924634,1.0,0,,True,True,True,False
+claims_transactions,PATIENTINSURANCEID,str,40299,0.043583731508899735,11678,"3c4b499b-090b-c6fa-56cd-313ee6fe0b4a, 72b5373b-e9f1-db2d-ce50-492b6c102b7b, c4d5d909-433c-fccf-0070-190089b8cd3e",False,False,False,False
+claims_transactions,FEESCHEDULEID,int64,0,0.0,1,"1, 1, 1",False,True,False,False
+claims_transactions,PROVIDERID,str,0,0.0,1861,"1c8ac575-4c8b-349c-b11f-2760c1bd342b, 4b915246-19a3-3e32-90dd-065ae9bb74dc, 7fd4dca9-1ce9-3618-b9b5-5ff8248a03ae",False,False,False,False
+claims_transactions,SUPERVISINGPROVIDERID,str,0,0.0,1861,"1c8ac575-4c8b-349c-b11f-2760c1bd342b, 4b915246-19a3-3e32-90dd-065ae9bb74dc, 7fd4dca9-1ce9-3618-b9b5-5ff8248a03ae",False,False,False,False
+conditions,START,str,0,0.0,8809,"1963-06-11, 2012-10-11, 2011-08-20",False,False,False,False
+conditions,STOP,str,9359,0.2561442881383765,5402,"1964-06-09, 2016-11-04, 2017-09-09",False,False,False,True
+conditions,PATIENT,str,0,0.0,1100,"72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 5c9f20d5-8361-b331-9267-5303ca5b136a, a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1",False,False,False,False
+conditions,ENCOUNTER,str,0,0.0,23533,"72b5373b-e9f1-db2d-303c-62db41ac1f94, 5c9f20d5-8361-b331-3892-5d07a4ddd8fa, a35dfdc9-1d97-63e0-2eec-c1b470dad75a",False,False,False,False
+conditions,SYSTEM,str,0,0.0,1,"http://snomed.info/sct, http://snomed.info/sct, http://snomed.info/sct",False,True,False,False
+conditions,CODE,int64,0,0.0,262,"314529007, 160968000, 314529007",False,False,False,False
+conditions,DESCRIPTION,str,0,0.0,262,"Medication review due (situation), Risk activity involvement (finding), Medication review due (situation)",False,False,False,False
+devices,START,str,0,0.0,5648,"2016-06-05T05:25:56Z, 1964-12-15T19:20:46Z, 2017-06-11T05:26:32Z",False,False,False,False
+devices,STOP,str,2129,0.3449449125081011,3714,"2016-06-05T05:25:56Z, 1964-12-15T19:20:46Z, 2017-06-11T05:26:32Z",False,False,False,True
+devices,PATIENT,str,0,0.0,1006,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 3c4b499b-090b-c6fa-28d7-b56c6056d0a2",False,False,False,False
+devices,ENCOUNTER,str,0,0.0,5170,"3c4b499b-090b-c6fa-afff-c79faa344c91, 72b5373b-e9f1-db2d-ab85-6629889e9ef5, 3c4b499b-090b-c6fa-f64b-eed0aaa63872",False,False,False,False
+devices,CODE,int64,0,0.0,29,"706298007, 706298007, 706298007",False,False,False,False
+devices,DESCRIPTION,str,0,0.0,29,"Dental x-ray system (physical object), Dental x-ray system (physical object), Dental x-ray system (physical object)",False,False,False,False
+devices,UDI,str,0,0.0,6172,"(01)76118382497514(11)160514(17)410529(10)78728(21)9820717494924726, (01)62325167279992(11)641124(17)891209(10)4651326(21)2319, (01)67572486808254(11)170520(17)420604(10)5807394513966(21)119195193",False,False,False,False
+encounters,Id,str,0,0.0,59982,"72b5373b-e9f1-db2d-303c-62db41ac1f94, 3c4b499b-090b-c6fa-e979-6a4ac19f4734, a35dfdc9-1d97-63e0-2eec-c1b470dad75a",False,False,False,False
+encounters,START,str,0,0.0,59361,"1963-06-11T17:37:47Z, 2016-04-09T03:04:04Z, 2011-08-21T03:43:59Z",False,False,False,False
+encounters,STOP,str,0,0.0,59909,"1963-06-11T17:52:47Z, 2016-04-09T03:19:04Z, 2011-08-21T04:03:58Z",False,False,False,False
+encounters,PATIENT,str,0,0.0,1100,"72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 3c4b499b-090b-c6fa-28d7-b56c6056d0a2, a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1",False,False,False,False
+encounters,ORGANIZATION,str,0,0.0,1861,"5f938750-798f-3375-b3b6-5f1de2ec15e5, 91c06a76-6103-3c0e-ad98-5ff871ac86ee, 8e4c3763-199c-384a-9f38-a8d335cbd02e",False,False,False,False
+encounters,PROVIDER,str,0,0.0,1861,"4b915246-19a3-3e32-90dd-065ae9bb74dc, 1c8ac575-4c8b-349c-b11f-2760c1bd342b, 34148a2a-6e4e-363c-bd15-47ff01ad82f1",False,False,False,False
+encounters,PAYER,str,0,0.0,10,"df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811",False,False,False,False
+encounters,ENCOUNTERCLASS,str,0,0.0,10,"wellness, outpatient, wellness",False,False,False,False
+encounters,CODE,int64,0,0.0,54,"410620009, 698314001, 410620009",False,False,False,False
+encounters,DESCRIPTION,str,0,0.0,54,"Well child visit (procedure), Consultation for treatment (procedure), Well child visit (procedure)",False,False,False,False
+encounters,BASE_ENCOUNTER_COST,float64,0,0.0,11,"146.76, 136.7, 146.76",False,False,False,False
+encounters,TOTAL_CLAIM_COST,float64,0,0.0,15820,"146.76, 136.7, 1139.19",False,False,False,False
+encounters,PAYER_COVERAGE,float64,0,0.0,16485,"96.76, 86.7, 1039.19",False,False,False,False
+encounters,REASONCODE,float64,21569,0.3595912106965423,151,"389095005.0, 10509002.0, 103697008.0",False,False,False,True
+encounters,REASONDESCRIPTION,str,21569,0.3595912106965423,151,"Contraception care (regime/therapy), Acute bronchitis (disorder), Patient referral for dental care (procedure)",False,False,False,True
+imaging_studies,Id,str,0,0.0,4560,"3c4b499b-090b-c6fa-b1dc-a66e70cf06e5, 72b5373b-e9f1-db2d-d7db-cfa4186d5adf, 3c4b499b-090b-c6fa-2020-fbd035fa0e0c",False,False,False,False
+imaging_studies,DATE,str,0,0.0,4510,"2016-06-05T05:25:56Z, 1964-12-15T19:20:46Z, 2017-06-11T05:26:32Z",False,False,False,False
+imaging_studies,PATIENT,str,0,0.0,948,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 3c4b499b-090b-c6fa-28d7-b56c6056d0a2",False,False,False,False
+imaging_studies,ENCOUNTER,str,0,0.0,4160,"3c4b499b-090b-c6fa-afff-c79faa344c91, 72b5373b-e9f1-db2d-ab85-6629889e9ef5, 3c4b499b-090b-c6fa-f64b-eed0aaa63872",False,False,False,False
+imaging_studies,SERIES_UID,str,0,0.0,4560,"1.2.840.99999999.1.84295529.1465104356309, 1.2.840.99999999.1.96736316.159165553998, 1.2.840.99999999.1.80649674.1497158792309",False,False,False,False
+imaging_studies,BODYSITE_CODE,int64,0,0.0,13,"700016008, 700016008, 700016008",False,False,False,False
+imaging_studies,BODYSITE_DESCRIPTION,str,0,0.0,13,"Structure of region of internal part of mouth (body structure), Structure of region of internal part of mouth (body structure), Structure of region of internal part of mouth (body structure)",False,False,False,False
+imaging_studies,MODALITY_CODE,str,0,0.0,6,"DX, DX, DX",False,False,False,False
+imaging_studies,MODALITY_DESCRIPTION,str,0,0.0,6,"Digital Radiography, Digital Radiography, Digital Radiography",False,False,False,False
+imaging_studies,INSTANCE_UID,str,0,0.0,103053,"1.2.840.99999999.1.1.63752645.1465104356309, 1.2.840.99999999.1.1.63550954.159165553998, 1.2.840.99999999.1.1.21022808.1497158792309",False,False,False,False
+imaging_studies,SOP_CODE,str,0,0.0,7,"1.2.840.10008.5.1.4.1.1.1.3, 1.2.840.10008.5.1.4.1.1.1.3, 1.2.840.10008.5.1.4.1.1.1.3",False,False,False,False
+imaging_studies,SOP_DESCRIPTION,str,0,0.0,8,"Digital Intra-Oral X-Ray Image Storage - For Presentation, Digital Intra-Oral X-Ray Image Storage - For Presentation, Digital Intra-Oral X-Ray Image Storage - For Presentation",False,False,False,False
+imaging_studies,PROCEDURE_CODE,int64,0,0.0,17,"241046008, 241046008, 241046008",False,False,False,False
+immunizations,DATE,str,0,0.0,11097,"1964-12-08T17:37:47Z, 2017-09-10T03:43:59Z, 2017-09-10T03:43:59Z",False,False,False,False
+immunizations,PATIENT,str,0,0.0,1099,"72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1, a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1",False,False,False,False
+immunizations,ENCOUNTER,str,0,0.0,11142,"72b5373b-e9f1-db2d-d529-c4cae44a9cc8, a35dfdc9-1d97-63e0-92c2-77a451034e52, a35dfdc9-1d97-63e0-92c2-77a451034e52",False,False,False,False
+immunizations,CODE,int64,0,0.0,22,"140, 140, 113",False,False,False,False
+immunizations,DESCRIPTION,str,0,0.0,25,"Influenza  split virus  trivalent  PF, Influenza  split virus  trivalent  PF, Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed",False,False,False,False
+immunizations,BASE_COST,float64,0,0.0,1,"136.0, 136.0, 136.0",False,True,False,False
+medications,START,str,0,0.0,28782,"2016-04-09T03:04:04Z, 1964-06-16T17:37:47Z, 1964-06-16T17:37:47Z",False,False,False,False
+medications,STOP,str,2563,0.05474624060150376,27391,"2017-04-04T03:04:04Z, 1964-06-30T17:37:47Z, 1964-06-30T17:37:47Z",False,False,False,False
+medications,PATIENT,str,0,0.0,1073,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f",False,False,False,False
+medications,PAYER,str,0,0.0,10,"df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811",False,False,False,False
+medications,ENCOUNTER,str,0,0.0,26353,"3c4b499b-090b-c6fa-e979-6a4ac19f4734, 72b5373b-e9f1-db2d-1145-6aecaceb18c8, 72b5373b-e9f1-db2d-1145-6aecaceb18c8",False,False,False,False
+medications,CODE,int64,0,0.0,239,"749762, 789980, 243670",False,False,False,False
+medications,DESCRIPTION,str,0,0.0,248,"{7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique], Ampicillin 100 MG/ML Injectable Solution, Aspirin 81 MG Oral Tablet",False,False,False,False
+medications,BASE_COST,float64,0,0.0,7089,"1534.05, 4042.01, 122.72",False,False,False,False
+medications,PAYER_COVERAGE,float64,0,0.0,5526,"1484.05, 3992.01, 72.72",False,False,False,False
+medications,DISPENSES,int64,0,0.0,376,"12, 1, 1",False,False,False,False
+medications,TOTALCOST,float64,0,0.0,8183,"18408.6, 4042.01, 122.72",False,False,False,False
+medications,REASONCODE,float64,9459,0.2020463089542037,54,"307426000.0, 103697008.0, 66383009.0",False,False,False,True
+medications,REASONDESCRIPTION,str,9459,0.2020463089542037,54,"Acute infective cystitis (disorder), Patient referral for dental care (procedure), Gingivitis (disorder)",False,False,False,True
+observations,DATE,str,0,0.0,77388,"2017-09-10T03:43:59Z, 2017-01-12T04:16:00Z, 1964-06-09T17:37:47Z",False,False,False,False
+observations,PATIENT,str,0,0.0,1100,"a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1, 3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f",False,False,False,False
+observations,ENCOUNTER,str,30204,0.041475280847961045,32010,"a35dfdc9-1d97-63e0-92c2-77a451034e52, 3c4b499b-090b-c6fa-6a40-7ec69e96d53f, 72b5373b-e9f1-db2d-1d07-510f2028ece2",False,False,False,False
+observations,CATEGORY,str,30204,0.041475280847961045,8,"vital-signs, laboratory, vital-signs",False,False,False,False
+observations,CODE,str,0,0.0,274,"8302-2, 5792-7, 8302-2",False,False,False,False
+observations,DESCRIPTION,str,0,0.0,275,"Body Height, Glucose [Mass/volume] in Urine by Test strip, Body Height",False,False,False,False
+observations,VALUE,str,0,0.0,7035,"182.6, 13.4, 89.3",False,False,False,False
+observations,UNITS,str,196304,0.2695591157322919,50,"cm, mg/dL, cm",False,False,False,True
+observations,TYPE,str,0,0.0,2,"numeric, numeric, numeric",False,False,False,False
+organizations,Id,str,0,0.0,2076,"17260c93-fcaf-3ccf-815b-0ddb786f5f6d, c8ea90a2-5fa7-38eb-83b9-02129749dfe3, 14ed259a-8f94-3396-9dc2-6add4d53bd42",False,False,False,False
+organizations,NAME,str,0,0.0,1829,"HOLLYWOOD CROSS MEDICAL CLINIC, ACCENTCARE HOME HEALTH OF CALIFORNIA  INC, FRONTIER VILLAGE FAMILY HEALTH CENTER",False,False,False,False
+organizations,ADDRESS,str,0,0.0,2003,"1110 N WESTERN AVE, 2880 SUNRISE BLVD SUITE 218, 645 ANTELOPE BLVD  SUITE 24",False,False,False,False
+organizations,CITY,str,0,0.0,455,"LOS ANGELES, RANCHO CORDOVA, RED BLUFF",False,False,False,False
+organizations,STATE,str,0,0.0,1,"CA, CA, CA",False,True,False,False
+organizations,ZIP,int64,0,0.0,1958,"900291087, 957426101, 960802463",False,False,False,False
+organizations,LAT,float64,0,0.0,1851,"34.0536909, 38.599685, 40.186188663265305",False,False,False,False
+organizations,LON,float64,0,0.0,1851,"-118.242766, -121.265887, -122.20329087755104",False,False,False,False
+organizations,PHONE,str,0,0.0,1939,"3234636881, 9168525888, 5305287650",False,False,False,False
+organizations,REVENUE,float64,0,0.0,1,"0.0, 0.0, 0.0",False,True,False,False
+organizations,UTILIZATION,int64,0,0.0,337,"1268, 11, 7",False,False,False,False
+patients,Id,str,0,0.0,1100,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 5c9f20d5-8361-b331-9267-5303ca5b136a",False,False,False,False
+patients,BIRTHDATE,str,0,0.0,986,"2001-04-14, 1962-01-02, 1999-09-16",False,False,False,False
+patients,DEATHDATE,str,1000,0.9090909090909091,99,"1974-01-31, 2025-07-29, 2005-06-20",False,False,True,False
+patients,SSN,str,0,0.0,1097,"999-80-6276, 999-14-7567, 999-50-6764",False,False,False,False
+patients,DRIVERS,str,226,0.20545454545454545,871,"S99986875, S99983770, S99969830",False,False,False,True
+patients,PASSPORT,str,282,0.25636363636363635,818,"X500572X, X5107154X, X84003826X",False,False,False,True
+patients,PREFIX,str,256,0.23272727272727273,3,"Ms., Mr., Mr.",False,False,False,True
+patients,FIRST,str,0,0.0,882,"Louie190, Marta91, Andrés117",False,False,False,False
+patients,MIDDLE,str,243,0.22090909090909092,712,"Danita413, Hernán834, Isaias604",False,False,False,True
+patients,LAST,str,0,0.0,585,"Botsford977, Aguilera202, Olivo261",False,False,False,False
+patients,SUFFIX,str,1083,0.9845454545454545,3,"JD, JD, MD",False,False,True,False
+patients,MAIDEN,str,834,0.7581818181818182,229,"Brekke496, Nienow652, Casper496",False,False,True,False
+patients,MARITAL,str,401,0.36454545454545456,4,"M, S, M",False,False,False,True
+patients,RACE,str,0,0.0,6,"white, asian, white",False,False,False,False
+patients,ETHNICITY,str,0,0.0,2,"hispanic, hispanic, hispanic",False,False,False,False
+patients,GENDER,str,0,0.0,2,"F, F, M",False,False,False,False
+patients,BIRTHPLACE,str,0,0.0,384,"Fremont  California  US, Tegucigalpa  Francisco Morazán  HN, Caracas  Capital District  VE",False,False,False,False
+patients,ADDRESS,str,0,0.0,1100,"135 Tremblay Fort, 991 Aufderhar Trailer, 1036 Hettinger Ville",False,False,False,False
+patients,CITY,str,0,0.0,371,"Isla Vista, Sacramento, Glendale",False,False,False,False
+patients,STATE,str,0,0.0,1,"California, California, California",False,True,False,False
+patients,COUNTY,str,0,0.0,46,"Santa Barbara County, Sacramento County, Los Angeles County",False,False,False,False
+patients,FIPS,float64,49,0.04454545454545455,44,"6083.0, 6067.0, 6037.0",False,False,False,False
+patients,ZIP,int64,0,0.0,625,"93117, 95811, 91210",False,False,False,False
+patients,LAT,float64,0,0.0,1100,"34.505570169377464, 38.54931423579352, 34.15735264874955",False,False,False,False
+patients,LON,float64,0,0.0,1100,"-120.07952938111832, -121.44964250617426, -118.26278588719838",False,False,False,False
+patients,HEALTHCARE_EXPENSES,float64,0,0.0,1083,"6834.05, 3131.48, 93467.73",False,False,False,False
+patients,HEALTHCARE_COVERAGE,float64,0,0.0,1049,"122394.81, 89573.86, 48375.23",False,False,False,False
+patients,INCOME,int64,0,0.0,1000,"10451, 5779, 88407",False,False,False,False
+payers,Id,str,0,0.0,10,"a735bf55-83e9-331a-899d-a82a60b9f60c, df166300-5a78-3502-a46a-832842197811, d18ef2e6-ef40-324c-be54-34a5ee865625",False,False,False,False
+payers,NAME,str,0,0.0,10,"Medicare, Medicaid, Dual Eligible",False,False,False,False
+payers,OWNERSHIP,str,0,0.0,3,"GOVERNMENT, GOVERNMENT, GOVERNMENT",False,False,False,False
+payers,ADDRESS,float64,10,1.0,0,,True,True,True,False
+payers,CITY,float64,10,1.0,0,,True,True,True,False
+payers,STATE_HEADQUARTERED,float64,10,1.0,0,,True,True,True,False
+payers,ZIP,float64,10,1.0,0,,True,True,True,False
+payers,PHONE,float64,10,1.0,0,,True,True,True,False
+payers,AMOUNT_COVERED,float64,0,0.0,10,"88631664.03, 199758600.33, 22661453.16",False,False,False,False
+payers,AMOUNT_UNCOVERED,float64,0,0.0,10,"4022691.36, 3659663.77, 305222.93",False,False,False,False
+payers,REVENUE,float64,0,0.0,10,"8160207.3, 1450050.0, 104780.0",False,False,False,False
+payers,COVERED_ENCOUNTERS,int64,0,0.0,10,"25935, 44394, 5950",False,False,False,False
+payers,UNCOVERED_ENCOUNTERS,int64,0,0.0,2,"0, 0, 0",False,False,False,False
+payers,COVERED_MEDICATIONS,int64,0,0.0,10,"30717, 14131, 6072",False,False,False,False
+payers,UNCOVERED_MEDICATIONS,int64,0,0.0,2,"0, 0, 0",False,False,False,False
+payers,COVERED_PROCEDURES,int64,0,0.0,10,"62767, 94650, 15005",False,False,False,False
+payers,UNCOVERED_PROCEDURES,int64,0,0.0,2,"0, 0, 0",False,False,False,False
+payers,COVERED_IMMUNIZATIONS,int64,0,0.0,10,"4953, 18494, 1102",False,False,False,False
+payers,UNCOVERED_IMMUNIZATIONS,int64,0,0.0,2,"0, 0, 0",False,False,False,False
+payers,UNIQUE_CUSTOMERS,int64,0,0.0,10,"289, 593, 83",False,False,False,False
+payers,QOLS_AVG,float64,0,0.0,10,"0.7538642015390405, 0.9523669077304436, 0.76233974187508",False,False,False,False
+payers,MEMBER_MONTHS,int64,0,0.0,10,"49560, 146100, 10812",False,False,False,False
+payer_transitions,PATIENT,str,0,0.0,1097,"72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f",False,False,False,False
+payer_transitions,MEMBERID,str,8931,0.22776771824232997,26204,"72b5373b-e9f1-db2d-11d1-5f6dd9f7ad00, 72b5373b-e9f1-db2d-89e6-847622c3720e, 72b5373b-e9f1-db2d-a007-572e0aa6a75f",False,False,False,True
+payer_transitions,START_DATE,str,0,0.0,35478,"1969-01-07T17:37:47Z, 1970-01-06T17:37:47Z, 1971-01-05T17:37:47Z",False,False,False,False
+payer_transitions,END_DATE,str,0,0.0,35559,"1970-01-06T17:37:47Z, 1971-01-05T17:37:47Z, 1972-01-04T17:37:47Z",False,False,False,False
+payer_transitions,PAYER,str,0,0.0,10,"df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811, df166300-5a78-3502-a46a-832842197811",False,False,False,False
+payer_transitions,SECONDARY_PAYER,str,36228,0.9239244089668716,1,"b046940f-1664-3047-bca7-dfa76be352a4, b046940f-1664-3047-bca7-dfa76be352a4, b046940f-1664-3047-bca7-dfa76be352a4",False,True,True,False
+payer_transitions,PLAN_OWNERSHIP,str,8931,0.22776771824232997,3,"Self, Self, Self",False,False,False,True
+payer_transitions,OWNER_NAME,str,8931,0.22776771824232997,2007,"Marta91 Aguilera202, Marta91 Aguilera202, Marta91 Aguilera202",False,False,False,True
+procedures,START,str,0,0.0,137926,"2017-01-12T03:04:04Z, 2016-11-04T05:36:38Z, 1964-06-09T17:37:47Z",False,False,False,False
+procedures,STOP,str,0,0.0,148546,"2017-01-12T03:15:46Z, 2016-11-04T06:02:08Z, 1964-06-09T17:52:47Z",False,False,False,False
+procedures,PATIENT,str,0,0.0,1097,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 5c9f20d5-8361-b331-9267-5303ca5b136a, 72b5373b-e9f1-db2d-6c43-4506fb4b3e3f",False,False,False,False
+procedures,ENCOUNTER,str,0,0.0,43122,"3c4b499b-090b-c6fa-6a40-7ec69e96d53f, 5c9f20d5-8361-b331-c381-30f091762839, 72b5373b-e9f1-db2d-1d07-510f2028ece2",False,False,False,False
+procedures,SYSTEM,str,0,0.0,1,"http://snomed.info/sct, http://snomed.info/sct, http://snomed.info/sct",False,True,False,False
+procedures,CODE,int64,0,0.0,356,"84100007, 710841007, 430193006",False,False,False,False
+procedures,DESCRIPTION,str,0,0.0,356,"History taking (procedure), Assessment of anxiety (procedure), Medication reconciliation (procedure)",False,False,False,False
+procedures,BASE_COST,float64,0,0.0,17835,"600.5, 600.5, 472.86",False,False,False,False
+procedures,REASONCODE,float64,83936,0.5150048165123542,93,"103697008.0, 103697008.0, 103697008.0",False,False,True,False
+procedures,REASONDESCRIPTION,str,83936,0.5150048165123542,93,"Patient referral for dental care (procedure), Patient referral for dental care (procedure), Patient referral for dental care (procedure)",False,False,True,False
+providers,Id,str,0,0.0,2076,"cbb19a97-eead-3644-adf4-18c07eaefdda, 4ab37605-3940-3d7b-9ce5-bd91fd7b3b9a, 9b290f22-5eb6-3ab4-b7f6-8657a1b28510",False,False,False,False
+providers,ORGANIZATION,str,0,0.0,2076,"17260c93-fcaf-3ccf-815b-0ddb786f5f6d, c8ea90a2-5fa7-38eb-83b9-02129749dfe3, 14ed259a-8f94-3396-9dc2-6add4d53bd42",False,False,False,False
+providers,NAME,str,0,0.0,2072,"Alise864 Jast432, Josiah310 Sipes176, Hung902 Marks830",False,False,False,False
+providers,GENDER,str,0,0.0,2,"F, M, M",False,False,False,False
+providers,SPECIALITY,str,0,0.0,1,"GENERAL PRACTICE, GENERAL PRACTICE, GENERAL PRACTICE",False,True,False,False
+providers,ADDRESS,str,0,0.0,2003,"1110 N WESTERN AVE, 2880 SUNRISE BLVD SUITE 218, 645 ANTELOPE BLVD  SUITE 24",False,False,False,False
+providers,CITY,str,0,0.0,455,"LOS ANGELES, RANCHO CORDOVA, RED BLUFF",False,False,False,False
+providers,STATE,str,0,0.0,1,"CA, CA, CA",False,True,False,False
+providers,ZIP,int64,0,0.0,1958,"900291087, 957426101, 960802463",False,False,False,False
+providers,LAT,float64,0,0.0,1851,"34.0536909, 38.599685, 40.186188663265305",False,False,False,False
+providers,LON,float64,0,0.0,1851,"-118.242766, -121.265887, -122.20329087755104",False,False,False,False
+providers,ENCOUNTERS,int64,0,0.0,337,"1268, 11, 7",False,False,False,False
+providers,PROCEDURES,int64,0,0.0,1,"0, 0, 0",False,True,False,False
+supplies,DATE,str,0,0.0,5287,"2016-06-04, 2016-06-04, 2016-06-04",False,False,False,False
+supplies,PATIENT,str,0,0.0,1038,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 3c4b499b-090b-c6fa-28d7-b56c6056d0a2",False,False,False,False
+supplies,ENCOUNTER,str,0,0.0,10513,"3c4b499b-090b-c6fa-afff-c79faa344c91, 3c4b499b-090b-c6fa-afff-c79faa344c91, 3c4b499b-090b-c6fa-afff-c79faa344c91",False,False,False,False
+supplies,CODE,int64,0,0.0,36,"277183007, 1230220004, 469020004",False,False,False,False
+supplies,DESCRIPTION,str,0,0.0,36,"Dental equipment (physical object), Conventional release periodontal gel (dose form), Dental floss (physical object)",False,False,False,False
+supplies,QUANTITY,int64,0,0.0,12,"1, 1, 1",False,False,False,False
+patient_model_table,PATIENT,str,0,0.0,869,"3c4b499b-090b-c6fa-28d7-b56c6056d0a2, 5c9f20d5-8361-b331-9267-5303ca5b136a, a35dfdc9-1d97-63e0-a0b6-3e97b6fd5fe1",False,False,False,False
+patient_model_table,age,int64,0,0.0,90,"18, 20, 24",False,False,False,False
+patient_model_table,GENDER,str,0,0.0,2,"F, M, M",False,False,False,False
+patient_model_table,RACE,str,0,0.0,6,"white, white, white",False,False,False,False
+patient_model_table,ETHNICITY,str,0,0.0,2,"hispanic, hispanic, nonhispanic",False,False,False,False
+patient_model_table,MARITAL,str,0,0.0,5,"Unknown, Unknown, M",False,False,False,False
+patient_model_table,HEALTHCARE_EXPENSES,float64,0,0.0,862,"6834.05, 93467.73, 26442.2",False,False,False,False
+patient_model_table,HEALTHCARE_COVERAGE,float64,0,0.0,844,"122394.81, 48375.23, 75666.81",False,False,False,False
+patient_model_table,INCOME,int64,0,0.0,849,"10451, 88407, 41800",False,False,False,False
+patient_model_table,prior_encounters,float64,0,0.0,82,"13.0, 7.0, 5.0",False,False,False,False
+patient_model_table,prior_total_cost,float64,0,0.0,860,"27031.32, 25064.510000000002, 8302.17",False,False,False,False
+patient_model_table,prior_avg_cost,float64,0,0.0,860,"2079.3323076923075, 3580.644285714286, 1660.434",False,False,False,False
+patient_model_table,prior_payer_coverage,float64,0,0.0,796,"26181.32, 9100.26, 2449.9700000000003",False,False,False,False
+patient_model_table,prior_ambulatory_encounters,float64,0,0.0,56,"6.0, 2.0, 1.0",False,False,False,False
+patient_model_table,prior_emergency_encounters,float64,0,0.0,15,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_home_encounters,float64,0,0.0,4,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_hospice_encounters,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_inpatient_encounters,float64,0,0.0,7,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_outpatient_encounters,float64,0,0.0,31,"3.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_snf_encounters,float64,0,0.0,3,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_urgentcare_encounters,float64,0,0.0,21,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,prior_virtual_encounters,float64,0,0.0,1,"0.0, 0.0, 0.0",False,True,False,False
+patient_model_table,prior_wellness_encounters,float64,0,0.0,17,"4.0, 5.0, 4.0",False,False,False,False
+patient_model_table,condition_count,float64,0,0.0,70,"8.0, 10.0, 4.0",False,False,False,False
+patient_model_table,unique_condition_count,float64,0,0.0,46,"7.0, 9.0, 4.0",False,False,False,False
+patient_model_table,diabetes_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,hypertension_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,asthma_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,copd_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,heart_disease_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,kidney_disease_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,depression_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,obesity_flag,float64,0,0.0,2,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,chronic_condition_burden,float64,0,0.0,6,"0.0, 0.0, 0.0",False,False,False,False
+patient_model_table,medication_count,float64,0,0.0,77,"6.0, 1.0, 0.0",False,False,False,False
+patient_model_table,unique_medication_count,float64,0,0.0,22,"5.0, 1.0, 0.0",False,False,False,False
+patient_model_table,procedure_count,float64,0,0.0,163,"42.0, 30.0, 13.0",False,False,False,False
+patient_model_table,unique_procedure_count,float64,0,0.0,62,"22.0, 20.0, 12.0",False,False,False,False
+patient_model_table,prior_procedure_cost,float64,0,0.0,816,"24057.73, 16636.51, 7506.25",False,False,False,False
+patient_model_table,future_12mo_cost,float64,0,0.0,710,"4568.28, 354.71999999999997, 9372.28",False,False,False,False
+patient_model_table,high_cost_next_12mo,int64,0,0.0,2,"0, 0, 0",False,False,False,False

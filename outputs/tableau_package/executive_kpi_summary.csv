@@ -1,0 +1,14 @@
+metric,value,category,interpretation
+Total patients,869.0,Population,Total patients included in the analytic model.
+Population high-cost rate,0.1001150747986191,Population,Share of patients who became high-cost in the next 12 months.
+Care-management selection rate,0.1001150747986191,Operations,Share of patients selected by the model for care management.
+roc_auc,0.9263750477702326,Model performance,Model performance metric: roc_auc.
+pr_auc,0.6076677392282566,Model performance,Model performance metric: pr_auc.
+brier_score,0.1060017245298188,Model performance,Model performance metric: brier_score.
+top_decile_precision,0.5402298850574713,Model performance,Model performance metric: top_decile_precision.
+top_decile_recall,0.5402298850574713,Model performance,Model performance metric: top_decile_recall.
+top_decile_lift,5.396089311666007,Model performance,Model performance metric: top_decile_lift.
+Best expected-value threshold,1.0,Business value,Risk decile threshold with the highest total expected net value proxy.
+Best base-case ROI threshold,7.0,ROI,Risk threshold with the highest base-case net savings.
+Best base-case net savings,1843218.186,ROI,Highest net savings under base-case assumptions.
+Governance dimensions with 80-percent-rule flags,4.0,Fairness governance,Number of demographic dimensions with possible 80-percent-rule selection-rate flags.

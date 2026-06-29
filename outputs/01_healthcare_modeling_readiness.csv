@@ -1,0 +1,20 @@
+dataset,has_patient_identifier,has_cost_or_claim_field,has_date_or_time_field,has_demographic_field,rows,columns,healthcare_modeling_readiness_score,readiness_grade
+allergies,True,False,True,False,966,15,60,D - Needs Cleaning
+careplans,True,False,True,False,3367,9,60,D - Needs Cleaning
+claims,True,True,True,False,106798,31,85,B - Mostly Ready
+claims_transactions,True,True,True,False,924634,33,85,B - Mostly Ready
+conditions,True,False,True,False,36538,7,60,D - Needs Cleaning
+devices,True,False,True,False,6172,7,60,D - Needs Cleaning
+encounters,True,True,True,False,59982,15,85,B - Mostly Ready
+imaging_studies,True,False,True,False,103053,13,60,D - Needs Cleaning
+immunizations,True,True,True,False,16487,6,85,B - Mostly Ready
+medications,True,True,True,False,46816,13,85,B - Mostly Ready
+observations,True,False,True,False,728241,9,60,D - Needs Cleaning
+organizations,False,False,False,False,2076,11,15,F - High Risk
+patients,False,True,True,True,1100,28,75,C - Usable With Review
+payers,False,False,False,False,10,22,15,F - High Risk
+payer_transitions,True,False,True,False,39211,8,60,D - Needs Cleaning
+procedures,True,True,True,False,162981,10,85,B - Mostly Ready
+providers,False,False,False,True,2076,13,30,F - High Risk
+supplies,True,False,True,False,29461,6,60,D - Needs Cleaning
+patient_model_table,True,True,False,True,869,41,80,B - Mostly Ready

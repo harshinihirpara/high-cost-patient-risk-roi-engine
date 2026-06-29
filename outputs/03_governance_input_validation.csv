@@ -1,0 +1,10 @@
+check_name,status,details
+required_column_PATIENT,PASS,PATIENT
+required_column_predicted_high_cost_risk,PASS,predicted_high_cost_risk
+required_column_risk_decile,PASS,risk_decile
+required_column_care_management_candidate,PASS,care_management_candidate
+required_column_high_cost_next_12mo,PASS,high_cost_next_12mo
+patients_available,PASS,869 patients available.
+duplicate_patient_ids,PASS,0 duplicate patient IDs.
+protected_group_columns_available,PASS,"GENDER, RACE, ETHNICITY, age_group, income_group"
+risk_score_missing_rate,PASS,Missing risk score rate: 0.0000

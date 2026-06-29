@@ -1,0 +1,2 @@
+risk_decile_threshold,patients_selected,selection_rate,actual_high_cost_selected,precision_selected,recall_high_cost_patients,intervention_cost_per_patient,savings_rate,gross_savings,total_intervention_cost,net_savings,roi
+7,348,0.4004602991944764,85,0.2442528735632184,0.9770114942528736,500,0.2,2017218.1860000002,174000,1843218.1860000002,10.593207965517243

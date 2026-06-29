@@ -1,0 +1,4 @@
+scenario,features_used,roc_auc,pr_auc,top_decile_precision,top_decile_recall,notes
+Approved feature set excluding explicit future/prediction fields,36,0.8840445269016698,0.5416146694121514,0.45454545454545453,0.45454545454545453,Sensitivity model trained on held-out split.
+"No direct cost, coverage, payer, claim, or charge features",30,0.8515769944341374,0.5114434445618649,0.5,0.5,Sensitivity model trained on held-out split.
+Clinical utilization and demographic features only,32,0.8842764378478665,0.5247325437977824,0.45454545454545453,0.45454545454545453,Sensitivity model trained on held-out split.

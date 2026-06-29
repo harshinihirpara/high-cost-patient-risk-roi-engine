@@ -1,0 +1,6 @@
+approach,score_column,business_logic,patients_scored,top_decile_patients,top_decile_precision,top_decile_recall,capture_rate,lift_vs_population
+Final model risk score,predicted_high_cost_risk,Select patients ranked highest by the trained ML model.,869,87,0.5402298850574713,0.5402298850574713,0.5402298850574713,5.396089311666007
+Simple baseline: prior total cost,prior_total_cost,Select patients with highest prior utilization cost.,869,87,0.39080459770114945,0.39080459770114945,0.39080459770114945,3.9035539701413664
+Simple baseline: prior procedure cost,prior_procedure_cost,Select patients with highest prior procedure cost.,869,87,0.3793103448275862,0.3793103448275862,0.3793103448275862,3.788743559254855
+Simple baseline: chronic condition burden,chronic_condition_burden,Select patients with the highest chronic condition burden.,869,153,0.16339869281045752,0.28735632183908044,0.28735632183908044,1.632108782210202
+Naive baseline: random selection,random_score_baseline,Randomly select patients without risk targeting.,869,87,0.09195402298850575,0.09195402298850575,0.09195402298850575,0.9184832870920862

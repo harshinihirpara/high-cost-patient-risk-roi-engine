@@ -1,0 +1,49 @@
+
+# Local backups and temporary helper scripts
+py_versions/_backup_do_not_run/
+*_backup_*
+clean_*.py
+upgrade_*.py
+fix_*.py
+final_github_public_scan.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment files
+.env
+.venv/
+venv/
+
+# Large/private/raw data excluded from GitHub
+data/raw/
+data/processed/
+models/
+notebooks/outputs/
+
+# Old working folders not needed for public repo
+notebooks/
+tableau/
+
+# Python cache/environment files
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Ignore older duplicate output files in the root outputs folder
+outputs/*.csv
+outputs/*.md
+
+# Keep final numbered deliverables
+!outputs/00*
+!outputs/01*
+!outputs/02*
+!outputs/03*
+
+# Keep Tableau package
+!outputs/tableau_package/
+!outputs/tableau_package/**

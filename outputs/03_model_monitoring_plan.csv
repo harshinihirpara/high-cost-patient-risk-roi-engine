@@ -1,0 +1,7 @@
+monitoring_area,metric,recommended_frequency,trigger_for_review,owner_type
+Data quality,"Missingness, duplicate patient IDs, required columns",Each model refresh,"Required fields missing, duplicate patient IDs, or major missingness increase",Analytics or data quality reviewer
+Predictive performance,"ROC AUC, PR AUC, top-decile precision, top-decile recall",Quarterly or each retraining cycle,Material decline from baseline model performance,Model reviewer
+Calibration,Predicted risk versus observed high-cost rate by decile and group,Quarterly or after outcome labels mature,Large calibration gap or consistent over/under-prediction,Model reviewer
+Equity,"Selection rate, false positive rate, false negative rate, recall, precision by group",Each policy or threshold change,"80 percent screen flag, large error-rate gap, or small-group instability",Governance reviewer
+Business impact,"Outreach capacity, intervention cost, savings realization, net ROI","Monthly during pilot, quarterly after stabilization","Negative net value, low engagement, or capacity mismatch",Operations or care management lead
+Human review,Percent of selected cases reviewed before action,Ongoing,Automated decisions made without review for high-impact actions,Clinical or operational reviewer

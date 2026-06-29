@@ -1,0 +1,9 @@
+area,status,evidence
+Data quality foundation,Complete,"File 00 creates data quality scorecards, column issue logs, readiness scoring, and Tableau-ready audit output."
+Target definition,Complete,high_cost_next_12mo
+Model comparison,Complete,File 01 compares candidate models and selects a best model.
+Decision threshold strategy,Complete,01_threshold_strategy_table.csv evaluates multiple outreach thresholds.
+Business prioritization,Complete,01_decile_lift_and_capture_table.csv and 01_care_management_action_table.csv translate predictions into action tiers.
+Interpretability,Complete,01_feature_importance.csv
+Equity and governance,Planned in File 03,Fairness and group-level review should be handled in 03_equity_model_governance.py.
+Deployment readiness,Portfolio-ready draft,"Model artifact saved, scored patient table created, and governance outputs generated."

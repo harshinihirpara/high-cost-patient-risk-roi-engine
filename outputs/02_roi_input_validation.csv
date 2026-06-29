@@ -1,0 +1,7 @@
+check_name,status,details
+scored_patients_exists,PASS,C:\Users\harsh\Documents\Healthcare Analytics Projects\high-cost-patient-risk-roi-engine\outputs\scored_patients.csv
+risk_score_column_found,PASS,predicted_high_cost_risk
+target_column_available,PASS,high_cost_next_12mo
+roi_cost_proxy_source,PASS,prior_total_cost
+patients_available_for_roi,PASS,869 patients available.
+risk_score_missing_rate,PASS,Missing rate: 0.0000

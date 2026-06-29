@@ -1,0 +1,2 @@
+patients_scored,score_column,target_column,min_predicted_risk,p10_predicted_risk,p25_predicted_risk,median_predicted_risk,p75_predicted_risk,p90_predicted_risk,max_predicted_risk,average_predicted_risk
+869,predicted_high_cost_risk,high_cost_next_12mo,0.008891083619986452,0.03395746332958582,0.057502654142974854,0.2084790590332578,0.40821556338160325,0.741814594269218,0.8956953796598678,0.27975759713138176

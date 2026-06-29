@@ -1,0 +1,2 @@
+datasets_loaded,total_rows_across_loaded_datasets,total_columns_across_loaded_datasets,files_in_project,csv_files_found,parquet_files_found,notebook_files_found,python_files_found
+19,2270838,297,120,78,1,5,27

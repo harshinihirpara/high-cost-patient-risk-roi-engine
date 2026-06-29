@@ -1,0 +1,7 @@
+risk_area,risk_level,evidence,recommended_action
+Selection disparity,Review,47 threshold/group combinations flagged under the 80 percent selection-rate screen.,Review flagged groups before using a fixed outreach threshold.
+Calibration by group,Review,Maximum absolute group calibration gap: 0.2474,Compare predicted risk and observed high-cost rate by group before deployment.
+Small group reliability,Review,3 protected-group categories have fewer than 30 patients.,Do not over-interpret fairness metrics for very small groups.
+Clinical use limitation,High caution,The model ranks risk but does not replace clinical review.,"Use predictions as decision support, not as the sole basis for patient outreach or care decisions."
+ROI assumption dependency,Review,"ROI estimates depend on intervention cost, savings rate, patient eligibility, and operational capacity.",Connect File 02 assumptions with File 03 equity review before selecting a care-management policy.
+Model drift,Monitor,"Future patient mix, utilization, and cost patterns may differ from the historical data.","Track model performance, calibration, and group-level selection rates over time."
